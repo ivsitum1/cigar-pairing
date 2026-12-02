@@ -1,24 +1,32 @@
 # Nove boce u trgovinama
 
-Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`, `miva`, `roto`, `humidor`
+Scan: `2026-12-02T00:48:04Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`, `miva`, `roto`, `humidor`
 
-- listinga: **3585** (preskočeno 49 — minijature, setovi)
-- **2562** boca kojih nemamo (tier D)
+- listinga: **3605** (preskočeno 49 — minijature, setovi)
+- **2580** boca kojih nemamo (tier D)
 - **22** mogućih novih izdanja postojećih (tier C, slabo poklapanje)
-- tier A/B (već imamo; link/cijena se osvježava): 560 / 347
+- tier A/B (već imamo; link/cijena se osvježava): 621 / 288
 
 ## Boce kojih nemamo
 
-### Rum (420, od toga 6 novo od prošlog scana)
+### Rum (433, od toga 14 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 APPLETON ESTATE 21 | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-21) 179,00 € |
-| 🆕 APPLETON ESTATE SIGNATURE BLEND | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-signature-blend) 25,00 € |
-| 🆕 BARCELO IMPERIAL MIZUNARA CASK | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-mizunara-cask) 55,00 € |
-| 🆕 Havana Club Máximo Extra Añejo Rum 40% vol. 0.5 l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/havana-club-maximo-extra-anejo-rum-40-vol-05-l-u-drvenoj-poklon-kutiji) 800,00 € |
-| 🆕 Petovia domaći rum1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/petovia-domaci-rum) 8,86 € |
-| 🆕 St.Simons rum1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/st-simons-rum) 14,05 € |
+| 🆕 APPLETON ESTATE 12 | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-12-years) 53,00 € |
+| 🆕 Barcelo Imperial Premium Blend rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-imperial-premium-blend-rum) 150,05 € |
+| 🆕 Barcelo Imperial rum1.75 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-imperial-rum-1) 77,05 € |
+| 🆕 Brugal Anejo rum1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/brugal-anejo-rum) 23,25 € |
+| 🆕 Cachaca 21 rum1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cachaca-21-rum) 10,19 € |
+| 🆕 Calados White rum1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/calados-white-rum) 7,04 € |
+| 🆕 Compagnie Des Indes Spiced rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/compagnie-des-indes-spiced-rum) 16,03 € |
+| 🆕 Compagnie Des Indes Tricorne rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/compagnie-des-indes-tricorne-rum) 32,05 € |
+| 🆕 Gift pack: Rum Bacardi Carta Blanca + čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gift-pack-rum-bacardi-carta-blanca-casa) 16,39 € |
+| 🆕 Havana Club Cuban Spiced rum & cola koktel mix0.33 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/havana-club-cuban-spiced-rum-cola-koktel-mix) 1,55 € |
+| 🆕 Havana Club ICONICA Gran Reserva Añejo 15 Años Limited Reserve Rum 40% vol. 0.7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/havana-club-iconica-gran-reserva-anejo-15-anos-limited-reserve-rum-40-vol-07-l) 258,00 € |
+| 🆕 Havana Club RON TRIBUTO Limited Edition 2025 43% vol. 0.7 l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/havana-club-ron-tributo-limited-edition-2025-43-vol-07-l-u-poklon-kutiji) 609,00 € |
+| 🆕 Ron Zacapa Centenario SISTEMA SOLERA La Pasión Heavenly Cask Collection 40% vol. 0.7 l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/ron-zacapa-centenario-sistema-solera-la-pasion-heavenly-cask-collection-40-vol-07-l-u-poklon-kutiji) 93,00 € |
+| 🆕 San Miguel Silver rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/san-miguel-silver-rum) 18,99 € |
 | A. H. RIISE NON PLUS ULTRA LA GALANTE | [ecuga.com](https://ecuga.com/proizvod/a-h-riise-non-plus-ultra-la-galante) 99,00 € |
 | A.H. Riise Black Barrel NAVY SPICED Spirit Drink 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/ah-riise-black-barrel-navy-spiced-spirit-drink-40-vol-07l) 40,50 € |
 | A.H. Riise Non Plus Ultra 0,7l | [tipsy.hr](https://tipsy.hr/zestice/a-h-riise-non-plus-ultra/) 99,99 € |
@@ -55,11 +63,13 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Angostura 7 YO 0,7l | [tipsy.hr](https://tipsy.hr/zestice/angostura-7-years/) 23,99 € |
 | Angostura Reserva 1l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/angostura-reserva/) 20,99 € |
 | Appleton 15 Ans Black River Casks 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/appleton-15-ans-black-river-casks-070-l/) 79,00 € |
-| APPLETON ESTATE 12 + 2 ČAŠE | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-12-2-case) 55,00 € |
+| APPLETON ESTATE 12 + 2 ČAŠE | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-12-2-case) 46,75 € |
 | Appleton Estate 12 YO Rare Casks Jamaica Rum 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/appleton-estate-12-yo-rare-blend-43-07-l) 55,60 € |
 | Appleton Estate 15 YO BLACK RIVER CASKS Jamaica Rum 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/appleton-estate-15-yo-black-river-casks-jamaica-rum-43-vol-07l-u-poklon-kutiji) 83,50 € |
-| APPLETON ESTATE 8 YEARS RESERVE BLEND | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-8-years-reserve-blend) 41,00 € |
+| APPLETON ESTATE 21 | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-21) 179,00 € |
+| APPLETON ESTATE 8 RESERVE BLEND | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-8-years-reserve-blend) 41,00 € |
 | Appleton Estate Reserve 8 Jamaica Rum 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/appleton-estate-reserve-8-jamaica-rum-43-vol-1l) 41,80 € |
+| APPLETON ESTATE SIGNATURE BLEND | [ecuga.com](https://ecuga.com/proizvod/appleton-estate-signature-blend) 25,00 € |
 | Autentico Nativo Overproof 0,70l | [tipsy.hr](https://tipsy.hr/zestice/8798/) 42,99 € |
 | BACARDI 8 RESERVA OCHO | [ecuga.com](https://ecuga.com/proizvod/bacardi-8-reserva-ocho) 31,00 € |
 | BACARDI ANEJO 4 | [ecuga.com](https://ecuga.com/proizvod/bacardi-anejo-4) 23,00 € |
@@ -75,16 +85,17 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Banks 5 YO Island Rum 43% 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/banks-5-years-old-island-rum-43-07-l) 44,20 € |
 | Barbancourt 4 YO 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/barbancourt-4-years/) 19,74 € |
 | Barbancourt 8 YO 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/barbancourt-8-years/) 31,99 € |
-| Barcelo Blanco rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-blanco-rum) 16,55 € |
+| Barcelo Blanco rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-blanco-rum) 8,99 € |
 | Barcelo Dorado rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-dorado-rum) 11,99 € |
 | Barcelo Gran Anejo Dark rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-gran-anejo-dark-rum) 23,05 € |
 | Barcelo Gran Anejo rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-gran-anejo-rum-1) 20,05 € |
 | BARCELO IMPERIAL | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial) 29,00 € |
-| BARCELO IMPERIAL + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-case-gb) 35,00 € |
+| BARCELO IMPERIAL + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-case-gb) 29,75 € |
 | BARCELO IMPERIAL 40 ANIVERSARIO | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-40-aniversario) 155,00 € |
 | Barcelo Imperial Maple Cask rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-imperial-maple-cask-rum) 40,05 € |
 | Barcelo Imperial Misunara Cask rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-imperial-misunara-cask-rum) 55,05 € |
-| BARCELO IMPERIAL ONYX + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-onyx-2-case) 42,00 € |
+| BARCELO IMPERIAL MIZUNARA CASK | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-mizunara-cask) 55,00 € |
+| BARCELO IMPERIAL ONYX + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-onyx-2-case) 35,70 € |
 | Barcelo Imperial Onyx rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/barcelo-imperial-onyx-rum) 37,05 € |
 | BARCELO IMPERIAL PORTO CASK | [ecuga.com](https://ecuga.com/proizvod/barcelo-imperial-porto-cask) 43,00 € |
 | Barcelo Imperial Porto Cask Finish 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/barcelo-imperial-porto-cask-finish-070-l/) 40,00 € |
@@ -133,11 +144,11 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Brugal Blanco 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/brugal-07l/) 12,76 € · [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/brugal-blanco-1l/) 16,79 € |
 | BRUGAL LEYENDA SELECCION HOMENAYE | [ecuga.com](https://ecuga.com/proizvod/brugal-leyenda-seleccion-homenaye) 89,00 € |
 | Brugal Rum Anejo 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/brugal-rum-anejo-07l/) 20,00 € |
-| Bumbu Original rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bumbu-original-rum) 41,05 € |
+| Bumbu Original rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bumbu-original-rum) 37,99 € |
 | BUMBU THE ORIGINAL TUBE LIMITED EDITION | [ecuga.com](https://ecuga.com/proizvod/bumbu-the-original-tube-limited-edition) 37,00 € |
 | Bumbu XO Handcrafted Rum 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/bumbu-xo-handcrafted-rum-40-vol-07l-u-poklon-kutiji) 49,89 € |
 | Bumbu XO Handcrafted Rum 40% Vol. 0,7l u poklon kutiji s 2 čaše | [allez.hr](https://allez.hr/shop/svi-proizvodi/bumbu-xo-handcrafted-rum-40-vol-07l-u-poklon-kutiji-s-2-case) 67,50 € |
-| Bumbu XO rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bumbu-xo) 46,49 € |
+| Bumbu XO rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bumbu-xo) 42,99 € |
 | Cachaca Pirassununga 51 | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/cachaca-pirassununga-51/) 14,99 € |
 | Captain Morgan Dark Rum 1l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/captain-morgan-dark-rum-1l/) 14,54 € |
 | Captain Morgan Jamaica Black rum0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/captain-morgan-jamaica-black-rum) 19,55 € |
@@ -193,7 +204,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Dictador 23 YO EPISODIO SHERRY CASK Rum 1998 45% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-episodio-i-23-yo-sherry-cask-rum-1998-45-vol-07l-u-poklon-kutiji) 264,80 € |
 | Dictador 24 YO CAPITULO  Sherry Cask Colombian Aged Rum 1996 44% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-capitulo-i-24-yo-sherry-cask-colombian-aged-rum-1996-44-vol-07l-u-poklon-kutiji) 221,80 € |
 | Dictador 25 YO Columbian Rum 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-25-years-old-columbian-rum-40-vol-07l) 269,00 € |
-| Dictador BEST OF 1972 APASIONADO 45 YO  Colombian Rum 41% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-best-of-1972-apasionado-colombian-rum-45yo-41-vol-07l) 593,00 € |
+| Dictador BEST OF 1972 APASIONADO 45 YO  Colombian Rum 41% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-best-of-1972-apasionado-colombian-rum-45yo-41-vol-07l) 641,00 € |
 | Dictador BEST OF 1975 ALTISIMO Colombian Rum Limited Release 45% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-best-of-1975-altisimo-colombian-rum-limited-release-45-vol-07l) 560,18 € |
 | Dictador BEST OF 1980 ALTISIMO Colombian Rum Limited Release 41% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/dictador-best-of-1980-altisimo-colombian-rum-limited-release-41-vol-07l) 281,20 € |
 | Dictador Game Changer Rum Violet GB (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2597-dictador-game-changer-rum-violet-gb) 150,20 € |
@@ -230,8 +241,8 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | El Dorado 15 YO Finest Demerara Rum SPECIAL RESERVE 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-special-reserve-15-yo-43-07-l-u-poklon-kutiji) 66,40 € |
 | El Dorado 15 YO Finest Demerara Rum SPECIAL RESERVE 43% Vol. 0,7l u poklon kutiji s 2 čaše | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-15-years-old-finest-demerara-rum-special-reserve-43-vol-07l-in-giftbox-with-2-glasses) 74,40 € |
 | El Dorado 15YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/el-dorado-15-yo-070-l/) 59,00 € |
-| El Dorado 21 YO Finest Demerara Rum SPECIAL RESERVE 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-special-reserve-21-yo-43-vol-07-l-u-poklon-kutiji) 113,75 € |
-| El Dorado 25 YO GRAND SPECIAL RESERVE Rum 1997 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-25-years-old-grand-special-reserve-rum-1988-43-vol-07l-in-giftbox) 849,00 € |
+| El Dorado 21 YO Finest Demerara Rum SPECIAL RESERVE 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-special-reserve-21-yo-43-vol-07-l-u-poklon-kutiji) 129,90 € |
+| El Dorado 25 YO GRAND SPECIAL RESERVE Rum 1997 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-25-years-old-grand-special-reserve-rum-1988-43-vol-07l-in-giftbox) 922,00 € |
 | El Dorado 5 Y.O. Cask Aged Demerara Rum 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/el-dorado-5-y-o-cask-aged-demerara-rum-07l/) 18,13 € |
 | El Dorado 8 YO Cask Aged Demerara Rum 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/el-dorado-8-yo-cask-aged-demerara-rum-07l/) 25,00 € |
 | El Dorado PORT MOURANT Demerara Rum RARE COLLECTION Limited Release 1999 61,4% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/el-dorado-port-mourant-demerara-rum-rare-collection-limited-release-1999-614-vol-07l) 273,00 € |
@@ -255,7 +266,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Flor de Caña Centenario 12 YO Rum 40% Vol. 0,7l u poklon kutiji s 2 čaše | [allez.hr](https://allez.hr/shop/svi-proizvodi/flor-de-cana-centenario-12-years-old-rum-40-vol-07l-in-giftbox-with-2-glasses) 49,90 € |
 | Flor de Caña ECO Rum 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/flor-de-cana-eco-rum-40-vol-07l) 41,34 € |
 | Flor de Caña EXTRA SECO Rum Reserva N° 4 40% Vol. 1l | [allez.hr](https://allez.hr/shop/svi-proizvodi/flor-de-cana-4-yo-extra-seco-40-vol-1l) 22,28 € |
-| Flor de Caña Rum Cognac Cask Finish Vintage 1997 47% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/flor-de-cana-rum-cognac-cask-finish-vintage-1997-47-vol-07l-in-giftbox) 499,00 € |
+| Flor de Caña Rum Cognac Cask Finish Vintage 1997 47% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/flor-de-cana-rum-cognac-cask-finish-vintage-1997-47-vol-07l-in-giftbox) 599,00 € |
 | Flor de Caña SPRESSO Coffee Liqueur 25% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/flor-de-cana-spresso-coffee-liqueur-25-vol-07l) 31,00 € |
 | Four Monkeys svijetli rum1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-monkeys-svijetli-rum) 11,49 € |
 | Four Monkeys tamni rum1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-monkeys-tamni-rum) 11,49 € |
@@ -279,6 +290,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Hampden Estate RUM FIRE White Overproof Rum 63% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/hampden-estate-rum-fire-white-overproof-rum-63-vol-07l) 39,39 € |
 | Havana Club Anejo 7 YO 0,70l | [tipsy.hr](https://tipsy.hr/zestice/havana-club-anejo-7-yo/) 28,99 € |
 | Havana Club Anejo Especial 1,0l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/havana-club-anejo-especial/) 23,99 € |
+| Havana Club Máximo Extra Añejo Rum 40% vol. 0.5 l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/havana-club-maximo-extra-anejo-rum-40-vol-05-l-u-drvenoj-poklon-kutiji) 800,00 € |
 | HSE Rhum Extra Vieux KILCHOMAN CASK FINISH 2014 44% Vol. 0,5l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/hse-rhum-extra-vieux-kilchoman-cask-finish-2014-44-vol-05l-u-poklon-kutiji) 99,53 € |
 | HSE Rhum Vieux Agricole BLACK SHERIFF American Barrel 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/hse-rhum-vieux-agricole-black-sheriff-american-barrel-40-vol-07l) 45,80 € |
 | HSE Rhum Vieux Agricole VO 42% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/hse-rhum-vieux-agricole-vo-42-vol-07l) 64,50 € |
@@ -398,7 +410,8 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Severin VSOP 0,7l | [tipsy.hr](https://tipsy.hr/zestice/severin-vsop/) 55,99 € |
 | SHAKARA 12 YO Thailand Rum 45,7% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/shakara-12-yo-thailand-rum-457-vol-07l) 63,00 € |
 | Siegfried Wonderoak 0,5l (0.0% alc) | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/siegfried-wonderoak-05l-0-0-alc/) 22,60 € |
-| Silvio Carta Boigin Saffron Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/silvio-carta-boigin-saffron-gin-07l/) 43,39 € |
+| Silvio Carta Boigin Saffron Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/silvio-carta-boigin-saffron-gin-07l/) 50,00 € |
+| St.Simons rum1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/st-simons-rum) 14,05 € |
 | Takamaka bijeli rum 0,70l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/takamaka-bijeli-rum/) 15,99 € |
 | Takamaka BLANC Rum 40,2% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/takamaka-rum-blanc-402-vol-07l) 21,00 € |
 | Takamaka coconut rum 0,70l | [tipsy.hr](https://tipsy.hr/zestice/rum-zestice/takamaka-coconut-rum/) 18,99 € |
@@ -411,9 +424,9 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | The Kraken Black Spiced 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/kraken-black-spiced-rum) 30,50 € |
 | The Kraken Black Spiced The Legendary Survivor Series 40% Vol. 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/the-kraken-black-spiced-the-legendary-survivor-series-40-vol-07-l) 53,20 € |
 | The Wild Geese Premium Rum 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/the-wild-geese-4th-centennial-untamed-limited-edition-43-vol-07l-in-giftbox) 36,50 € |
-| Transcontinental Rum Line AUSTRALIA 2014 48% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-australia-2014-48-vol-07l-u-poklon-kutiji) 59,28 € |
+| Transcontinental Rum Line CAMBODIA Single Cask Rum 2017 53.9% Vol. 0,7l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-australia-2014-48-vol-07l-u-poklon-kutiji) 149,00 € |
 | Transcontinental Rum Line FLYING KING 2015 42% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-flying-king-2015-42-vol-07l) 29,59 € |
-| Transcontinental Rum Line FRENCH WEST INDIES VO Rum 2021 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-french-west-indies-vo-rum-2021-46-vol-07l-in-giftbox) 63,98 € |
+| Transcontinental Rum Line FRENCH WEST INDIES VO Rum 2022 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-french-west-indies-vo-rum-2021-46-vol-07l-in-giftbox) 62,00 € |
 | Transcontinental Rum Line JAMAICA WORTHY PARK Navy Strength 2012 57,2% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-jamaica-worthy-park-navy-strength-2012-572-vol-07l-u-poklon-kutiji) 57,00 € |
 | Transcontinental Rum Line PANAMA 2011 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/transcontinental-rum-line-panama-2011-43-vol-07l-u-poklon-kutiji) 64,23 € |
 | Trois Rivières CANNES BRÛLÉES Rhum 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/trois-rivieres-cannes-brulees-rhum-43-vol-07l) 45,61 € |
@@ -434,25 +447,28 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Zafra Añejo 21 Años Ron Master Reserve 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/zafra-anejo-21-anos-ron-master-reserve-40-vol-07l-u-poklon-kutiji) 101,80 € |
 | Zafra Añejo 30 Años Master Series Limited Edition 2015 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/zafra-anejo-30-anos-master-series-limited-edition-2015-40-vol-07l-u-poklon-kutiji) 296,80 € |
 
-### Whisky (1101, od toga 12 novo od prošlog scana)
+### Whisky (1100, od toga 14 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 ABERFELDY 25 | [ecuga.com](https://ecuga.com/proizvod/aberfeldy-25) 449,00 € |
-| 🆕 AMRUT KADHAMBAM | [ecuga.com](https://ecuga.com/proizvod/amrut-kadhambam) 119,00 € |
-| 🆕 CHIVAS REGAL 16 CHARLES LECLERC | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-16-charles-leclerc) 69,00 € |
-| 🆕 CHIVAS REGAL 21 ROYAL SALUTE HARRIS REED | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-21-royal-salute-harris-reed) 259,00 € |
-| 🆕 CHIVAS REGAL 25 ROYAL SALUTE SMALL BATCH | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-25-small-batch) 399,00 € |
-| 🆕 CHIVAS REGAL 26 ROYAL SALUTE COLHEITA | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-26-royal-salute-colheita) 469,00 € |
-| 🆕 Four Roses Single Barrel whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-roses-single-barrel-whisky) 37,55 € |
-| 🆕 Four Roses Small Batch whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-roses-small-batch-whisky) 32,25 € |
-| 🆕 Glenlivet Founders Reserve whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/glenlivet-founders-reserve-whisky) 36,95 € |
-| 🆕 Jameson Black Barrel whiskey0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/jameson-black-barrel-whiskey-1) 40,99 € |
-| 🆕 Jameson whiskey0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/jameson-whiskey-1) 21,99 € |
-| 🆕 Jameson whiskey1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/jameson-whiskey-2) 26,99 € |
-| ABERFELDY 12 THE GOLDEN DRAM | [ecuga.com](https://ecuga.com/proizvod/aberfeldy-12-the-golden-dram) 49,00 € |
+| 🆕 ARDMORE LEGACY | [ecuga.com](https://ecuga.com/proizvod/the-ardmore-legacy) 36,00 € |
+| 🆕 Balvenie 16YO French Oak Pineau Cask 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/balvenie-16yo-french-oak-pineau-cask-070-l/) 249,00 € |
+| 🆕 Chivas Regal 12 YO whisky + 2 čaše0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/chivas-regal-12-yo-whisky-2-case) 35,05 € |
+| 🆕 Glenfiddich 18YO Small Batch 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/glenfiddich-18yo-small-batch-070-l/) 145,00 € |
+| 🆕 Glenfiddich 26YO Grande Couronne 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/glenfiddich-26yo-grande-couronne-070-l/) 1200,00 € |
+| 🆕 IRISHMAN SINGLE MALT | [ecuga.com](https://ecuga.com/proizvod/the-irishman-single-malt) 45,00 € |
+| 🆕 Johnnie Walker Red Label whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/johnnie-walker-red-label-whisky-1) 13,99 € |
+| 🆕 Kilkerran 12YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/kilkerran-12yo-070-l/) 64,90 € |
+| 🆕 KURAYOSHI PURE MALT | [ecuga.com](https://ecuga.com/proizvod/the-kurayoshi-pure-malt) 70,00 € · [cugaklik.hr](https://www.cugaklik.hr/proizvod/kurayoshi-pure-malt-07l/) 99,90 € |
+| 🆕 Loch Lomond The Open Special Edition 2026 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/loch-lomond-the-open-special-edition-2026-070-l/) 49,50 € |
+| 🆕 Noble Rebel Hazelnut Harmony 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/noble-rebel-hazelnut-harmony-070-l/) 42,00 € |
+| 🆕 Noble Rebel Orchard Outburst 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/noble-rebel-orchard-outburst-070-l/) 42,00 € |
+| 🆕 Noble Rebel Smoke Symphony 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/noble-rebel-smoke-symphony-070-l/) 42,00 € |
+| 🆕 The Famous Grouse Whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/the-famous-grouse-whisky) 13,01 € |
+| ABERFELDY 12 GOLDEN DRAM | [ecuga.com](https://ecuga.com/proizvod/aberfeldy-12-the-golden-dram) 41,65 € |
 | ABERFELDY 15 NAPA VALLEY CASK | [ecuga.com](https://ecuga.com/proizvod/aberfeldy-15-napa-valley-cask) 79,00 € |
 | Aberfeldy 20 YO EXCEPTIONAL CASK Series Sherry Finished 54% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/aberfeldy-21-yo-highland-single-malt-madeira-cask-finish-40-vol-07l-gb) 307,80 € |
+| ABERFELDY 25 | [ecuga.com](https://ecuga.com/proizvod/aberfeldy-25) 449,00 € |
 | ABERLOUR 10 FOREST RESERVE | [ecuga.com](https://ecuga.com/proizvod/aberlour-10-forest-reserve) 35,00 € |
 | Aberlour 10 YO FOREST RESERVE Speyside Single Malt Scotch Whisky 48% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/aberlour-10-yo-forest-reserve-speyside-single-malt-scotch-whisky-48-vol-07l-u-poklon-kutiji) 48,38 € |
 | ABERLOUR 12 NON CHILL - FILTERED | [ecuga.com](https://ecuga.com/proizvod/aberlour-12-non-chill-filtered) 55,00 € |
@@ -467,9 +483,9 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Ableforth's Aerolite Lyndsay Whisky (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1265-ableforth039s-aerolite-lyndsay-whisky) 41,61 € |
 | Ableforth's Darkness 8 Year Old Whisky  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1267-ableforth039s-darkness-8-year-old-whisky) 57,40 € |
 | Admiral Rodney OFFICER&#039;S RELEASES - N°2 Saint Lucia Rum IRISH WHISKEY CASK FINISH 2009 45% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/admiral-rodney-officers-releases-n2-saint-lucia-rum-irish-whiskey-cask-finish-2009-45-vol-07l-u-poklon-kutiji) 92,77 € |
-| AERSTONE 10 YEARS LAND CASK + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/aerstone-10-years-land-cask-case) 32,00 € |
-| AERSTONE 10 YEARS SEA CASK | [ecuga.com](https://ecuga.com/proizvod/aerstone-10-years-sea-cask) 30,00 € |
-| AERSTONE 10 YEARS SEA CASK + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/aerstone-10-years-sea-cask-case) 32,00 € |
+| AERSTONE 10 LAND CASK + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/aerstone-10-years-land-cask-case) 27,20 € |
+| AERSTONE 10 SEA CASK | [ecuga.com](https://ecuga.com/proizvod/aerstone-10-years-sea-cask) 30,00 € |
+| AERSTONE 10 SEA CASK + ČAŠE | [ecuga.com](https://ecuga.com/proizvod/aerstone-10-years-sea-cask-case) 27,20 € |
 | Aikan Whisky Blend Collection Batch No. 3 43% Vol. 0,5l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/aikan-whisky-blend-collection-batch-no-2-43-vol-05l-in-giftbox) 60,73 € |
 | Aikan Whisky Intense Rhum Barrels 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/aikan-whisky-intense-rhum-barrels-40-vol-07l) 57,44 € |
 | AKASHI BLENDED JAPANSKI WHISKY 0,5 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/akashi-blended-japanski-whisky-05-l/) 45,50 € |
@@ -493,6 +509,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | AMRUT INDIAN SINGLE MALT | [ecuga.com](https://ecuga.com/proizvod/amrut-indian-single-malt) 42,00 € |
 | Amrut Indian Single Malt Whisky 46% Vol. 0,7l u limenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/amrut-indian-single-malt-whisky-46-vol-07l-u-limenoj-poklon-kutiji) 50,50 € |
 | Amrut Indian Single Malt Whisky CASK STRENGTH 61,8% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/amrut-indian-single-malt-whisky-cask-strength-618-vol-07l-u-poklon-kutiji) 79,50 € |
+| AMRUT KADHAMBAM | [ecuga.com](https://ecuga.com/proizvod/amrut-kadhambam) 119,00 € |
 | Amrut KADHAMBAM Single Malt Whisky 50% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/amrut-kadhambam-single-malt-whisky-50-vol-07l-u-poklon-kutiji) 129,00 € |
 | Amrut PEATED Indian Single Malt Whisky 46% Vol. 0,7l u limenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/amrut-peated-indian-single-malt-whisky-46-vol-07l-u-limenoj-poklon-kutiji) 62,80 € |
 | Amrut PORT PIPE Indian Single Malt Whisky 60% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/amrut-port-pipe-indian-single-malt-whisky-60-vol-07l-u-poklon-kutiji) 240,80 € |
@@ -502,7 +519,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | ANGEL'S ENVY PORT CASK FINISH | [ecuga.com](https://ecuga.com/proizvod/angels-envy-port-cask-finish) 69,00 € |
 | ANGEL'S ENVY SMALL BATCH RELEASE | [ecuga.com](https://ecuga.com/proizvod/angels-envy-small-batch-release) 99,00 € |
 | Angel’s Envy Bourbon – Port Wine Finish 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/angels-envy-bourbon-port-wine-finish-070-l/) 89,00 € |
-| ARDBEG 10 + 2 ČAŠE | [ecuga.com](https://ecuga.com/proizvod/ardbeg-10-2-case) 59,00 € |
+| ARDBEG 10 + 2 ČAŠE | [ecuga.com](https://ecuga.com/proizvod/ardbeg-10-2-case) 50,15 € |
 | Ardbeg 25 YO Islay Single Malt Scotch Whisky 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/ardbeg-twenty-something-23-yo-islay-single-malt-scotch-whisky-463-vol-07l-u-poklon-kutiji) 787,00 € |
 | Ardbeg 5YO Wee Beastie 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/ardbeg-5yo-wee-beastie-070-l/) 52,00 € |
 | Ardbeg AN OA Islay Single Malt Scotch Whisky 46,6% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/ardbeg-an-oa-bbq-smoker-islay-single-malt-scotch-whisky-466-vol-07l-gb) 73,00 € |
@@ -552,22 +569,20 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | BALLANTINE'S FINEST JOHN LENNON EDITION | [ecuga.com](https://ecuga.com/proizvod/ballantines-finest-john-lennon-edition) 21,00 € |
 | Ballantines 10 YO whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-10-yo-whisky) 30,19 € |
 | Ballantines 17 YO whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-17-yo-whisky) 68,25 € |
-| Ballantines 21 YO whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-21-yo-whisky) 140,05 € |
 | Ballantines 21YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/ballantines-21-yo-070-l/) 149,00 € |
 | Ballantines 30 YO whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-30-yo-whisky) 300,00 € |
 | Ballantines 7 YO whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-7-yo-whisky) 20,05 € |
 | Ballantines Finest 1,0l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/ballantines-finest/) 20,49 € |
 | Ballantines whisky gift box + 2 čaše0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-whisky-gift-box-2-case) 17,45 € |
 | Ballantines whisky0.05 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-whisky-2) 1,83 € |
-| Ballantines whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-whisky) 15,99 € |
-| Ballantines whisky1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-whisky-1) 18,79 € |
+| Ballantines whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-whisky) 14,25 € |
+| Ballantines whisky1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ballantines-whisky-1) 18,35 € |
 | Ballantine’s 12 Y.O. 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/ballantines-12-y-o-07l/) 26,24 € |
 | BALLANTINE’S 17YO 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/ballantines-17yo-070-l/) 88,50 € |
 | BALLANTINE’S 21 YO 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/ballantines-21yo-070-l/) 159,50 € |
 | BALLANTINE’S 30 YO 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/ballantines-30yo-070-l/) 369,50 € |
 | BALLANTINE’S FINEST GOLA BOCA 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/ballantines-finest-gola-boca-070-l/) 19,90 € |
 | BALLECHIN 10 | [ecuga.com](https://ecuga.com/proizvod/ballechin-10) 59,00 € |
-| BALVENIE 12 AMERICAN OAK | [ecuga.com](https://ecuga.com/proizvod/balvenie-12-american-oak) 75,00 € |
 | BALVENIE 14 YO 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/balvenie-14-yo-070-l/) 105,50 € |
 | Balvenie 14YO The Week of Peat 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/balvenie-14-years-the-week-of-peat-070-l/) 139,00 € |
 | BALVENIE 16 YO 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/balvenie-16-yo-070-l/) 209,50 € |
@@ -709,9 +724,13 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | CHIVAS REGAL 12YO KARTON 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/chivas-regal-12yo-karton-070-l/) 39,50 € |
 | CHIVAS REGAL 12YO SA LJULJAČKOM 4,50 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/chivas-regal-12yo-450-l/) 239,50 € |
 | CHIVAS REGAL 15YO KARTON 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/chivas-regal-15yo-karton-070-l/) 59,50 € |
+| CHIVAS REGAL 16 CHARLES LECLERC | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-16-charles-leclerc) 69,00 € |
+| CHIVAS REGAL 21 ROYAL SALUTE HARRIS REED | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-21-royal-salute-harris-reed) 259,00 € |
 | CHIVAS REGAL 21 ROYAL SALUTE MIAMI POLO EDITION | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-21-royal-salute-miami-polo-edition) 175,00 € |
 | CHIVAS REGAL 21 ROYAL SALUTE PEATED BLEND | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-21-royal-salute-peated-blend) 204,00 € |
+| CHIVAS REGAL 25 ROYAL SALUTE SMALL BATCH | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-25-small-batch) 399,00 € |
 | CHIVAS REGAL 25YO KUTIJA 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/chivas-regal-25yo-kutija-070-l/) 398,00 € |
+| CHIVAS REGAL 26 ROYAL SALUTE COLHEITA | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-26-royal-salute-colheita) 469,00 € |
 | CHIVAS REGAL 30 ROYAL SALUTE KEY TO KINGDOM | [ecuga.com](https://ecuga.com/proizvod/chivas-regal-30-royal-salute-key-to-kingdom) 529,00 € |
 | Chivas Regal Extra 13 YO Sherry cask 0,70 l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/chivas-13-y-o-sherry-cask-070-l/) 39,99 € |
 | Chivas Regal Royal Salute 21YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/chivas-regal-royal-salute-21-yo-070-l/) 169,00 € |
@@ -728,7 +747,6 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Compass Box ARTIST BLEND Scotch Whisky 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-artist-blend-scotch-whisky-43-vol-07l) 47,11 € |
 | Compass Box FLAMING HEART Blended Malt 7th Limited Edition 2022 48,9% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-flaming-heart-blended-malt-7th-limited-edition-2022-489-vol-07l-u-poklon-kutiji) 199,90 € |
 | Compass Box GLASGOW BLEND Scotch Whisky 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-glasgow-blend-scotch-whisky-43-vol-07l) 45,10 € |
-| Compass Box Glasgow Blend Scotch whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/compass-box-glasgow-blend-scotch-whisky) 37,19 € |
 | Compass Box HEDONISM Blended Grain 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-hedonism-blended-grain-43-vol-07l-u-poklon-kutiji) 94,50 € |
 | Compass Box JUVENILES Blended Malt 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-juveniles-blended-malt-46-vol-07l) 146,49 € |
 | Compass Box OAK CROSS Blended Malt 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-oak-cross-blended-malt-43-vol-07l-u-poklon-kutiji) 71,75 € |
@@ -736,7 +754,6 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Compass Box STRANGER &amp; STRANGER Limited Edition 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-stranger-stranger-spirit-drink-limited-edition-46-vol-07l-u-poklon-kutiji) 207,90 € |
 | Compass Box THE PEAT MONSTER Blended Malt 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-the-peat-monster-blended-malt-46-vol-07l) 61,46 € |
 | Compass Box THE SPANIARD Blended Malt 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-the-spaniard-blended-malt-43-vol-07l-u-poklon-kutiji) 60,20 € |
-| Compass Box The Spice Tree Scotch whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/compass-box-the-spice-tree-scotch-whisky) 55,79 € |
 | Compass Box ULTRAMARINE Extinct Blends Quartet Blended Scotch Whisky 51% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-ultramarine-extinct-blends-quartet-blended-scotch-whisky-51-vol-07l-u-poklon-kutiji) 509,25 € |
 | Compass Box VELLICHOR Blended Scotch Whisky 44,6% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/compass-box-vellichor-blended-scotch-whisky-446-vol-07l-u-poklon-kutiji) 539,00 € |
 | CONNEMARA 12 | [ecuga.com](https://ecuga.com/proizvod/connemara-12) 67,00 € |
@@ -753,7 +770,6 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Dalwhinnie The Distillers Edition Double Matured 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/dalwhinnie-the-distillers-edition-double-matured-43-vol-07l-u-poklon-kutiji) 79,90 € |
 | Dalwhinnie Winter&#039;s Frost GAME OF THRONES House Stark Single Malt Collection 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/dalwhinnie-winters-frost-game-of-thrones-house-stark-single-malt-collection-43-vol-07l-u-poklon-kutiji) 147,70 € |
 | Dalwhinnie WINTER&#039;S GOLD Highland Single Malt Scotch Whisky 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/dalwhinnie-winters-gold-highland-single-malt-scotch-whisky-43-vol-07l-u-poklon-kutiji) 56,20 € |
-| DEWAR'S 21 DOUBLE AGED | [ecuga.com](https://ecuga.com/proizvod/dewars-21-double-aged) 119,00 € |
 | Dewar’s 12 Y.O. Blended Scotch Whisky 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/dewars-12-y-o-blended-scotch-whisky-07l/) 20,99 € |
 | DIMPLE GOLDEN SELECTION | [ecuga.com](https://ecuga.com/proizvod/dimple-golden-selection) 29,00 € |
 | Dimple Golden Selection + GB 40% Vol. 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/dimple-golden-selection-gb-40-vol-07-l) 33,84 € |
@@ -767,7 +783,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Douglas Laing SCALLYWAG Speyside Blended Malt 46% Vol. 4,5l s postoljem | [allez.hr](https://allez.hr/shop/svi-proizvodi/douglas-laing-scallywag-speyside-blended-malt-46-vol-45l-s-postoljem) 319,00 € |
 | Douglas Laing XOP Glen Garioch 35 Years Old Single Cask Malt 1986 50,5% Vol. 0,7l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/douglas-laing-xop-glen-garioch-35-years-old-single-cask-malt-1986-505-vol-07l-u-drvenoj-poklon-kutiji) 948,84 € |
 | DRUMSHANBO SINGLE POT STILL | [ecuga.com](https://ecuga.com/proizvod/drumshanbo-single-pot-still) 45,00 € |
-| DUNSTONE | [ecuga.com](https://ecuga.com/proizvod/dunstone) 9,00 € |
+| DUNSTONE | [ecuga.com](https://ecuga.com/proizvod/dunstone) 12,00 € |
 | Edradour 10 YO Bourbon Cask Vintage 2012 58,2% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/edradour-10-years-old-bourbon-cask-vintage-2012-582-vol-07l-in-giftbox) 121,29 € |
 | Edradour 10 YO Highland Single Malt Scotch Whisky 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/edradour-10-yo-highland-single-malt-scotch-whisky-46-vol-07l-gb) 58,43 € |
 | Edradour 10 YO HOMAGE TO SAMOA Highland Single Malt Scotch Whisky 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/edradour-10-years-old-homage-to-samoa-highland-single-malt-scotch-whisky-46-vol-07l-in) 439,25 € |
@@ -782,7 +798,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Edradour Ballechin SFTC 12 YO Oloroso Sherry Cask Matured 2009 58,4% Vol. 0,5l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/edradour-ballechin-sftc-12-yo-oloroso-sherry-cask-matured-2009-584-vol-05l-u-drvenoj-poklon-kutiji) 115,93 € |
 | Edradour CALEDONIA 12 YO Highland Single Malt Scotch Whisky 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/edradour-caledonia-12-yo-highland-single-malt-scotch-whisky-46-vol-07l-u-poklon-kutiji) 79,62 € |
 | Edradour Sherry Cask Matured Natural Cask Strength 2009 55,9% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/edradour-sherry-cask-matured-natural-cask-strength-2009-559-vol-07l-gb) 149,71 € |
-| ELIJAH CRAIG SMALL BATCH | [ecuga.com](https://ecuga.com/proizvod/elijah-craig-small-batch) 45,00 € · [humidor.hr](https://humidor.hr/hr/proizvod/elijah-craig-small-batch-barrel-proof-070-l/) 49,00 € |
+| ELIJAH CRAIG SMALL BATCH | [ecuga.com](https://ecuga.com/proizvod/elijah-craig-small-batch) 42,00 € · [humidor.hr](https://humidor.hr/hr/proizvod/elijah-craig-small-batch-barrel-proof-070-l/) 49,00 € |
 | Elijah Craig Small Batch Kentucky Bourbon Whisky 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/elijah-craig-small-batch-kentucky-bourbon-whisky-07l/) 43,75 € |
 | Ensō Japanese Whisky 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/enso-japanese-whisky-40-vol-07l) 52,96 € |
 | EZRA BROOKS 99 PROOF | [ecuga.com](https://ecuga.com/proizvod/ezra-brooks-99-proof) 30,00 € |
@@ -794,8 +810,9 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | FOUR ROSES 1,00 L | [ecuga.com](https://ecuga.com/proizvod/four-roses) 27,00 € · [cugaklik.hr](https://www.cugaklik.hr/proizvod/four-roses-100-l/) 34,50 € |
 | Four Roses Bourbon 40% Vol. 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/four-roses-bourbon-40-vol-07-l) 18,58 € |
 | FOUR ROSES SINGLE BARREL 100 PROOF | [ecuga.com](https://ecuga.com/proizvod/four-roses-single-barrel-100-proof) 37,00 € |
-| Four Roses whiskey1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-roses-whiskey) 26,99 € |
-| Fuji Single Blended whiskey0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/fuji-single-blended-whiskey) 80,05 € |
+| Four Roses Single Barrel whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-roses-single-barrel-whisky) 37,55 € |
+| Four Roses Small Batch whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-roses-small-batch-whisky) 32,25 € |
+| Four Roses whiskey1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-roses-whiskey) 27,55 € |
 | Fuji Single Grain whiskey0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/fuji-single-grain-whiskey) 85,05 € |
 | Fujimi The 7 Virtues Blended Japanese Whisky 40% Vol. 0,7l in Giftbox | [allez.hr](https://allez.hr/shop/svi-proizvodi/fujimi-the-7-virtues-blended-japanese-whisky-40-vol-07l-in-giftbox) 51,63 € |
 | FUYU BLENDED JAPANESE WHISKY  0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/fuyu-blended-japanese-whisky-07l/) 45,50 € |
@@ -853,7 +870,6 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Glenfiddich 21 YO GRAN RESERVA Rum Cask Finish Limited Edition 2023 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenfiddich-21-years-old) 264,00 € |
 | Glenfiddich 21 YO RESERVA RUM CASK FINISH Single Malt Scotch Whisky 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenfiddich-21-years-old-reserva-rum-cask-finish-single-malt-scotch-whisky-40-vol-07l-in-giftbox) 255,00 € |
 | Glenfiddich 21YO Gran Reserva  0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/glenfiddich-21yo-gran-reserva-070-l/) 289,00 € · [humidor.hr](https://humidor.hr/hr/proizvod/glenfiddich-21-yo-gran-reserva-070-l/) 289,00 € |
-| Glenfiddich 21YO whisky poklon paket0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/glenfiddich-21yo-whisky-poklon-paket) 295,05 € |
 | Glenfiddich 23 YO GRAND CRU Single Malt Scotch Whisky 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenfiddich-23-yo-grand-cru-single-malt-scotch-whisky-43-vol-07l-u-poklon-kutiji) 359,00 € |
 | Glenfiddich 25 YO RARE OAK Single Malt Scotch Whisky 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenfiddich-25-years-old-rare-oak-single-malt-scotch-whisky-43-vol-07l-in-giftbox) 418,61 € |
 | GLENFIDDICH 26 YO 0,70 L KUTIJA | [cugaklik.hr](https://www.cugaklik.hr/proizvod/glenfiddich-26-yo-070-l-kutija/) 969,50 € |
@@ -879,7 +895,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Glenlivet 18YO Batch Reserva 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/glenlivet-18-yo-batch-reserva-070-l/) 89,00 € |
 | Glenlivet Founder’s Reserve American Oak 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/glenlivet-founders-reserve-american-oak-07l/) 43,75 € |
 | Glenmorangie 12 YO Palo Cortado Barrel Select Release 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-12-yo-palo-cortado-barrel-select-release-46-vol-07l) 99,80 € |
-| Glenmorangie 13 YO Barrel Select Release Cognac Cask Finish 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-13-yo-barrel-select-release-cognac-cask-finish-46-vol-07l) 101,20 € |
+| Glenmorangie 13 YO Barrel Select Release Cognac Cask Finish 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-13-yo-barrel-select-release-cognac-cask-finish-46-vol-07l) 134,00 € |
 | Glenmorangie 15 YO The Cadboll Estate Limited Release 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-15-yo-the-cadboll-estate-limited-release-43-vol-07l-u-poklon-kutiji) 107,20 € |
 | Glenmorangie 16 YO THE NECTAR Highland Single Malt 46% Vol. 0,7l  u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-16-yo-the-nectar-highland-single-malt-46-vol-07l-u-poklon-kutiji) 82,25 € |
 | GLENMORANGIE 18 Y.O. 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/glenmorangie-18-y-o-070-l/) 131,50 € |
@@ -892,11 +908,8 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Glenmorangie A TALE OF WINTER Limited Edition 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-a-tale-of-winter-limited-edition-46-vol-07l-u-poklon-kutiji) 153,00 € |
 | GLENMORANGIE GRAND VINTAGE 1998 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/glenmorangie-grand-vintage-1998-070-l/) 811,50 € |
 | GLENMORANGIE Lasanta 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/skotski-malt-whisky/) 59,50 € |
-| Glenmorangie Lasanta whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/glenmorangie-lasanta-whisky) 52,65 € |
-| Glenmorangie Nectar D'Or whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/glenmorangie-nectar-d-or-whisky) 87,99 € |
 | GLENMORANGIE PIONEER GIFT BOX 0,7 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/glenmorangie-pioneer-gift-box-07-l/) 55,00 € |
 | GLENMORANGIE Quinta Ruban 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/glenmorangie-quinta-ruban-070-l/) 57,50 € |
-| Glenmorangie Quinta Ruban whisky0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/glenmorangie-quinta-ruban-whisky) 59,35 € |
 | Glenmorangie SIGNET Highland Single Malt 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/glenmorangie-signet-highland-single-malt-46-vol-07l-u-poklon-kutiji) 532,00 € |
 | GLENMORANGIE SIGNET SINGLE MALT 0,7 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/glenmorangie-signet-singe-malt-07-l/) 248,50 € |
 | Gordon & MacPhail Linkwood 25YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/gordon-macphail-linkwood-25yo-070-l/) 298,00 € |
@@ -907,7 +920,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Green Spot CHÂTEAU LÉOVILLE BARTON Single Pot Still Irish Whiskey 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/green-spot-chateau-leoville-barton-single-pot-still-irish-whiskey-46-vol-07l-u-poklon-kutiji) 73,20 € |
 | Green Spot Single Pot Still Irish Whiskey 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/green-spot-single-pot-still-irish-whiskey-40-vol-07l-in-giftbox) 58,90 € |
 | HAKUSHU DISTILLER'S RESERVE | [ecuga.com](https://ecuga.com/proizvod/hakushu-distillers-reserve) 129,00 € |
-| HATOZAKI 12 PURE MALT SMALL BATCH | [ecuga.com](https://ecuga.com/proizvod/hatozaki-12-pure-malt-small-batch) 99,00 € |
+| HATOZAKI 12 SMALL BATCH | [ecuga.com](https://ecuga.com/proizvod/hatozaki-12-pure-malt-small-batch) 99,00 € |
 | Hatozaki Japanese Blended Whisky 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/hatozaki-japanese-blended-whisky-40-vol-07l1) 37,31 € |
 | HEAVEN'S DOOR DOUBLE BARREL | [ecuga.com](https://ecuga.com/proizvod/heavens-door-double-barrel) 59,00 € |
 | HIBIKI HARMONY | [ecuga.com](https://ecuga.com/proizvod/hibiki-harmony) 119,00 € |
@@ -932,7 +945,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | HOLLADAY RICKHOUSE PROOF | [ecuga.com](https://ecuga.com/proizvod/holladay-rickhouse-proof) 89,00 € |
 | Jack Daniel&#039;s GENTLEMAN JACK Tennessee Whiskey 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/jack-daniels-gentleman-jack-tennessee-whiskey-40-vol-07l) 38,15 € |
 | Jack Daniel&#039;s Tennessee Whiskey Guitar Case Edition 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/jack-daniels-tennessee-whiskey-guitar-case-edition-40-vol-07l-u-poklon-kutiji) 105,98 € |
-| JACK DANIEL'S + 2 ČAŠE | [ecuga.com](https://ecuga.com/proizvod/jack-daniels-2-case) 29,00 € |
+| JACK DANIEL'S + 2 ČAŠE | [ecuga.com](https://ecuga.com/proizvod/jack-daniels-2-case) 23,80 € |
 | Jack Daniels 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/jack-daniels-070-l/) 21,00 € |
 | Jack Daniels Blackberry 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/jack-daniels-blackberry-07l/) 25,00 € |
 | Jack Daniels Fire 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/jack-daniels-fire-07l/) 25,00 € |
@@ -959,7 +972,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Jameson 18 YO Triple Distilled Irish Whiskey 46% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/jameson-bow-street-18-years-old-triple-distilled-irish-whiskey-cask-strength-551-vol-07l-in-giftbox) 169,50 € |
 | JAMESON 18YO DRVENA KUTIJA 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/jameson-18yo-drvena-kutija-070-l/) 159,50 € |
 | Jameson 4,50l + ljuljačka | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/jameson-450l-ljuljacka/) 149,99 € |
-| JAMESON BLACK BARREL + 1 ČAŠA | [ecuga.com](https://ecuga.com/proizvod/jameson-black-barrel-1-casa) 42,00 € |
+| JAMESON BLACK BARREL + 1 ČAŠA | [ecuga.com](https://ecuga.com/proizvod/jameson-black-barrel-1-casa) 35,70 € |
 | JAMESON BLACK BARREL + 2 ČAŠE 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/jameson-black-barrel-2-case-070-l/) 49,90 € |
 | JAMESON BLACK BARREL KARTON 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/jameson-black-barrel-karton-070-l/) 48,50 € |
 | Jameson BLACK BARREL Triple Distilled Irish Whiskey 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/jameson-black-barrel-triple-distilled-irish-whiskey-40-vol-07l) 42,35 € |
@@ -981,7 +994,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | JIM BEAM RYE 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/jim-beam-rye-07-0l/) 26,50 € |
 | John Walker & Sons King George V 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/john-walker-sons-king-george-v-070-l/) 595,00 € |
 | John Walker &amp; Sons KING George V Blended Scotch Whisky 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/john-walker-sons-king-george-v-blended-scotch-whisky-43-vol-07l-upoklon-kutiji) 635,00 € |
-| JOHNNIE WALKER 18 THE ULTIMATE | [ecuga.com](https://ecuga.com/proizvod/johnnie-walker-18-the-ultimate) 96,00 € |
+| JOHNNIE WALKER 18 ULTIMATE | [ecuga.com](https://ecuga.com/proizvod/johnnie-walker-18-the-ultimate) 96,00 € |
 | JOHNNIE WALKER 18 YO 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/johnnie-walker-18-yo-070-l/) 147,50 € |
 | Johnnie Walker 18 YO Blended Scotch Whisky 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/johnnie-walker-the-pursuit-of-the-ultimate-18-years-old-blend-40-vol-07l-u-poklon-kutiji) 106,40 € |
 | Johnnie Walker 18YO Ultimate 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/johnnie-walker-18-yo-ultimate-070-l/) 99,00 € |
@@ -1041,7 +1054,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | KAVALAN SOLIST VINHO BARRIQUE | [ecuga.com](https://ecuga.com/proizvod/kavalan-solist-vinho-barrique) 189,00 € |
 | Kavalan SOLIST Vinho Barrique Cask Strength Limited Edition 56,3% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/kavalan-solist-vinho-barrique-cask-strength-limited-edition-563-vol-07l-u-poklon-kutiji) 154,20 € |
 | KAVALAN TRIPLE SHERRY CASK | [tipsy.hr](https://tipsy.hr/zestice/kavalan-triple-sherry-cask/) 97,99 € · [ecuga.com](https://ecuga.com/proizvod/kavalan-triple-sherry-cask) 99,00 € |
-| KAVALAN TRIPLE SHERRY CASK HORSE EDITION + ČAŠA | [ecuga.com](https://ecuga.com/proizvod/kavalan-triple-sherry-cask-horse-edition-casa) 104,00 € |
+| KAVALAN TRIPLE SHERRY CASK HORSE EDITION + ČAŠA | [ecuga.com](https://ecuga.com/proizvod/kavalan-triple-sherry-cask-horse-edition-casa) 88,40 € |
 | Kavalan TRIPLE SHERRY CASK Single Malt Whisky 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/kavalan-triple-sherry-cask-single-malt-whisky-40-vol-07l-u-poklon-kutiji) 112,00 € |
 | Kensei Blended Japanese Whiskey 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/kensei-blended-japanese-whiskey-07l/) 46,24 € |
 | KENSEI Blended Japanese Whisky 40% Vol. 0,7l in Giftbox | [allez.hr](https://allez.hr/shop/svi-proizvodi/kensei-blended-japanese-whisky-40-vol-07l-in-giftbox) 52,96 € |
@@ -1075,7 +1088,6 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Kujira Ryukyu 5 YO WHITE OAK VIRGIN CASK Whisky 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/kujira-ryukyu-5-yo-white-oak-virgin-cask-whisky-43-vol-07l-u-poklon-kutiji) 86,40 € |
 | Kura The Whisky Blended Malt Rum Cask Finish 40% Vol. 0,7l in Giftbox | [allez.hr](https://allez.hr/shop/svi-proizvodi/kura-the-whisky-blended-malt-rum-cask-finish-40-vol-07l-in-giftbox) 98,61 € |
 | Kura The Whisky Pure Malt 40% Vol. 0,7l in Giftbox | [allez.hr](https://allez.hr/shop/svi-proizvodi/kura-the-whisky-pure-malt-40-vol-07l-in-giftbox) 91,18 € |
-| KURAYOSHI PURE MALT 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/kurayoshi-pure-malt-07l/) 99,90 € |
 | KURAYOSHI SHERRY CASK PURE MALT 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/kurayoshi-sherry-cask-pure-malt-07l/) 89,90 € |
 | Lagavulin 12 YO Special Release 0,70l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/lagavulin-12-y-o-special-release-070l/) 199,99 € |
 | Lagavulin 12 YO THE INK OF LEGENDS Special Release 2023 56,4% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/lagavulin-12-years-old-the-ink-of-legends-special-release) 239,00 € |
@@ -1178,7 +1190,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Nikka THE NIKKA Tailored Premium Blended Whisky 43% Vol. 0,7l  u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/nikka-the-nikka-premium-blended-whisky-43-vol-07l-u-poklon-kutiji) 109,90 € |
 | Nikka Whisky From the Barrel 80th Anniversary Edition 51,4% 3 l + postolje s pipetom | [allez.hr](https://allez.hr/shop/svi-proizvodi/nikka-whisky-from-the-barrel-80th-anniversary-edition-514-3-l-postolje-sa-pipetom) 373,95 € |
 | Nikka Whisky Taketsuru PURE MALT 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/nikka-whisky-taketsuru-pure-malt-43-vol-07l-u-poklon-kutiji) 81,00 € |
-| Nikka Yoichi Single Malt Whisky 45% Vol. 0,7 l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/nikka-yoichi-single-malt-whisky-45-vol-07-l-u-poklon-kutiji) 83,18 € |
+| Nikka Yoichi Single Malt Whisky 45% Vol. 0,7 l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/nikka-yoichi-single-malt-whisky-45-vol-07-l-u-poklon-kutiji) 83,20 € |
 | No3 Hyde Single Grain 6 YO 0,7l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/no3-hyde-single-grain-6yo/) 45,81 € |
 | Oban 12 YO Special Release 0,70l | [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/oban-12-y-o-special-release-070l/) 129,86 € |
 | Oban Bay Reserve GAME OF THRONES The Night&#039;s Watch 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/oban-bay-reserve-game-of-thrones-the-nights-watch-43-vol-07l-u-poklon-kutiji) 191,10 € |
@@ -1222,13 +1234,13 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Signatory Vintage Caol Ila 18YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/signatory-vintage-caol-ila-18yo-070-l/) 230,50 € |
 | Signatory Vintage GLENGLASSAUGH 40 YO 40,9% Vol. 0,7l u drvenoj poklon kutiji s 2 čaše | [allez.hr](https://allez.hr/shop/svi-proizvodi/signatory-vintage-glenglassaugh-40-yo-409-vol-07l-u-drvenoj-poklon-kutiji-s-2-case) 429,75 € |
 | Signatory Vintage Mortlach 11YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/signatory-vintage-mortlach-11yo-070-l/) 69,00 € |
-| Sir Edmond – Bourbon Vanilla Infused Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/sir-edmond-gin/) 35,99 € |
+| Sir Edmond – Bourbon Vanilla Infused Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/sir-edmond-gin/) 39,99 € |
 | Smokehead Islay Single Malt Scotch Whisky 43% Vol. 0,7l u limenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/smokehead-islay-single-malt-scotch-whisky-43-vol-07l-in-tinbox) 44,13 € |
 | Smokehead RUM REBEL Rum Cask XLE Islay Single Malt 58% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/smokehead-rum-rebel) 99,50 € |
 | Smokehead RUM RIOT Islay Single Malt Scotch Whisky 43% Vol. 0,7l u limenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/smokehead-rum-riot-islay-single-malt-scotch-whisky-43-vol-07l-in-tinbox) 54,00 € |
 | Smokehead SHERRY BOMB Islay Single Malt Scotch Whisky 48% Vol. 0,7l u limenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/smokehead-sherry-bomb-islay-single-malt-scotch-whisky) 89,00 € |
 | Smokehead TEQUILA CASK TERMINADO Islay Single Malt Whisky Limited Edition 43% Vol. 0,7 u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/smokehead-tequila-cask-terminado-islay-single-malt-whisky-limited-edition-43-vol-07) 82,00 € |
-| Springbank 10 YO Campbeltown Single Malt Scotch Whisky 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/springbank-10-yo-campbeltown-single-malt-scotch-whisky-46-vol-07l) 145,80 € |
+| Springbank 10 YO Campbeltown Single Malt Scotch Whisky 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/springbank-10-yo-campbeltown-single-malt-scotch-whisky-46-vol-07l) 157,00 € |
 | Springbank 100° Proof 5 YO Campbeltown Single Malt Scotch Whisky 57,1% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/springbank-100-proof-5-yo-campbeltown-single-malt-scotch-whisky-571-vol-07l) 199,00 € |
 | Springbank Longrow 100° Proof Peated Campbeltown Single Malt Scotch Whisky 57,1% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/springbank-longrow-100-proof-peated-campbeltown-single-malt-scotch-whisky-571-vol-07l) 161,40 € |
 | Springbank Longrow Peated Campbeltown Single Malt Scotch Whisky 46% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/springbank-longrow-peated-campbeltown-single-malt-scotch-whisky-46-vol-07l) 81,90 € |
@@ -1334,7 +1346,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | The Dalmore KING ALEXANDER III Highland Single Malt Scotch Whisky 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/the-dalmore-king-alexander-iii) 309,00 € |
 | The Dalmore LUCEO Highland Single Malt Scotch Whisky 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/the-dalmore-luceo-highland-single-malt-scotch-whisky-40-vol-07l-u-poklon-kutiji) 96,36 € |
 | The Dalmore PORT WOOD RESERVE Highland Single Malt Scotch Whisky 46,5% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/the-dalmore-port-wood-reserve-highland-single-malt-scotch-whisky-465-vol-07l-u-poklon-kutiji) 99,99 € |
-| The Dalmore The Quartet 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/the-dalmore-the-quartet-070-l/) 89,90 € · [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/the-dalmore-the-quartet-10l/) 95,86 € · [humidor.hr](https://humidor.hr/hr/proizvod/the-dalmore-the-quartet-100-l/) 109,00 € |
+| The Dalmore The Quartet 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/the-dalmore-the-quartet-070-l/) 89,90 € · [tipsy.hr](https://tipsy.hr/zestice/whiskey-zestice/the-dalmore-the-quartet-10l/) 95,86 € |
 | The Dalmore THE QUARTET Highland Single Malt Scotch Whisky 41,5% Vol. 1l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/the-dalmore-12-yo-highland-single-malt-scotch-whisky-40-vol-07l-u-poklon-kutiji) 126,00 € |
 | THE DEAD RABBIT 5 YO WHISKEY  0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/the-dead-rabbit-5-yo-whiskey-070-l/) 40,50 € |
 | THE DUBLINER IRISH WHISKEY 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/the-dubliner-irish-whiskey-070-l/) 31,50 € |
@@ -1540,11 +1552,13 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | YOICHI SINGLE MALT 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/yoichi-single-malt-070-l/) 119,50 € |
 | YURA 10 Y.O. WHISKY 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/yura-10-y-o-whisky-070-l/) 45,50 € |
 
-### Brandy / cognac (119, od toga 1 novo od prošlog scana)
+### Brandy / cognac (120, od toga 3 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 Liker Cherry Brandy Maraska0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-cherry-brandy-maraska) 12,49 € |
+| 🆕 Calvados Château du Breuil Réserve des Seigneurs XO 20YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/calvados-chateau-du-breuil-reserve-des-seigneurs-xo-20yo-070-l/) 99,00 € |
+| 🆕 Camus Rarissimes 40 YO Cognac 40% Vol. 0,7 l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/camus-rarissimes-40-yo-cognac-40-vol-07-l-u-drvenoj-poklon-kutiji) 949,50 € |
+| 🆕 Courvoisier XO ROYAL Le Cognac de Napoléon 40% vol. 0.7 l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/courvoisier-xo-royal-le-cognac-de-napoleon-40-vol-07-l-u-poklon-kutiji) 286,60 € |
 | Ableforth's Cherry Brandy (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1189-ableforth039s-cherry-brandy) 37,49 € |
 | Asbach 15 Jears 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/asbach-15-jears-40-vol-07l) 56,30 € |
 | Asbach 8 Years  40% Vol. 0,7l  u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/asbach-8-years-40-vol-07l-u-poklon-kutiji) 43,50 € |
@@ -1565,7 +1579,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | BOULARD GRAND SOLAGE | [ecuga.com](https://ecuga.com/proizvod/boulard-grand-solage) 26,00 € |
 | Brandy Vecchia Dalmacijavino1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/brandy-vecchia-dalmacijavino) 11,49 € |
 | Camus CARIBBEAN EXPEDITION Cognac 45,3% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/camus-caribbean-expedition-cognac-453-vol-07l-u-poklon-kutiji) 155,58 € |
-| Camus Cognac RETURN TO SAINT-AULAYE Vintage 2016 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/camus-cognac-return-to-saint-aulaye-vintage-2016-43-vol-07l-u-poklon-kutiji) 157,80 € |
+| Camus Cognac RETURN TO SAINT-AULAYE Vintage 2016 43% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/camus-cognac-return-to-saint-aulaye-vintage-2016-43-vol-07l-u-poklon-kutiji) 199,00 € |
 | CAMUS ILE DE RE | [ecuga.com](https://ecuga.com/proizvod/camus-ile-de-re) 50,00 € |
 | Camus Michel Camus Royale Cognac 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/camus-michel-camus-royale-cognac-40-vol-07l-u-poklon-kutiji) 723,00 € |
 | Camus VERY SPECIAL Intensely Aromatic Cognac 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/camus-very-special-intensely-aromatic-cognac-40-vol-07l) 46,88 € |
@@ -1578,14 +1592,13 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Clés des Ducs Vieil Armagnac V.S.O.P. 40% Vol. 0,7l + GB | [allez.hr](https://allez.hr/shop/svi-proizvodi/cles-des-ducs-vieil-armagnac-vsop-40-vol-07l-gb) 35,30 € |
 | CLÉS DES DUCS VSOP | [ecuga.com](https://ecuga.com/proizvod/cles-des-ducs-vsop) 34,00 € |
 | Cognac Leyrat ASSEMBLAGE N° 1 Single Estate Cognac 42% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cognac-leyrat-assemblage-n-1-single-estate-cognac-42-vol-07l-u-poklon-kutiji) 52,96 € |
-| Cognac Leyrat EXTRA Glory Single Estate Cognac 45% Vol. 0,7l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cognac-leyrat-extra-glory-single-estate-cognac-45-vol-07l-u-drvenoj-poklon-kutiji) 547,61 € |
+| Cognac Leyrat EXTRA Glory Single Estate Cognac 45% Vol. 0,7l u drvenoj poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cognac-leyrat-extra-glory-single-estate-cognac-45-vol-07l-u-drvenoj-poklon-kutiji) 548,00 € |
 | Cognac Leyrat V.S.O.P. Réserve Single Estate Cognac 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cognac-leyrat-vsop-reserve-single-estate-cognac-40-vol-07l-u-poklon-kutiji) 59,59 € |
-| Cognac Leyrat X.O. Elite Single Estate Cognac 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cognac-leyrat-xo-elite-single-estate-cognac-40-vol-07l-u-poklon-kutiji) 169,35 € |
+| Cognac Leyrat X.O. Elite Single Estate Cognac 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cognac-leyrat-xo-elite-single-estate-cognac-40-vol-07l-u-poklon-kutiji) 189,00 € |
 | Cognac Martell VSOP + 2 čaše0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cognac-martell-vsop-2-case) 62,99 € |
 | Cognac St-Remy French0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cognac-st-remy-french#related) 14,60 € |
 | Courvoisier V.S.O.P. cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/courvoisier-v-s-o-p-cognac) 64,99 € |
-| Courvoisier VS cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/courvoisier-vs-cognac) 38,99 € |
-| Courvoisier XO cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/courvoisier-xo-cognac) 208,29 € |
+| Courvoisier XO cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/courvoisier-xo-cognac#related) 208,29 € |
 | Dartigalongue Armagnac Carafe JENS (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2458-dartigalongue-armagnac-carafe-jens) 72,80 € |
 | Dartigalongue Armagnac Cuvée Louis Philippe 180 (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2461-dartigalongue-armagnac-cuve-louis-philippe-180) 350,20 € |
 | Dartigalongue Armagnac VSOP (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2455-dartigalongue-armagnac-vsop) 39,00 € |
@@ -1597,7 +1610,6 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | FRANCOIS VOYER XO GOLD COGNAC 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/francois-voyer-xo-gold-cognac-07l/) 129,50 € |
 | FRAPIN 1270 | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-1270-070-l/) 47,50 € · [ecuga.com](https://ecuga.com/proizvod/frapin-1270) 52,00 € |
 | Frapin 15 Ans d’Age 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-15-ans-dage-070-l/) 109,00 € |
-| Frapin 1990 30YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-1990-30yo-070-l/) 195,00 € |
 | Frapin 1995 25YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-1995-25-ans-070-l/) 185,00 € |
 | Frapin Extra 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-extra-070-l/) 619,00 € |
 | Frapin Millesime 1997 27YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-millesime-1997-27yo-070-l/) 185,00 € |
@@ -1605,7 +1617,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Frapin Plume 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/frapin-plume-070-l/) 2830,00 € |
 | Gastro Brioni brandy0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gastro-brioni-brandy) 54,35 € |
 | GAUTIER EXTRA 1755 | [ecuga.com](https://ecuga.com/proizvod/gautier-extra-1755) 149,00 € |
-| Giffard Creme Cherry Brandy Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-creme-cherry-brandy-liker-07l/) 11,13 € |
+| Giffard Creme Cherry Brandy Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-creme-cherry-brandy-liker-07l/) 15,49 € |
 | Grand Marnier Révélation Grande Cuvée 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/grand-marnier-revelation-grande-cuvee-40-vol-07l-u-poklon-kutiji) 820,00 € |
 | Hennessy JAMES HENNESSY Cognac 40% Vol. 1l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/hennessy-james-hennessy-cognac-40-vol-1l-u-poklon-kutiji) 215,60 € |
 | Hennessy Paradis cognac gift box0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-paradis-cognac-gift-box) 9,99 € |
@@ -1614,15 +1626,15 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Hennessy V.S.O.P Cognac Luminous (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1789-hennessy-vsop-cognac-luminous) 73,50 € |
 | HENNESSY V.S.O.P NBA 2022 Edition 0,70 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/hennessy-v-s-o-p-nba-2022-edition-070-l/) 65,80 € |
 | HENNESSY V.S.O.P NBA 2024 EDITION 0,70L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/hennessy-v-s-o-p-nba-2024-070l/) 86,50 € |
-| Hennessy V.S.O.P Privilège Cognac (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1068-hennessy-vsop-privilge-cognac) 58,68 € |
-| Hennessy Very Special Cognac (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-508-hennessy-very-special-cognac) 32,85 € |
+| Hennessy V.S.O.P Privilège Cognac (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1068-hennessy-vsop-privilge-cognac) 65,20 € |
+| Hennessy Very Special Cognac (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-508-hennessy-very-special-cognac) 36,50 € |
 | Hennessy Very Special Cognac Flask (0,20L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-694-hennessy-very-special-cognac-flask) 10,50 € |
 | Hennessy Very Special Cognac Luminous (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-869-hennessy-very-special-cognac-luminous) 43,80 € |
 | Hennessy Very Special Cognac Naked  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2160-hennessy-very-special-cognac-naked) 35,50 € |
 | Hennessy Very Special STEPHANE ASHPOOL Cognac 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/hennessy-very-special-stephane-ashpool-cognac-40-vol-07l) 66,50 € |
 | Hennessy VS 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/hennessy-vs-40-vol-07-l) 52,50 € |
 | Hennessy VS cognac gift box0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-vs-cognac-gift-box) 36,35 € |
-| Hennessy VS Cognac Luminous0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-vs-cognac-luminous) 48,49 € |
+| Hennessy VS Cognac Luminous0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-vs-cognac-luminous#related) 48,49 € |
 | Hennessy VSOP Cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-vsop-cognac) 71,45 € |
 | Hennessy X.O Cognac by Marc Newson  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1368-hennessy-xo-cognac-by-marc-newson) 210,00 € |
 | Hennessy X.O Cognac Luminous (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1790-hennessy-xo-cognac-luminous) 205,00 € |
@@ -1636,12 +1648,13 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Kyrö SAUNA STORIES Apricot Brandy Cask Finish No. 2 51% vol. 0.7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/kyro-sauna-stories-apricot-brandy-cask-finish-no-2-51-vol-07l-u-poklon-kutiji) 129,90 € |
 | LEPANTO 12 | [ecuga.com](https://ecuga.com/proizvod/lepanto-12) 35,00 € |
 | LEPANTO O.V. | [ecuga.com](https://ecuga.com/proizvod/lepanto-ov) 37,00 € |
+| Liker Cherry Brandy Maraska0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-cherry-brandy-maraska) 12,49 € |
 | Mandarine Napoleon Grande 0,70l | [tipsy.hr](https://tipsy.hr/zestice/cognac-zestice/mandarine-napoleon-grande-070l/) 33,25 € |
-| Martell Chanteloup XXO Cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-chanteloup-xxo-cognac) 480,05 € |
+| Martell Chanteloup XXO Cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-chanteloup-xxo-cognac#related) 480,05 € |
 | Martell Cohiba Cognac gift box0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-cohiba-cognac-gift-box) 849,99 € |
 | Martell Cordon Bleu cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-cordon-bleu-cognac) 200,00 € |
 | Martell V.S.O.P. Aged in Red Barrels 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/martell-vsop-medailion-40-07-l) 63,50 € |
-| Martell VS cognac + 2 čaše0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-vs-cognac-2-case#related) 35,75 € |
+| Martell VS cognac + 2 čaše0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-vs-cognac-2-case) 35,75 € |
 | Martell VS cognac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-vs-cognac) 31,45 € |
 | Martell XO cognac gift box0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/martell-xo-cognac-gift-box) 240,05 € |
 | Martell XO Extra Old Cognac 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/martell-xo-extra-old-cognac-40-07-l-gb) 235,00 € |
@@ -1664,24 +1677,23 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Rémy Martin 1738 ACCORD ROYAL Cognac Fine Champagne 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/remy-martin-1738-accord-royal-cognac-fine-champagne-40-vol-07l-u-poklon-kutiji) 72,50 € |
 | Tariquet Armagnac VSOP 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/tariquet-armagnac-vsop-40-vol-07l-gb) 36,50 € |
 
-### Gin (222, od toga 6 novo od prošlog scana)
+### Gin (223, od toga 6 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 Empire gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/empire-gin) 12,55 € |
-| 🆕 ENGINE GIN | [ecuga.com](https://ecuga.com/proizvod/engine-gin) 36,00 € · [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/engine-gin-07l/) 38,36 € |
-| 🆕 FIFTY POUNDS | [ecuga.com](https://ecuga.com/proizvod/fifty-pounds) 29,00 € |
-| 🆕 GIN LANE 1751 CLEMENTINE | [ecuga.com](https://ecuga.com/proizvod/gin-lane-1751-clementine) 20,00 € |
-| 🆕 Rebel gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rebel-gin) 16,55 € |
-| 🆕 Three Sixty Original vodka + čaša, gift box0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/three-sixty-original-vodka-casa-gift-box) 15,83 € |
+| 🆕 Beefeater Pink gin + čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-pink-gin-casa) 14,69 € |
+| 🆕 BOTANIST | [ecuga.com](https://ecuga.com/proizvod/the-botanist) 43,00 € |
+| 🆕 CANNABIS SATIVA GIN + MJEŠALICA I KALUP ZA LED | [ecuga.com](https://ecuga.com/proizvod/cannabis-sativa-gin-mjesalica-i-kalup-za-led) 29,75 € |
+| 🆕 Finsbury Wild Strawberry gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/finsbury-wild-strawberry-gin-1) 14,35 € |
+| 🆕 Mombasa Club Lemon gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/mombasa-club-lemon-gin) 14,50 € |
+| 🆕 Monkey 47 Sloe gin0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/monkey-47-sloe-gin) 26,10 € |
 | 1244 Islands Gin (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2092-1244-islands-gin) 46,50 € |
 | 5 Corners gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/5-corners-gin) 19,05 € |
 | Ableforth&#039;s Bathtub Sloe Gin 33,8% Vol. 0,5l | [allez.hr](https://allez.hr/shop/svi-proizvodi/bathtub-sloe-gin-338-vol-05-l) 42,20 € |
 | Ableforth's Bathtub gin  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1116-ableforth039s-bathtub-gin) 31,50 € |
 | Ableforth's Bathtub Gin Old Tom  (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1117-ableforth039s-bathtub-gin-old-tom) 28,50 € |
 | ALKKEMIST | [ecuga.com](https://ecuga.com/proizvod/alkkemist) 43,00 € |
-| Alkkemist gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/alkkemist-gin) 35,54 € |
-| AMAZZONI | [ecuga.com](https://ecuga.com/proizvod/amazzoni) 38,00 € |
+| Alkkemist gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/alkkemist-gin) 36,29 € |
 | Amuerte COCA GIN  Green Edition 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/amuerte-coca-gin-green-edition-43-vol-07l) 72,30 € |
 | Amuerte COCA GIN  Red Edition 43% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/amuerte-coca-gin-red-edition-43-vol-07l) 75,25 € |
 | Amuerte COCA GIN - Black Edition 43% Vol. 0,7l u poklon kutiji s 2 čaše | [allez.hr](https://allez.hr/shop/svi-proizvodi/amuerte-coca-gin-black-edition-43-vol-07l-u-poklon-kutiji-s-2-case) 99,00 € |
@@ -1690,7 +1702,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Aperitivo Spritz & Roll Originale koktel0.75 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/aperitivo-spritz-roll-originale-koktel) 7,05 € |
 | Asbach Original 3 Years 38% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/asbach-original-3-years-38-vol-07l) 21,10 € |
 | Au Vodka Original0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/au-vodka-original) 44,99 € |
-| Aura Gin Karbun Limited Sea Edition 0,7l | [tipsy.hr](https://tipsy.hr/zestice/aura-gin-karbun-limited-sea-edition-07l/) 26,44 € |
+| Aura Gin Karbun Limited Sea Edition 0,7l | [tipsy.hr](https://tipsy.hr/zestice/aura-gin-karbun-limited-sea-edition-07l/) 43,99 € |
 | Aura Premium Gin s Bijelim Tartufom 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/aura-premium-gin-s-bijelim-tartufom-07l/) 99,99 € |
 | AVIATION | [ecuga.com](https://ecuga.com/proizvod/aviation) 32,00 € |
 | Aviation Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/aviation-gin-070l/) 33,99 € |
@@ -1700,21 +1712,21 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Beefeater Blood Orange gin + čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-blood-orange-gin-casa) 23,45 € |
 | Beefeater Blood Orange gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-blood-orange-gin) 20,85 € |
 | Beefeater gin + čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-gin-casa) 23,45 € |
-| Beefeater Gin 0,7l + čaša | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-gin-07l-casa/) 17,81 € |
+| Beefeater Gin 0,7l + čaša | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-gin-07l-casa/) 22,99 € |
 | Beefeater gin0.05 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-gin-2) 1,95 € |
 | Beefeater gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-gin) 17,59 € |
 | Beefeater gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-gin-1) 22,99 € |
 | Beefeater London Dry Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-london-dry-gin/) 16,99 € · [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-gin-london-dry/) 25,29 € |
 | BEEFEATER PINK | [ecuga.com](https://ecuga.com/proizvod/beefeater-pink) 20,00 € |
 | Beefeater Pink gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-pink-gin) 18,59 € |
-| Beefeater Pink Strawberry 0,70l + čaša | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-pink-strawberry-070l-casa/) 19,00 € |
-| Beefeater Pink Strawberry Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-pink-gin-070l/) 19,49 € |
-| Beefeater Zesty Lemon Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-zesty-lemon-070l/) 18,70 € |
+| Beefeater Pink Strawberry 0,70l + čaša | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-pink-strawberry-070l-casa/) 23,99 € |
+| Beefeater Pink Strawberry Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-pink-gin-070l/) 21,99 € |
+| Beefeater Zesty Lemon Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/beefeater-zesty-lemon-070l/) 20,78 € |
 | Beefeater Zesty Lemon gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/beefeater-zesty-lemon-gin) 18,19 € |
-| Belvedere Organic Infusion Pear& Ginger 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/belvedere-organic-infusion-pear-ginger-07l/) 42,43 € |
+| Belvedere Organic Infusion Pear& Ginger 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/belvedere-organic-infusion-pear-ginger-07l/) 52,11 € |
 | Belvedere Organic Infusions Pear & Ginger (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1769-belvedere-organic-infusions-pear--ginger) 24,25 € |
-| Berkeley Square Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/berkeley-square-gin-07l/) 69,25 € |
-| Berrypickers Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/berrypickers-gin/) 19,30 € |
+| Berkeley Square Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/berkeley-square-gin-07l/) 111,25 € |
+| Berrypickers Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/berrypickers-gin/) 24,99 € |
 | Bickens gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bickens-gin) 23,49 € |
 | Bickens Pink gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bickens-pink-gin) 18,75 € |
 | Big Kahuna Gin Alcohol Free 0,7l | [tipsy.hr](https://tipsy.hr/sokovi/big-kahuna-gin-alcohol-free-07l/) 31,25 € |
@@ -1729,10 +1741,10 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Bombay Bramble Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/bombay-bramble-gin-070l/) 27,99 € |
 | Bombay Sapphire gin + čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bombay-sapphire-gin-casa) 24,05 € |
 | Bombay Sapphire Gin 40P0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bombay-sapphire-gin-40p) 21,99 € |
-| Bombay Sapphire Star of Bombay 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/bombay-sapphire-star-of-bombay-07l/) 31,38 € |
+| Bombay Sapphire Star of Bombay 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/bombay-sapphire-star-of-bombay-07l/) 43,81 € |
 | BOMBAY SAPPHIRE SUNSET EDITION 0,70 L 43% | [cugaklik.hr](https://www.cugaklik.hr/proizvod/bombay-sapphire-sunset-edition-070-l/) 39,50 € |
-| Brecon Botanicals Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/brecon-gin-botanicals/) 27,26 € |
-| Brecon Chocolate Orange Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/brecon-chocolate-orange-gin-07l/) 22,43 € |
+| Brecon Botanicals Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/brecon-gin-botanicals/) 32,99 € |
+| Brecon Chocolate Orange Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/brecon-chocolate-orange-gin-07l/) 27,50 € |
 | Brockmans Agave Cut Gin  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2837-brockmans-agave-cut-gin) 44,00 € |
 | Brockmans Intensely Smooth Gin (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2836-brockmans-intensely-smooth-gin) 31,50 € |
 | Broker&#039;s Premium PINK Gin 40% 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/brokers-premium-pink-gin-40-07-l) 23,62 € |
@@ -1765,9 +1777,12 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | EDEN MILL PASSION GIN | [ecuga.com](https://ecuga.com/proizvod/eden-mill-passion-gin) 29,00 € |
 | Edinburgh Rhubarb and Ginger Liqueur Gin 20% 0,5 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/edinburgh-rhubarb-and-ginger-liqueur-gin-20-05-l) 33,18 € |
 | Elephant Sloe Gin 35% 0,5 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/elephant-sloe-gin-35-05-l) 49,65 € |
+| Empire gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/empire-gin) 12,55 € |
+| ENGINE GIN | [ecuga.com](https://ecuga.com/proizvod/engine-gin) 36,00 € · [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/engine-gin-07l/) 38,36 € |
 | ETSU GIN 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/etsu-gin-07l/) 38,30 € |
 | ETSU GIN DOUBLE ORANGE 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/etsu-gin-double-orange-07l/) 37,90 € |
 | ETSU GIN PACIFIC OCEAN WATER 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/etsu-gin-pacific-ocean-water-07l/) 39,30 € |
+| FIFTY POUNDS | [ecuga.com](https://ecuga.com/proizvod/fifty-pounds) 29,00 € |
 | Finsbury London Dry gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/finsbury-london-dry-gin-1) 9,79 € |
 | Finsbury London Dry gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/finsbury-london-dry-gin) 12,99 € |
 | Four Monkeys Gin1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/four-monkeys-gin) 11,49 € |
@@ -1784,26 +1799,25 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Gin Dubrovnik Expression 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/gin-dubrovnik-expression-070-l/) 47,00 € |
 | GIN GUNPOWDER SARDINIAN CITRUS KERAMIČKA BOCA 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/gin-gunpowder-sardinian-citrus-keramicka-boca-07l/) 39,90 € |
 | Gin Hendricks0.35 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gin-hendricks) 14,15 € |
+| GIN LANE 1751 CLEMENTINE | [ecuga.com](https://ecuga.com/proizvod/gin-lane-1751-clementine) 20,00 € |
 | Gin Mare 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-mare/) 46,99 € |
 | Gin Mare Capri 0.7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-mare-capri-0-7/) 59,99 € |
 | GIN MARE Gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gin-mare-gin) 47,05 € |
 | Gin Mare Lanterna 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-mare-lanterna/) 61,99 € |
 | Gin Mare Mediterranean Gin 42,7% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/gin-mare-427-07-l) 46,65 € |
 | Gin Mare Mediterranean Gin 42,7% Vol. 0,7l u poklon kutiji sa čašom | [allez.hr](https://allez.hr/shop/svi-proizvodi/gin-mare-2) 54,20 € |
-| Gin Plymouth 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-plymouth-07l/) 40,23 € |
-| Gin Sette Monti 0,7l | [tipsy.hr](https://tipsy.hr/rasprodaja/gin-sette-monti-07l/) 32,46 € |
-| Gin Sul 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-sul-05l/) 34,99 € |
+| Gin Plymouth 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-plymouth-07l/) 57,50 € |
+| Gin Sette Monti 0,7l | [tipsy.hr](https://tipsy.hr/rasprodaja/gin-sette-monti-07l/) 41,24 € |
+| Gin Sul 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-sul-05l/) 50,00 € |
 | Gin Tanqueray 1 L | [humidor.hr](https://humidor.hr/hr/proizvod/gin-tanqueray-1-l/) 18,70 € |
-| Gin Tonka 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-tonka/) 39,08 € |
+| Gin Tonka 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gin-tonka/) 46,99 € |
 | Glass of Gordon’s Tipsy Special | [tipsy.hr](https://tipsy.hr/svasta/case/glass-gordons-tipsy-special/) 40,99 € |
 | Glenmorangie The Original + 2 čaše (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2592-glenmorangie-the-original--2-case) 38,80 € |
 | Gold 999,9 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gold-999/) 36,99 € |
 | Gordons Gin 1,0l | [tipsy.hr](https://tipsy.hr/zestice/gordons-gin/) 20,99 € |
-| Gordons gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gordons-gin-1) 22,99 € |
-| Gordons gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gordons-gin-2) 24,99 € |
 | Gordons Pink Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gordons-pink-gin/) 20,49 € |
 | Gordon’s Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/gordons-gin-07l/) 14,99 € |
-| Great House Gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/great-house-gin) 8,99 € |
+| Great House Gin1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/great-house-gin) 8,39 € |
 | Greenalls Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/greenalls-gin-070l/) 22,49 € |
 | Greenalls Wild Berry Pink Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/greenalls-wild-berry-pink-gin-070l/) 19,99 € |
 | Greenall’s Blueberry Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/greenalls-blueberry-gin-07l/) 18,74 € |
@@ -1813,44 +1827,44 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Hendricks gin 0,70l + Cucumber Curler | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/hendricks-cucumber-curler/) 32,99 € |
 | Hennessy & Ginger paket | [Miva](https://www.miva.com.hr/asortiman/proizvod-1359-hennessy--ginger-paket) 39,02 € |
 | HOUSE OF ELRICK GIN 0,7L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/house-of-elrick-gin-07l/) 33,90 € |
-| Hvar 22 Gin Black 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/hvar-22-gin-black-070l/) 56,66 € |
-| Hvar 22 Gin Pure 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/hvar-22-gin-pure-070l/) 50,99 € |
+| Hvar 22 Gin Black 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/hvar-22-gin-black-070l/) 66,18 € |
+| Hvar 22 Gin Pure 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/hvar-22-gin-pure-070l/) 69,99 € |
 | Hvar 22 Purple Rain 0,70l | [tipsy.hr](https://tipsy.hr/zestice/hvar-22-purple-rain/) 66,18 € |
-| Hvar 22 Strong 0,70l | [tipsy.hr](https://tipsy.hr/rasprodaja/hvar-22-strong/) 50,99 € |
+| Hvar 22 Strong 0,70l | [tipsy.hr](https://tipsy.hr/rasprodaja/hvar-22-strong/) 69,99 € |
 | Jedna Jedina Little Gipsy Gin (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2089-jedna-jedina-little-gipsy-gin) 35,00 € |
-| Jinzu Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/jinzu-gin-070l/) 35,35 € |
-| KiNoBi Kyoto Dry Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/kinobi-kyoto-gin-070l/) 46,49 € |
+| Jinzu Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/jinzu-gin-070l/) 41,24 € |
+| KiNoBi Kyoto Dry Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/kinobi-kyoto-gin-070l/) 51,75 € |
 | Larios 12 Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/larios-12-gin/) 15,99 € |
 | Le Tribute Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/le-tribute-gin/) 53,99 € |
-| Luftbremzer Wine Barrel Aged Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/luftbremzer-wine-barrel-aged-gin-07l/) 39,94 € |
+| Luftbremzer Wine Barrel Aged Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/luftbremzer-wine-barrel-aged-gin-07l/) 50,00 € |
 | Madre Badessa Capone Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/madre-badessa-capone-gin/) 25,99 € |
 | Malfy Gin ROSA Sicilian Pink Grapefruit 41% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/malfy-gin-rosa-sicilian-pink-grapefruit-41-vol-07l) 35,20 € |
 | Malfy Gin ROSA Sicilian Pink Grapefruit 41% Vol. 0,7l u poklon kutiji sa čašom | [allez.hr](https://allez.hr/shop/svi-proizvodi/malfy-gin-rosa-sicilian-pink-grapefruit-41-vol-07l-u-poklon-kutiji-sa-casom) 47,80 € |
-| Masahiro Okinawa Gin Craft Recipe 01 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/masahiro-okinawa-gin-craft-recipe-01-07l/) 34,75 € |
+| Masahiro Okinawa Gin Craft Recipe 01 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/masahiro-okinawa-gin-craft-recipe-01-07l/) 50,00 € |
 | Mixer Ginger Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mixer-ginger-syrup-1l/) 13,99 € |
 | Mombasa Club Strawberry Edition Gin 37,5% 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/mombasa-club-strawberry-edition-gin-375-07-l) 37,30 € |
 | Mombasa Club Strawberry Edition Gin 37,5% Vol. 0,7l u poklon kutiji sa čašom | [allez.hr](https://allez.hr/shop/svi-proizvodi/mombasa-club-strawberry-edition-gin-375-vol-07l-u-poklon-kutiji-sa-casom) 36,50 € |
 | Monkey 47 Gin 0,50l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/monkey-47-gin/) 40,99 € |
 | Monkey 47 Schwarzwald Sloe Gin 29% Vol. 0,5l | [allez.hr](https://allez.hr/shop/svi-proizvodi/monkey-47-sloe-gin-29-05-l) 55,30 € |
 | Monkey Gin Sloe 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/monkey-gin-sloe-05l/) 47,50 € |
-| Monte Grappa Big Gino Italian Dry Gin 1l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/monte-grappa-big-gino-italian-dry-gin-1l/) 27,69 € |
-| Munakara Vienna Dry Gin Mystic Garden 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/munakara-vienna-dry-gin-mystic-garden-05l/) 38,70 € |
-| Murska Dekla London Dry Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/murska-dekla-london-dry-gin-07l/) 23,11 € |
-| Murska Dekla Old Tom Gin 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/murska-dekla-old-tom-gin-05l/) 23,81 € |
+| Monte Grappa Big Gino Italian Dry Gin 1l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/monte-grappa-big-gino-italian-dry-gin-1l/) 33,36 € |
+| Munakara Vienna Dry Gin Mystic Garden 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/munakara-vienna-dry-gin-mystic-garden-05l/) 45,00 € |
+| Murska Dekla London Dry Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/murska-dekla-london-dry-gin-07l/) 32,86 € |
+| Murska Dekla Old Tom Gin 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/murska-dekla-old-tom-gin-05l/) 31,25 € |
 | Old Pilots Barrel Aged Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/old-pilots-barrel-aged-gin-070l/) 89,99 € |
 | Old Pilots Barrel Aged gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/old-pilots-barrel-aged-gin) 57,99 € |
-| Old Pilots Gin & Tonic0.25 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/old-pilots-gin-tonic) 2,49 € |
 | Old Pilots Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/old-pilots-gin-070l/) 59,99 € |
 | Old Pilots London Dry gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/old-pilots-london-dry-gin) 38,49 € |
 | Opihr Oriented Spiced Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/opihr-oriented-spiced-gin/) 32,99 € |
 | Pinkster British Gin 37,5% 0,7 l | [allez.hr](https://allez.hr/shop/svi-proizvodi/pinkster-british-gin-375-07-l) 42,74 € |
-| Portobello Road Gin 0,7 | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/portobello-road-gin/) 20,84 € |
-| Punch Club Cordial Black Tea & Orange 0,50l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/punch-club-cordial-black-tea-orange-050l/) 21,24 € |
+| Portobello Road Gin 0,7 | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/portobello-road-gin/) 25,99 € |
+| Punch Club Cordial Black Tea & Orange 0,50l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/punch-club-cordial-black-tea-orange-050l/) 23,74 € |
+| Rebel gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rebel-gin) 16,55 € |
 | Reisetbauer Blue Gin (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2494-reisetbauer-blue-gin) 35,00 € |
 | Reisetbauer Sloeberry gin (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2495-reisetbauer-sloeberry-gin) 35,00 € |
 | Roku Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/roku-gin/) 32,99 € |
-| Saperlot Gin 0,2l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/saperlot-gin/) 12,30 € · [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/saperlot-gin-07l/) 34,49 € |
-| Sax Ginger Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/sax-ginger-gin-07l/) 10,26 € |
+| Saperlot Gin 0,2l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/saperlot-gin/) 14,99 € · [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/saperlot-gin-07l/) 41,99 € |
+| Sax Ginger Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/sax-ginger-gin-07l/) 11,58 € |
 | Sax Ginger gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/sax-ginger-gin) 13,59 € |
 | Sax Original gin + čaša (Gift Box)0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/sax-original-gin-casa-gift-box) 14,79 € |
 | Sax Original gin0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/sax-original-gin) 11,75 € |
@@ -1879,33 +1893,30 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Tanqueray Sevilla 1l | [tipsy.hr](https://tipsy.hr/zestice/tanqueray-sevilla/) 29,99 € |
 | THE ARTISAN GIN 0,50L | [Miva](https://www.miva.com.hr/asortiman/proizvod-1441-the-artisan-gin) 42,40 € · [cugaklik.hr](https://www.cugaklik.hr/proizvod/the-artisan-gin-050l/) 46,50 € |
 | The Artisan gin0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/the-artisan-gin) 35,99 € |
-| The Illusionist Dry Gin 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/the-illusionist-dry-gin-05l/) 31,65 € |
-| The Wave gin (0,70L) | [tipsy.hr](https://tipsy.hr/rasprodaja/the-wave-gin-07l/) 15,20 € · [Miva](https://www.miva.com.hr/asortiman/proizvod-1439-the-wave-gin) 19,31 € |
-| Thomas Dakin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/thomas-dakin/) 32,05 € |
-| Tokinoka Black 50% 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/tokinoka-black-50-05l/) 55,25 € |
+| The Illusionist Dry Gin 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/the-illusionist-dry-gin-05l/) 43,75 € |
+| The Wave gin (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1439-the-wave-gin) 19,31 € · [tipsy.hr](https://tipsy.hr/rasprodaja/the-wave-gin-07l/) 23,74 € |
+| Thomas Dakin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/thomas-dakin/) 39,99 € |
+| Tokinoka Black 50% 0,5l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/tokinoka-black-50-05l/) 68,75 € |
 | Vigor Original vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vigor-original-vodka) 9,15 € |
 | Vigor Original vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vigor-original-vodka-1) 11,55 € |
 | Vislander 24 Carob Gold Gin 0,50l | [tipsy.hr](https://tipsy.hr/zestice/vislander-24-carob-gold-gin/) 15,99 € |
 | Windspiel Premium Sloe Gin 33,3% Vol. 0,5l | [allez.hr](https://allez.hr/shop/svi-proizvodi/windspiel-premium-sloe-gin-333-vol-05l) 42,46 € |
-| Xibal Guatemala Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/xibal-guatemala-gin-07l/) 34,26 € |
-| Đanić Natura Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/danic-natura-gin-070l/) 19,18 € |
-| Đanić Natura Gin Pink 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/danic-natura-gin-pink-07l/) 19,18 € |
+| Xibal Guatemala Gin 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/xibal-guatemala-gin-07l/) 43,75 € |
+| Đanić Natura Gin 0,70l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/danic-natura-gin-070l/) 25,00 € |
+| Đanić Natura Gin Pink 0,7l | [tipsy.hr](https://tipsy.hr/zestice/gin-zestice/danic-natura-gin-pink-07l/) 23,36 € |
 
-### Tequila / mezcal (205, od toga 10 novo od prošlog scana)
+### Tequila / mezcal (207, od toga 3 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 1800 CRISTALINO ANEJO | [ecuga.com](https://ecuga.com/proizvod/1800-cristalino-anejo) 59,00 € |
-| 🆕 818 ANEJO by KENDALL JENNER | [ecuga.com](https://ecuga.com/proizvod/818-anejo-by-kendall-jenner) 75,00 € |
-| 🆕 818 BLANCO by KENDALL JENNER | [ecuga.com](https://ecuga.com/proizvod/818-blanco-by-kendall-jenner) 50,00 € |
-| 🆕 818 REPOSADO by KENDALL JENNER | [ecuga.com](https://ecuga.com/proizvod/818-reposado-by-kendall-jenner) 64,00 € |
-| 🆕 CLASE AZUL GUERRERO | [ecuga.com](https://ecuga.com/proizvod/clase-azul-guerrero) 477,00 € |
-| 🆕 DEL MAGUEY MEZCAL VIDA | [ecuga.com](https://ecuga.com/proizvod/del-maguey-mezcal-vida) 49,00 € |
-| 🆕 DON JULIO 1942 ROSADO | [ecuga.com](https://ecuga.com/proizvod/don-julio-1942-rosado) 129,00 € |
-| 🆕 IGNITE ANEJO by DAN BILZERIAN | [ecuga.com](https://ecuga.com/proizvod/ignite-anejo-by-dan-bilzerian) 44,00 € |
-| 🆕 IGNITE REPOSADO by DAN BILZERIAN | [ecuga.com](https://ecuga.com/proizvod/ignite-reposado-by-dan-bilzerian) 36,00 € |
-| 🆕 ILEGAL MEZCAL ANEJO | [ecuga.com](https://ecuga.com/proizvod/ilegal-mezcal-anejo) 99,00 € |
+| 🆕 Salitos Silver tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/salitos-silver-tequila) 11,39 € |
+| 🆕 Tequila Buen Amigo Silver0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/tequila-buen-amigo-silver-1) 8,49 € |
+| 🆕 Tequila Lunazul Anejo0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/tequila-lunazul-anejo) 22,19 € |
 | 1800 BLANCO | [ecuga.com](https://ecuga.com/proizvod/1800-blanco) 30,00 € |
+| 1800 CRISTALINO ANEJO | [ecuga.com](https://ecuga.com/proizvod/1800-cristalino-anejo) 59,00 € |
+| 818 ANEJO by KENDALL JENNER | [ecuga.com](https://ecuga.com/proizvod/818-anejo-by-kendall-jenner) 75,00 € |
+| 818 BLANCO by KENDALL JENNER | [ecuga.com](https://ecuga.com/proizvod/818-blanco-by-kendall-jenner) 50,00 € |
+| 818 REPOSADO by KENDALL JENNER | [ecuga.com](https://ecuga.com/proizvod/818-reposado-by-kendall-jenner) 64,00 € |
 | 818 Tequila Blanco 100% Agave Azul by Kendall Jenner 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/818-tequila-blanco-100-agave-azul-by-kendall-jenner-40-vol-075l) 64,80 € |
 | 818 Tequila Eight Reserve Añejo 100% Agave Azul by Kendall Jenner 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/818-tequila-eight-reserve-anejo-100-agave-azul-by-kendall-jenner-40-vol-07l) 319,90 € |
 | ADICCIŌN Mezcal Artesanal Joven 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/adiccion-mezcal-artesanal-joven-40-vol-07l-u-poklon-kutiji) 203,60 € |
@@ -1959,6 +1970,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Cincoro Tequila Blanco 40% Vol. 0,75l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cincoro-tequila-blanco-40-vol-075l) 89,00 € |
 | Cincoro Tequila Reposado 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/cincoro-tequila-reposado-40-vol-07l-u-poklon-kutiji) 141,30 € |
 | CLASE AZUL ANEJO | [ecuga.com](https://ecuga.com/proizvod/clase-azul-anejo) 899,00 € |
+| CLASE AZUL GUERRERO | [ecuga.com](https://ecuga.com/proizvod/clase-azul-guerrero) 477,00 € |
 | Clase Azul Mezcal Durango  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2534-clase-azul-mezcal-durango) 477,50 € |
 | Clase Azul MEZCAL DURANGO 44% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/clase-azul-mezcal-durango-44-vol-07l-u-poklon-kutiji) 581,19 € |
 | Clase Azul Mezcal GOLD 100% Agave 40% Vol. 0,7l u poklon kutiji | [allez.hr](https://allez.hr/shop/svi-proizvodi/clase-azul-mezcal-gold-100-agave-40-vol-07l-u-poklon-kutiji) 654,00 € |
@@ -1979,7 +1991,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Codigo 1530 Blanco tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/codigo-1530-blanco-tequila) 71,99 € |
 | Codigo 1530 Reposado tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/codigo-1530-reposado-tequila) 92,75 € |
 | Codigo 1530 Rosa tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/codigo-1530-rosa-tequila) 81,69 € |
-| Coffee Liker Buen Amigo Tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/coffee-liker-buen-amigo-tequila) 13,08 € |
+| Coffee Liker Buen Amigo Tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/coffee-liker-buen-amigo-tequila) 16,99 € |
 | Corralejo Tequila 99,000 HORAS AÑEJO 100% de Agave 38% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/corralejo-tequila-99000-horas-anejo-100-de-agave-38-vol-07l) 72,70 € |
 | Corralejo Tequila REPOSADO 100% de Agave 38% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/corralejo-tequila-reposado-100-de-agave-38-vol-07l) 41,99 € |
 | Curado Tequila BLANCO Blue Agave 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/curado-tequila-blanco-blue-agave-40-vol-07l) 61,46 € |
@@ -1990,10 +2002,12 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Código 1530 ROSA BLANCO Tequila 35% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/codigo-1530-rosa-blanco-tequila-35-vol-07l) 66,50 € |
 | Del Maguey CREMA de Mezcal 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/del-maguey-crema-de-mezcal-40-vol-07l) 58,50 € |
 | Del Maguey Crema de Mezcal liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/del-maguey-crema-de-mezcal-liker) 48,25 € |
+| DEL MAGUEY MEZCAL VIDA | [ecuga.com](https://ecuga.com/proizvod/del-maguey-mezcal-vida) 49,00 € |
 | Del Maguey MINERO Single Village Mezcal 50% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/del-maguey-minero-single-village-mezcal-50-vol-07l) 105,39 € |
 | Del Maguey VIDA Mezcal 42% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/del-maguey-vida-mezcal-42-vol-07l) 61,40 € |
 | Del Maguey Vida Mezcal0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/del-maguey-vida-mezcal) 48,25 € |
 | Don Fulano Tequila AÑEJO 100% Puro de Agave 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/don-fulano-tequila-anejo-100-puro-de-agave-40-vol-07l) 122,00 € |
+| DON JULIO 1942 ROSADO | [ecuga.com](https://ecuga.com/proizvod/don-julio-1942-rosado) 129,00 € |
 | Don Julio Anejo 1942 Magnum 40% 1,75 l LED etiketa | [allez.hr](https://allez.hr/shop/svi-proizvodi/don-julio-anejo-1942-magnum-40-175-l-led-etiketa) 579,00 € |
 | Don Julio Anejo tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/don-julio-anejo-tequila) 104,69 € |
 | Don Julio Blanco tequila0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/don-julio-blanco-tequila) 76,19 € |
@@ -2040,6 +2054,9 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | HUSSONG'S ANEJO | [ecuga.com](https://ecuga.com/proizvod/hussongs-anejo) 75,00 € |
 | HUSSONG'S REPOSADO | [ecuga.com](https://ecuga.com/proizvod/hussongs-reposado) 65,00 € |
 | HUSSONG'S SILVER | [ecuga.com](https://ecuga.com/proizvod/hussongs-silver) 55,00 € |
+| IGNITE ANEJO by DAN BILZERIAN | [ecuga.com](https://ecuga.com/proizvod/ignite-anejo-by-dan-bilzerian) 44,00 € |
+| IGNITE REPOSADO by DAN BILZERIAN | [ecuga.com](https://ecuga.com/proizvod/ignite-reposado-by-dan-bilzerian) 36,00 € |
+| ILEGAL MEZCAL ANEJO | [ecuga.com](https://ecuga.com/proizvod/ilegal-mezcal-anejo) 99,00 € |
 | Ilegal Mezcal Añejo Special Edition 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/ilegal-mezcal-anejo-special-edition-40-vol-07l) 99,99 € |
 | ILEGAL MEZCAL JOVEN | [ecuga.com](https://ecuga.com/proizvod/ilegal-mezcal-joven) 55,00 € |
 | Ilegal Mezcal Joven Special Edition 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/ilegal-mezcal-joven-special-edition-40-vol-07l) 78,50 € |
@@ -2099,14 +2116,12 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Volcan De Mi Tierra Tequila REPOSADO 40% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/volcan-de-mi-tierra-tequila-reposado-40-vol-07l) 77,56 € |
 | Volcan de Mi Tierra X.A. Tequila 38% Vol. 0,7l | [allez.hr](https://allez.hr/shop/svi-proizvodi/volcan-de-mi-tierra-xa-tequila-38-vol-07l) 314,50 € |
 | Volcan X.A & Riedel tequila set  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2760-volcan-xa--riedel-tequila-set) 275,20 € |
-| Xiaman Artesanal 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/xiaman-artesanal-070-l/) 157,00 € |
 
-### Digestivi (10, od toga 1 novo od prošlog scana)
+### Digestivi (9)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 Rossi Amaro Istriano liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rossi-amaro-istriano-liker) 17,99 € |
-| Amaro 18 liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/amaro-18-liker) 15,49 € |
+| Amaro 18 liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/amaro-18-liker) 12,99 € |
 | Amaro Montenegro Italiano 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/amaro-montenegro-italiano-07-l/) 18,50 € |
 | Amaro Montenegro liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/amaro-montenegro-liker) 17,55 € |
 | Amaro Ramazzoti0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/amaro-ramazzoti) 12,15 € |
@@ -2116,30 +2131,21 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Rossi Amaro Istriano  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2283-rossi-amaro-istriano) 19,59 € · [tipsy.hr](https://tipsy.hr/zestice/likeri/rossi-amaro-istriano-07l/) 19,89 € |
 | Vecchio Amaro Del Capo 0,7l | [tipsy.hr](https://tipsy.hr/zestice/vecchio-amaro-del-capo/) 20,99 € |
 
-### Likeri (202, od toga 13 novo od prošlog scana)
+### Likeri (198, od toga 4 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 Liker Madre Badessa Maraska Inamorana Amarena0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-inamorana-amarena) 23,05 € |
-| 🆕 Liker Madre Badessa Maraska Manna Orahovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-mania-orahovac) 23,05 € |
-| 🆕 Liker Madre Badessa Maraska Padre  Pelinkovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-padre-pelinkovac) 22,99 € |
-| 🆕 Liker Madre Badessa Maraska Teta Mare Borovnica0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-teta-mare-borovnica) 23,05 € |
-| 🆕 Liker Pelinkovac Antique vap + Praline i čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-pelinkovac-antique-vap-praline-i-casa) 26,05 € |
-| 🆕 Liker Pelinkovac Zeleni Maraska1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-pelinkovac-zeleni-maraska) 15,69 € |
-| 🆕 Liker Teranino Rossi u poklon kutiji0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-teranino-rossi-u-poklon-kutiji) 17,99 € |
-| 🆕 Liker Zelena Jabuka Šoškić Selection0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-zelena-jabuka-soskic-selection) 17,99 € |
-| 🆕 Mozart Chocolate Pure Black liker0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/mozart-chocolate-pure-black-liker) 16,39 € |
-| 🆕 Mozart Gold Chocolate Cream liker0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/mozart-gold-chocolate-cream-liker) 16,39 € |
-| 🆕 Mozart Strawberry Chocolate Cream liker0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/mozart-strawberry-chocolate-cream-liker) 16,39 € |
-| 🆕 Mozart White Chocolate Vanilla Cream liker0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/mozart-white-chocolate-vanilla-cream-liker) 16,39 € |
-| 🆕 Rossi Teranino liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rossi-teranino-liker) 17,99 € |
+| 🆕 Cannella jabuka cimet liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cannella-jabuka-cimet-liker-1) 19,99 € |
+| 🆕 Liker Coffee Cream Badel 0.7l + Franck Kava 250g1kom | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-coffee-cream-badel-0-7-franck-kava-250g) 26,99 € |
+| 🆕 Monin Zelena jabuka liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/monin-zelena-jabuka-liker-za-koktele) 9,65 € |
+| 🆕 Zwack Unicum liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/zwack-unicum-liker) 20,99 € |
 | Amaretto Disaronno 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/amaretto-disaronno/) 24,99 € |
 | Angostura Aromatic Bitter 0.2l | [tipsy.hr](https://tipsy.hr/zestice/likeri/angostura-aromatic/) 21,99 € |
 | Angostura Cocoa Bitter 0.1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/angostura-cocoa/) 16,29 € |
 | Aperol liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/aperol-liker) 19,19 € |
 | Aperol liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/aperol-liker-2) 16,99 € |
 | Aperol Spritz 1,0l | [tipsy.hr](https://tipsy.hr/zestice/aperol-spritz/) 19,49 € |
-| Aura Grapa Moscato 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/aura-grapa-moscato-07l/) 15,55 € |
+| Aura Grapa Moscato 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/aura-grapa-moscato-07l/) 25,99 € |
 | Aura Kadulja liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/aura-kadulja-liker) 26,05 € |
 | Aura Limoncello & Orancello liker, drvena poklon kutija2x0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/aura-limoncello-orancello-liker-drvena-poklon-kutija) 62,55 € |
 | Aura Limoncello 0,7l | [tipsy.hr](https://tipsy.hr/zestice/aura-limoncello/) 25,99 € |
@@ -2156,17 +2162,17 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Badel Borovnica liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-borovnica-liker) 12,25 € |
 | Badel Coffee 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/badel-coffee-07l/) 21,50 € |
 | Badel Lavov liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-lavov-liker) 13,55 € |
-| Badel Medica liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-medica-liker) 12,99 € |
+| Badel Medica liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-medica-liker) 14,55 € |
 | Badel Mentol liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-mentol-liker) 11,35 € |
 | Badel Orahovac liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-orahovac-liker) 15,25 € |
 | Badel Pelinkovac 0,7l | [tipsy.hr](https://tipsy.hr/zestice/pelinkovac-07/) 11,99 € · [tipsy.hr](https://tipsy.hr/zestice/pelinkovac/) 15,29 € |
 | Badel Pelinkovac Antique 0,70l | [tipsy.hr](https://tipsy.hr/zestice/pelinkovac-antique/) 16,49 € |
 | Badel Višnjevac 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/badel-visnjevac-07l/) 10,25 € |
-| Bob`s Vanilla Bitters 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-vanilla-bitters-01l/) 28,28 € |
-| Bob’s Grapefruit Bitters 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-grapefruit-bitters-01l/) 25,81 € |
-| Bob’s Liquorice Bitters 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-liquorice-bitters-01l/) 22,70 € |
-| Bob’s Orange & Mandarin Bitter 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-orange-mandarin-bitter-01l/) 22,70 € |
-| Bols Coffee 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bols-coffee-07l/) 11,08 € |
+| Bob`s Vanilla Bitters 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-vanilla-bitters-01l/) 33,75 € |
+| Bob’s Grapefruit Bitters 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-grapefruit-bitters-01l/) 31,24 € |
+| Bob’s Liquorice Bitters 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-liquorice-bitters-01l/) 28,75 € |
+| Bob’s Orange & Mandarin Bitter 0,1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bobs-orange-mandarin-bitter-01l/) 28,36 € |
+| Bols Coffee 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/bols-coffee-07l/) 14,49 € |
 | Bols Creme de Banana liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bols-creme-de-banana-liker) 14,05 € |
 | Bols Fluere Bitter bezalkoholni liker  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2138-bols-fluere-bitter-bezalkoholni-liker) 22,80 € |
 | Bols Fluere Raspberry bezalkoholni liker (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2135-bols-fluere-raspberry-bezalkoholni-liker) 22,80 € |
@@ -2175,18 +2181,17 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Bols Triple Sec liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bols-triple-sec-liker) 14,05 € |
 | Branca Fernet liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/branca-fernet-liker) 23,29 € |
 | Briuni Teranino liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/briuni-teranino-liker) 15,55 € |
-| Bumbu Creme liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bumbu-creme-liker) 30,95 € |
-| Caffo Sambuca Secolare 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/caffo-sambuca-secolare-1l/) 17,95 € |
+| Bumbu Creme liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/bumbu-creme-liker) 27,99 € |
+| Caffo Sambuca Secolare 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/caffo-sambuca-secolare-1l/) 22,49 € |
 | Campari Bitter 1,0l | [tipsy.hr](https://tipsy.hr/zestice/campari-bitter/) 19,99 € |
 | Campari liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/campari-liker) 25,69 € |
-| Cannella jabuka cimet liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cannella-jabuka-cimet-liker) 25,05 € |
 | Carolans liker kava1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/carolans-liker-kava) 18,58 € |
-| Choya Extra Years Umeshu Green 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/choya-extra-years-umeshu-green-07l/) 30,33 € |
-| Choya Kokuto 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/choya-kokuto-07l/) 17,05 € |
+| Choya Extra Years Umeshu Green 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/choya-extra-years-umeshu-green-07l/) 39,11 € |
+| Choya Kokuto 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/choya-kokuto-07l/) 23,24 € |
 | Cinzano Vermouth Bianco 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/cinzano-vermouth-bianco-1l/) 13,74 € |
 | Cointreau liker 0,70l | [tipsy.hr](https://tipsy.hr/zestice/cointreau-liker/) 23,99 € |
 | Cointreau liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cointreau-liker) 21,75 € |
-| Cynar Liker 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/cynar-liker-1l/) 14,34 € |
+| Cynar Liker 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/cynar-liker-1l/) 19,61 € |
 | Cynar liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cynar-liker-1) 20,29 € |
 | Dalmacijavino Dioklecijan liker od vina1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/dalmacijavino-dioklecijan-liker-od-vina) 13,45 € |
 | Dalmacijavino Orahovac liker1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/dalmacijavino-orahovac-liker) 14,35 € |
@@ -2205,25 +2210,25 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Disaronno Velvet liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/disaronno-velvet-liker) 28,13 € |
 | Dolin Vermouth Blanc 0,75l | [tipsy.hr](https://tipsy.hr/zestice/likeri/dolin-vermouth-blanc-075l/) 16,24 € |
 | DRAMBUIE 1,00 L | [cugaklik.hr](https://www.cugaklik.hr/proizvod/drambuie-100-l-kopiraj/) 37,50 € |
-| Fee Brothers Rhubarb 150ml | [tipsy.hr](https://tipsy.hr/rasprodaja/fee-brothers-rhubarb-150ml/) 12,59 € |
+| Fee Brothers Rhubarb 150ml | [tipsy.hr](https://tipsy.hr/rasprodaja/fee-brothers-rhubarb-150ml/) 16,24 € |
 | Frangelico Liqueur 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/frangelico-liqueur-07l/) 18,24 € |
 | Fructal Matiss čokolada liker0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/fructal-matiss-cokolada-liker) 11,05 € |
 | Giffard Ananas Premium liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/giffard-ananas-premium-liker-za-koktele) 25,65 € |
 | Giffard Banana liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/giffard-banana-liker-za-koktele) 17,65 € |
-| Giffard Blue Curacao Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-blue-curacao-liker-07l/) 14,61 € |
+| Giffard Blue Curacao Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-blue-curacao-liker-07l/) 18,74 € |
 | Giffard Blue Curacao liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/giffard-blue-curacao-liker-za-koktele) 16,75 € |
-| Giffard Blueberry Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-blueberry-syrup-1l/) 13,28 € |
+| Giffard Blueberry Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-blueberry-syrup-1l/) 17,49 € |
 | Giffard Breskva liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/giffard-breskva-liker-za-koktele) 15,45 € |
-| Giffard Caramel Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-caramel-syrup-1l/) 13,28 € |
-| Giffard Creme Cassis (Blackcurrant) Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-creme-cassis-blackcurrant-liker-07l/) 12,41 € |
-| Giffard Creme Cherry Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-creme-cherry-liker-07l/) 12,46 € |
+| Giffard Caramel Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-caramel-syrup-1l/) 17,11 € |
+| Giffard Creme Cassis (Blackcurrant) Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-creme-cassis-blackcurrant-liker-07l/) 17,50 € |
+| Giffard Creme Cherry Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-creme-cherry-liker-07l/) 17,24 € |
 | Giffard Falernum Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-falernum-syrup-1l/) 19,86 € |
-| Giffard Hibiscus Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-hibiscus-syrup-1l/) 15,28 € |
+| Giffard Hibiscus Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-hibiscus-syrup-1l/) 20,00 € |
 | Giffard Lavender Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-lavender-syrup-1l/) 17,50 € |
-| Giffard Passion Fruit Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-passion-fruit-liker-07l/) 15,45 € |
-| Giffard Raspberry Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-raspberry-liker-07l/) 12,46 € |
-| Giffard Vanille de Madagascar Premium 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-vanille-de-madagascar-premium-07l/) 21,50 € |
-| Giffard Watermelon Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-watermelon-liker-07l/) 16,26 € |
+| Giffard Passion Fruit Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-passion-fruit-liker-07l/) 20,00 € |
+| Giffard Raspberry Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-raspberry-liker-07l/) 17,49 € |
+| Giffard Vanille de Madagascar Premium 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-vanille-de-madagascar-premium-07l/) 29,99 € |
+| Giffard Watermelon Liker 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/giffard-watermelon-liker-07l/) 21,25 € |
 | Giffard Zelena Dinja liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/giffard-zelena-dinja-liker-za-koktele) 17,55 € |
 | Gift box Liker Pelinkovac Epulon0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gift-box-liker-pelinkovac-epulon) 23,55 € |
 | Gift box Liker Teranino Rossi0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gift-box-liker-teranino-rossi) 23,55 € |
@@ -2254,83 +2259,88 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Liker Bajadera0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-bajadera) 20,05 € |
 | Liker Coffee Cream Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-coffee-cream-badel) 19,99 € |
 | Liker Limoncello Pallini0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-limoncello-pallini) 17,99 € |
+| Liker Madre Badessa Maraska Inamorana Amarena0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-inamorana-amarena) 23,05 € |
+| Liker Madre Badessa Maraska Manna Orahovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-mania-orahovac) 23,05 € |
+| Liker Madre Badessa Maraska Padre  Pelinkovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-padre-pelinkovac) 22,99 € |
+| Liker Madre Badessa Maraska Teta Mare Borovnica0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-madre-badessa-maraska-teta-mare-borovnica) 23,05 € |
+| Liker Pelinkovac Antique vap + Praline i čaša0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-pelinkovac-antique-vap-praline-i-casa) 26,05 € |
 | Liker Pelinkovac Summer Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-pelinkovac-summer-badel) 13,69 € |
-| Liker Teranino Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-teranino-badel) 12,99 € |
-| Lillet Rouge 0,75l | [tipsy.hr](https://tipsy.hr/zestice/likeri/lillet-rouge-075l/) 14,88 € |
+| Liker Pelinkovac Zeleni Maraska1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-pelinkovac-zeleni-maraska) 15,69 € |
+| Liker Teranino Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/liker-teranino-badel) 14,49 € |
+| Lillet Rouge 0,75l | [tipsy.hr](https://tipsy.hr/zestice/likeri/lillet-rouge-075l/) 20,36 € |
 | Luxardo Maraschino 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/luxardo-maraschino-07l/) 13,75 € |
 | Madre Badessa Manna Orahovac 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/madre-badessa-manna-orahovac/) 22,99 € |
 | Madre Badessa Padre Pelinkovac 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/madre-badessa-padre-pelinkovac/) 22,99 € |
 | Madre Badessa Teta Mare Borovnica 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/madre-badessa-teta-mare-borovnica/) 22,99 € |
-| Mandarine Napoleon Grande Cuvee Liqueur 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mandarine-napoleon-grande-cuvee-liqueur-07l/) 18,76 € |
+| Mandarine Napoleon Grande Cuvee Liqueur 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mandarine-napoleon-grande-cuvee-liqueur-07l/) 24,99 € |
 | Maraska Pelinkovac Heritage 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/maraska-pelinkovac-heritage-07l/) 18,99 € |
 | Maraska PeTe limenka | [tipsy.hr](https://tipsy.hr/zestice/maraska-pelin-tonik/) 1,99 € |
-| Maraska Višnjevac 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/maraska-visnjevac-1l/) 10,23 € |
-| Maraška Liker Cherry 0,5l | [tipsy.hr](https://tipsy.hr/zestice/likeri/pesa-liker-maraska-05l/) 12,08 € |
+| Maraska Višnjevac 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/maraska-visnjevac-1l/) 12,50 € |
+| Maraška Liker Cherry 0,5l | [tipsy.hr](https://tipsy.hr/zestice/likeri/pesa-liker-maraska-05l/) 13,51 € |
 | Marie Brizard Blue Curacao liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/marie-brizard-blue-curacao-liker-za-koktele) 16,65 € |
 | Marie Brizard Breskva liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/marie-brizard-breskva-liker-za-koktele) 16,65 € |
 | Marie Brizard Marelica liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/marie-brizard-marelica-liker-za-koktele) 16,29 € |
 | Marie Brizard Triple Sec liker za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/marie-brizard-triple-sec-liker-za-koktele) 16,45 € |
-| Martini Fiero 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/martini-fiero-1l/) 11,59 € |
-| Mixer Almond Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mixer-almond-syrup-1l/) 10,21 € |
+| Martini Fiero 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/martini-fiero-1l/) 17,61 € |
+| Mixer Almond Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mixer-almond-syrup-1l/) 14,11 € |
 | Mixer Pink Grapefruit Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mixer-pink-grapefruit-syrup-1l/) 14,24 € |
-| Mixer Vanilla Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mixer-vanilla-syrup-1l/) 9,54 € |
-| Monin Cacao Blanc 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-cacao-blanc-07l/) 13,38 € |
-| Monin Creme De Cassis Dijon 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-creme-de-cassis-dijon-07l/) 21,24 € |
+| Mixer Vanilla Syrup 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/mixer-vanilla-syrup-1l/) 13,11 € |
+| Monin Cacao Blanc 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-cacao-blanc-07l/) 18,36 € |
+| Monin Creme De Cassis Dijon 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-creme-de-cassis-dijon-07l/) 25,00 € |
 | Monin Paragon Rue Berry 0,485l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-paragon-rue-berry-0485l/) 30,00 € |
-| Monin Paragon Timur Berry 0,485l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-paragon-timur-berry-0485l/) 25,05 € |
-| Monin Roasted Hazelnut Syrup 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-roasted-hazelnut-syrup-070l/) 10,68 € |
-| Monin Salted Caramel Syrup 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-salted-caramel-syrup-07l/) 10,80 € |
+| Monin Paragon Timur Berry 0,485l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-paragon-timur-berry-0485l/) 30,00 € |
+| Monin Roasted Hazelnut Syrup 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-roasted-hazelnut-syrup-070l/) 13,28 € |
+| Monin Salted Caramel Syrup 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-salted-caramel-syrup-07l/) 13,75 € |
 | Monin Syrup Green Mint 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monin-syrup-green-mint-07l/) 10,74 € |
 | Monogram Liker Od Dunje 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monogram-liker-od-dunje-070l/) 22,99 € |
-| Monogram Liker Od Maline 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monogram-liker-od-maline-070l/) 17,44 € |
+| Monogram Liker Od Maline 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/monogram-liker-od-maline-070l/) 22,99 € |
 | Passoa Liqueur 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/passoa-liquer-07l/) 16,24 € |
 | Pelinova Pelinkovac 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/pelinova-pelinkovac-07l/) 14,99 € |
-| Ramazzotti Limoncello 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/ramazzotti-limoncello-07l/) 11,80 € |
-| Ramazzotti Sambuca 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/ramazzotti-sambuca-07l/) 15,45 € |
+| Ramazzotti Limoncello 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/ramazzotti-limoncello-07l/) 15,00 € |
+| Ramazzotti Sambuca 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/ramazzotti-sambuca-07l/) 22,50 € |
 | Rossi Pelinkovac Epulon 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/rossi-pelinkovac-epulon-07l/) 19,49 € |
 | Rossi Teranino 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/rossi-teranino-07l/) 19,49 € |
-| San Montano Biska 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rakije/san-montano-biska-07l/) 15,31 € |
-| San Montano Smokva 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/san-montano-smokva-07l/) 14,36 € |
+| San Montano Biska 0,7l | [tipsy.hr](https://tipsy.hr/zestice/rakije/san-montano-biska-07l/) 24,73 € |
+| San Montano Smokva 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/san-montano-smokva-07l/) 23,13 € |
 | Siegfried Wonderspritz 0,5l (0.0% alc) | [tipsy.hr](https://tipsy.hr/zestice/likeri/siegfried-wonderspritz-05l-0-0-alc/) 16,50 € |
 | Siegfried Wylda 0,7l (0.0% alc) | [tipsy.hr](https://tipsy.hr/zestice/likeri/siegfried-wylda-07l-0-0-alc/) 22,60 € |
-| Silent Wolf Borovnica | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-borovnica/) 14,44 € |
-| Silent Wolf Medica | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-medica/) 14,44 € |
-| Silent Wolf Orahovac | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-orahovac/) 14,44 € |
-| Silent Wolf Teranino | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-teranino/) 15,64 € |
-| Silent Wolf Višnjevac | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-visnjevac/) 14,44 € |
+| Silent Wolf Borovnica | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-borovnica/) 20,99 € |
+| Silent Wolf Medica | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-medica/) 20,99 € |
+| Silent Wolf Orahovac | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-orahovac/) 20,99 € |
+| Silent Wolf Teranino | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-teranino/) 22,99 € |
+| Silent Wolf Višnjevac | [tipsy.hr](https://tipsy.hr/zestice/likeri/silent-wolf-visnjevac/) 20,99 € |
 | Southern Comfort 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/southern-comfort/) 25,99 € |
-| Stillabunt Tonka Bean 0,95ml | [tipsy.hr](https://tipsy.hr/zestice/likeri/stillabunt-tonka-bean-095ml/) 13,85 € |
-| Tren liker od aronije 0,5l | [tipsy.hr](https://tipsy.hr/zestice/likeri/tren-liker-od-aronije-05l/) 18,06 € |
+| Stillabunt Tonka Bean 0,95ml | [tipsy.hr](https://tipsy.hr/zestice/likeri/stillabunt-tonka-bean-095ml/) 16,25 € |
+| Tren liker od aronije 0,5l | [tipsy.hr](https://tipsy.hr/zestice/likeri/tren-liker-od-aronije-05l/) 23,99 € |
 | Underberg liker 3/13x0.02 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/underberg-liker-3-1) 4,69 € |
-| Vedrenne Brown Cocoa 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/vedrenne-brown-cocoa-07l/) 10,04 € |
-| Vedrenne Liker Supercassis 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/vedrenne-liker-supercassis-1l/) 15,09 € |
+| Vedrenne Brown Cocoa 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/vedrenne-brown-cocoa-07l/) 13,24 € |
+| Vedrenne Liker Supercassis 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/vedrenne-liker-supercassis-1l/) 17,50 € |
 | Višnjak Omiški 0,75l | [tipsy.hr](https://tipsy.hr/zestice/visnjak-omiski/) 16,99 € |
 | Đanić Bazga 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-bazga/) 17,99 € |
-| Đanić Jabukovača 1l | [tipsy.hr](https://tipsy.hr/zestice/rakije/danic-jabukovaca-1l/) 13,70 € |
-| Đanić Julija 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-julija-1l/) 11,36 € |
-| Đanić Kupina 1,0l | [tipsy.hr](https://tipsy.hr/rasprodaja/danic-kupina/) 13,70 € |
-| Đanić Liker Od Borovnice 0,5l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-liker-od-borovnice-05l/) 9,46 € |
-| Đanić Liker Od Lavande 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-liker-od-lavande-1l/) 13,70 € |
-| Đanić Limun 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-limun/) 13,70 € |
-| Đanić Lozovača 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-lozovaca/) 15,69 € |
+| Đanić Jabukovača 1l | [tipsy.hr](https://tipsy.hr/zestice/rakije/danic-jabukovaca-1l/) 16,25 € |
+| Đanić Julija 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-julija-1l/) 15,00 € |
+| Đanić Kupina 1,0l | [tipsy.hr](https://tipsy.hr/rasprodaja/danic-kupina/) 17,99 € |
+| Đanić Liker Od Borovnice 0,5l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-liker-od-borovnice-05l/) 12,50 € |
+| Đanić Liker Od Lavande 1l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-liker-od-lavande-1l/) 16,86 € |
+| Đanić Limun 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-limun/) 17,99 € |
+| Đanić Lozovača 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-lozovaca/) 17,99 € |
 | Đanić Orahovac 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-orah/) 17,99 € |
-| Đanić Premium liker od meda 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-premium-liker-od-meda/) 16,81 € |
-| Đanić Premium Marelica 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-premium-marelica-07l/) 20,23 € |
+| Đanić Premium liker od meda 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-premium-liker-od-meda/) 21,99 € |
+| Đanić Premium Marelica 0,7l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-premium-marelica-07l/) 25,00 € |
 | Đanić Premium Višnja 0,70l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-premium-visnja/) 21,99 € |
 | Đanić Smokva 1,0l | [tipsy.hr](https://tipsy.hr/zestice/danic-smokva/) 17,99 € |
-| Đanić Šipak 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-sipak/) 11,36 € |
+| Đanić Šipak 1,0l | [tipsy.hr](https://tipsy.hr/zestice/likeri/danic-sipak/) 17,99 € |
 | Šušnjar Legacy 10YO 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/susnjar-legacy-10yo-070-l/) 210,00 € |
 | Šušnjar Premium 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/susnjar-premium-070-l/) 110,00 € |
 | Šušnjar Royal Reserva 0,70 L | [humidor.hr](https://humidor.hr/hr/proizvod/susnjar-royal-reserva-070-l/) 78,00 € |
 
-### Vino (14)
+### Vino (13)
 
 | Boca | Trgovina · cijena |
 |---|---|
 | Puhelek Purek Kraljica 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/puhelek-purek-kraljica-075-l/) 22,50 € |
 | Puhelek Purek Rex Cuvée 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/puhelek-purek-rex-cuvee-075-l/) 31,50 € |
 | Puhelek Purek Sauvignon 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/puhelek-purek-sauvignon-075-l/) 17,50 € |
-| Roxanich Petra 2016 red Assemblage 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/roxanich-petra-2016-red-assemblage-075-l/) 39,50 € |
 | Šampanjac Armand de Brignac 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/sampanjac-armand-de-brignac-075-l/) 359,00 € |
 | Šampanjac Dom Perignon Brut Vintage 2015 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/sampanjac-dom-perignon-brut-vintage-2015-075-l/) 269,00 € |
 | Šampanjac Krug Grande Cuvee 172eme Edition 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/sampanjac-krug-grande-cuvee-172eme-edition-075-l/) 315,00 € |
@@ -2342,35 +2352,25 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Šampanjac Ruinart Brut 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/sampanjac-ruinart-brut-075-l/) 75,00 € |
 | Šampanjac Ruinart Rose 0,75 L | [humidor.hr](https://humidor.hr/hr/proizvod/sampanjac-ruinart-rose-075-l/) 103,50 € |
 
-### Nerazvrstano (269, od toga 25 novo od prošlog scana)
+### Nerazvrstano (277, od toga 15 novo od prošlog scana)
 
 | Boca | Trgovina · cijena |
 |---|---|
-| 🆕 Borovnichka Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/borovnichka-maraska) 10,99 € |
-| 🆕 Cosmo Skinny RTD Maraska0.25 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cosmo-skinny-rtd-maraska) 2,19 € |
-| 🆕 Cosmopolitan vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cosmopolitan-vodka) 8,99 € |
-| 🆕 Cosmopolitan vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cosmopolitan-vodka-1) 9,69 € |
-| 🆕 De Kuyper Grenadine sirup za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/de-kuyper-grenadine-sirup-za-koktele) 12,05 € |
-| 🆕 Kruškovac Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/kruskovac-maraska) 9,65 € |
-| 🆕 Maraschino Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/maraschino-maraska) 16,45 € |
-| 🆕 Maraska Heritage Pelinkovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/maraska-heritage-pelinkovac) 16,99 € |
-| 🆕 Medica Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/medica-maraska) 12,89 € |
-| 🆕 Orahovac Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/orahovac-maraska) 12,19 € |
-| 🆕 Pelin & Tonik Sleek Maraska0.33 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelin-tonik-sleek-maraska) 2,05 € |
-| 🆕 Pelinkovac Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelinkovac-maraska) 14,05 € |
-| 🆕 Rakija Madre Badessa Maraska Triska Viljamovka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rakija-madre-badessa-maraska-triska-viljamovka) 26,49 € |
-| 🆕 Rakija Madre Badessa Maraska Šizika Šljivovica0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rakija-madre-badessa-maraska-sizika-sljivovica) 26,05 € |
-| 🆕 Rakija Viljamovka Maraska1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rakija-viljamovka-maraska) 15,49 € |
-| 🆕 Room Domaći Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/room-domaci-maraska) 10,49 € |
-| 🆕 Svarog vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/svarog-vodka) 21,35 € |
-| 🆕 Three Sixty Black vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/three-sixty-black-vodka-1) 17,37 € |
-| 🆕 Travarica Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/travarica-maraska) 10,65 € |
-| 🆕 Višnjevača Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/visnjevaca-maraska) 11,85 € |
-| 🆕 Vodka Belvedere Organic0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vodka-belvedere-organic) 44,99 € |
-| 🆕 Vodka Neft0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vodka-neft) 49,99 € |
-| 🆕 Šljivovica Šimić rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/sljivovica-simic) 19,99 € |
-| 🆕 Šoškić Franz Pelinkovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/soskic-franz-pelinkovac) 13,99 € |
-| 🆕 Šoškić Rakija Marelica0.75 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/soskic-rakija-marelica) 24,99 € |
+| 🆕 Absolut Blue vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/absolut-blue-vodka-2) 22,39 € |
+| 🆕 Absolut Blue vodka4.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/absolut-blue-vodka-5) 108,09 € |
+| 🆕 Badel Antique Pelinkovac3.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-antique-pelinkovac-3) 75,05 € |
+| 🆕 Badel Prima Brand Black Lux0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-prima-brand-black-lux) 16,25 € |
+| 🆕 Badel Stara Šljivovica0.10 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/badel-stara-sljivovica-1) 0,88 € |
+| 🆕 Degenija Travarica Velebit rakija0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/degenija-travarica-velebit-rakija) 9,69 € |
+| 🆕 Hennessy Mini Set V.S/V.S.O.P/X.O | [Miva](https://www.miva.com.hr/asortiman/proizvod-2869-hennessy-mini-set-vsvsopxo) 36,50 € |
+| 🆕 Hennessy V.S EOY  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2866-hennessy-vs-eoy) 37,80 € |
+| 🆕 Hennessy V.S Jigger  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2867-hennessy-vs-jigger) 37,80 € |
+| 🆕 Hennessy V.S.O.P Jigger (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2868-hennessy-vsop-jigger) 67,80 € |
+| 🆕 Pravda Orange vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pravda-orange-vodka) 19,99 € |
+| 🆕 Rossi Travarica rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rossi-travarica-rakija) 19,99 € |
+| 🆕 Smirnoff Red Label vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/smirnoff-red-label-vodka-2) 18,99 € |
+| 🆕 Stock '840.1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/stock-84) 0,98 € |
+| 🆕 Vodka Nemiroff De Luxe0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vodka-nemiroff-de-luxe) 8,78 € |
 | 3 Kilos Ultra Premium Gold vodka1 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/3-kilos-ultra-premium-gold-vodka) 60,05 € |
 | A. Le Coq Blue Lagoon koktel0.33 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/a-le-coq-blue-lagoon-koktel) 1,59 € |
 | A. Le Coq Cosmopolitan koktel0.33 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/a-le-coq-cosmopolitan-koktel) 1,59 € |
@@ -2452,8 +2452,8 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Belvedere Organic F1 (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2778-belvedere-organic-f1) 44,00 € |
 | Belvedere Organic Infusions Blackberry & Lemongrass (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1897-belvedere-organic-infusions-blackberry--lemongrass) 24,25 € |
 | Belvedere Organic Luminous (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-725-belvedere-organic-luminous) 45,80 € |
+| Belvedere Organic Luminous vodka1.75 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/belvedere-vodka-1) 118,99 € |
 | Belvedere Organic Magnum (1,75L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-521-belvedere-organic-magnum) 110,80 € |
-| Belvedere Organic vodka1.75 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/belvedere-vodka-1) 118,99 € |
 | Belvedere Pure 0,20l (0,20L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1132-belvedere-pure-020l) 14,80 € |
 | Belvedere Pure Illuminated vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/belvedere-vodka-pure-illuminated) 48,99 € |
 | Belvedere Pure Jeroboam (3,00L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-697-belvedere-pure-jeroboam) 195,80 € |
@@ -2492,10 +2492,14 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Bols Vanilla (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2131-bols-vanilla) 13,34 € |
 | Bols Vodka (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1684-bols-vodka) 13,34 € |
 | Bols Watermelon (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2023-bols-watermelon) 13,34 € |
+| Borovnichka Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/borovnichka-maraska) 11,19 € |
 | Brand Prima Badel0.5 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/brand-prima-badel) 7,49 € |
 | Chivas Regal Extra gift box0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/chivas-regal-extra-gift-box) 41,55 € |
 | Chivas Regal Ultis0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/chivas-regal-ultis) 240,05 € |
 | Ciroc vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/ciroc-vodka) 59,39 € |
+| Cosmo Skinny RTD Maraska0.25 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cosmo-skinny-rtd-maraska) 2,19 € |
+| Cosmopolitan vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cosmopolitan-vodka) 8,99 € |
+| Cosmopolitan vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/cosmopolitan-vodka-1) 9,69 € |
 | Croatica Premium Šljivovica rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/croatica-premium-sljivovica-rakija) 18,99 € |
 | Crystal Head vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/crystal-head-vodka) 75,69 € |
 | Cuba Libre set | [Miva](https://www.miva.com.hr/asortiman/proizvod-2698-cuba-libre-set) 75,53 € |
@@ -2509,6 +2513,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Dartigalongue Prestige (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2660-dartigalongue-prestige) 140,20 € |
 | Dartigalongue XO Signature Yogi (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2657-dartigalongue-xo-signature-yogi) 91,50 € |
 | De Kuyper Elderflower sirup za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/de-kuyper-elderflower-sirup-za-koktele) 15,05 € |
+| De Kuyper Grenadine sirup za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/de-kuyper-grenadine-sirup-za-koktele) 12,05 € |
 | Degenija Travarica Velebit rakija1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/degenija-travarica-velebit-rakija-1) 10,85 € |
 | Del Professore Bitter  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1457-del-professore-bitter) 25,81 € |
 | Dictador 20 YO poklon set s čašama (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1809-dictador-20-yo-poklon-set-s-casama) 81,50 € |
@@ -2547,12 +2552,11 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Glenmorangie Taster Set | [Miva](https://www.miva.com.hr/asortiman/proizvod-2593-glenmorangie-taster-set) 25,80 € |
 | Glenmorangie The Lasanta (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-526-glenmorangie-the-lasanta) 55,20 € |
 | Glenmorangie The Quinta Ruban (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-527-glenmorangie-the-quinta-ruban) 52,20 € |
-| Gorbatschow vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/gorbatschow-vodka) 15,35 € |
 | Gustinčić rakija Petra barrique  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2273-gustincic-rakija-petra-barrique) 59,80 € |
 | Hennessy Paradis (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-518-hennessy-paradis) 1,50 € |
 | Hennessy Richard (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-519-hennessy-richard) 7,80 € |
 | Hennessy Very Special + 2 čaše Gift Box (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2682-hennessy-very-special--2-case-gift-box) 39,50 € |
-| Hennessy Vsop NBA0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-vsop-nba) 94,99 € |
+| Hennessy Vsop NBA0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/hennessy-vsop-nba#related) 94,99 € |
 | Hennessy X.O Ice Gift Box (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1180-hennessy-xo-ice-gift-box) 200,10 € |
 | Hennessy X.O on the Rocks Set (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2141-hennessy-xo-on-the-rocks-set) 225,20 € |
 | Jedna Jedina Cabernino  (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1305-jedna-jedina-cabernino) 26,00 € |
@@ -2563,7 +2567,7 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Jedna Jedina Viljamovka  (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1301-jedna-jedina-viljamovka) 26,00 € |
 | Jedna Jedina Višnja (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1303-jedna-jedina-visnja) 26,00 € |
 | Jedna Jedina Šljiva Barrique  (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1299-jedna-jedina-sljiva-barrique) 26,00 € |
-| Komovica Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/komovica-badel) 12,99 € |
+| Komovica Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/komovica-badel) 14,55 € |
 | Konjak Remy Martin VSOP0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/konjak-remy-martin-vsop) 58,85 € |
 | Korlat Dunja Barrique rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/korlat-dunja-barrique-rakija) 24,05 € |
 | Korlat Loza Barrique rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/korlat-loza-barrique-rakija-1) 24,05 € |
@@ -2572,40 +2576,54 @@ Scan: `2026-11-01T12:10:29Z` · trgovine: `allez`, `ecuga`, `tipsy`, `cugaklik`,
 | Korlat Viljamovka rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/korlat-viljamovka-rakija) 24,05 € |
 | Korlat Šljivovica Barrique rakija0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/korlat-sljivovica-barrique-rakija) 24,05 € |
 | Kozlović Lacrime (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-513-kozlovic-lacrime) 23,20 € |
-| Kruškovac Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/kruskovac-badel) 10,35 € |
+| Kruškovac Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/kruskovac-badel) 8,99 € |
+| Kruškovac Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/kruskovac-maraska) 9,65 € |
 | Lozovača Vinoplod1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/lozovaca-vinoplod) 14,65 € |
+| Maraschino Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/maraschino-maraska) 16,45 € |
+| Maraska Heritage Pelinkovac0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/maraska-heritage-pelinkovac) 16,99 € |
 | Marie Brizard Badem sirup za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/marie-brizard-badem-sirup-za-koktele) 10,05 € |
 | Marie Brizard kokos sirup za koktele0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/marie-brizard-kokos-sirup-za-koktele) 10,15 € |
 | Martini set | [Miva](https://www.miva.com.hr/asortiman/proizvod-2697-martini-set) 110,60 € |
+| Medica Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/medica-maraska) 12,89 € |
 | Old Pilots Vodka Soda0.25 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/old-pilots-vodka-soda) 2,49 € |
 | Old Pilots vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/old-pilots-vodka) 34,95 € |
+| Orahovac Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/orahovac-maraska) 12,19 € |
 | Passoã (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1689-passo) 16,39 € |
+| Pelin & Tonik Sleek Maraska0.33 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelin-tonik-sleek-maraska) 2,05 € |
 | Pelinkovac Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelinkovac-badel) 13,65 € |
 | Pelinkovac gorki Badel0.2 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelinkovac-gorki-badel) 3,79 € |
+| Pelinkovac Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelinkovac-maraska) 14,99 € |
 | Pelinkovac Orange Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelinkovac-orange-badel-2) 13,55 € |
 | Pelinkovac Orange Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pelinkovac-orange-badel) 15,85 € |
 | Pitu Cachaca0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/pitu-cachaca) 16,39 € |
+| Rakija Madre Badessa Maraska Triska Viljamovka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rakija-madre-badessa-maraska-triska-viljamovka) 26,49 € |
+| Rakija Madre Badessa Maraska Šizika Šljivovica0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/rakija-madre-badessa-maraska-sizika-sljivovica) 26,05 € |
 | Reisetbauer Axberg votka (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2493-reisetbauer-axberg-votka) 34,50 € |
 | Reisetbauer Rakija od maline (0,375L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2497-reisetbauer-rakija-od-maline) 125,00 € |
 | Reisetbauer Rakija od mrkve (0,375L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2496-reisetbauer-rakija-od-mrkve) 65,00 € |
 | Reisetbauer Rakija Williams (0,375L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2498-reisetbauer-rakija-williams) 65,00 € |
+| Room Domaći Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/room-domaci-maraska) 10,49 € |
 | Rossi Biska  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2284-rossi-biska) 21,49 € |
 | Rossi Epulon (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2285-rossi-epulon) 19,59 € |
 | Rossi Teranino  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2286-rossi-teranino) 20,73 € |
 | Rossi Travarica  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2287-rossi-travarica) 21,49 € |
 | Scapegrace & Fever-Tree paket (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1367-scapegrace--fever-tree-paket) 38,36 € |
 | Stara Šljivovica Premium Selection Badel0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/stara-sljivovica-premium-selection-badel) 21,85 € |
+| Svarog vodka0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/svarog-vodka) 21,35 € |
 | Svarog vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/svarog-vodka-1) 26,75 € |
-| Travarica Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/travarica-badel) 12,49 € |
-| Trojka vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/trojka-vodka) 10,05 € |
+| Travarica Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/travarica-badel) 11,55 € |
+| Travarica Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/travarica-maraska) 9,99 € |
+| Trojka vodka1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/trojka-vodka) 8,99 € |
 | Vaccari Sambuca (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1702-vaccari-sambuca) 17,98 € |
 | Vaccari Sambuca Nero (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1703-vaccari-sambuca-nero) 17,98 € |
 | Vinoplod Komovica rakija1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vinoplod-komovica-rakija) 14,25 € |
-| Vinoplod Travarica rakija1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vinoplod-travarica-rakija) 14,05 € |
+| Vinoplod Travarica rakija1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vinoplod-travarica-rakija) 13,49 € |
 | Vislander Kruškovača (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1600-vislander-kruskovaca) 10,85 € |
 | Vislander Loza barrique  (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1599-vislander-loza-barrique) 14,13 € |
 | Vislander Travarica  (0,50L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1598-vislander-travarica) 10,19 € |
-| Višnjevac Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/visnjevac-badel-1) 12,49 € |
+| Višnjevac Badel1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/visnjevac-badel-1) 14,35 € |
+| Višnjevača Maraska1.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/visnjevaca-maraska) 11,85 € |
+| Vodka Neft0.7 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vodka-neft) 49,99 € |
 | Vodka Svarog3.0 | [webshop.rotodinamic.hr](https://webshop.rotodinamic.hr/vodka-svarog) 84,35 € |
 | Volcan De Mi Tierra Cristalino  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-1736-volcan-de-mi-tierra-cristalino) 69,80 € |
 | Volcan Tahona Blanco  (0,70L) | [Miva](https://www.miva.com.hr/asortiman/proizvod-2325-volcan-tahona-blanco) 175,20 € |
@@ -2642,7 +2660,7 @@ Odgovor ide u `catalog_ask_queue.json` (ista boca → tier A/B; nova → ingest)
 | Tobermory 21 YO OLOROSO CASK Finish 46,3% Vol. 0,7l u poklon kutiji | Tobermory 21Y Single Malt | 0.667 | [allez.hr](https://allez.hr/shop/svi-proizvodi/tobermory-21-years-old-single-malt-scotch-whisky) 288,40 € |
 | CARLOS I SHERRY CASK | Carlos I Solera Gran Reserva | 0.5 | [ecuga.com](https://ecuga.com/proizvod/carlos-i-sherry-cask) 27,00 € |
 | CLÉS DES DUCS VS | Cles Des Ducs XO | 0.75 | [ecuga.com](https://ecuga.com/proizvod/cles-des-ducs-vs) 27,00 € |
-| Hennessy X.O Cognac (0,70L) | Hennessy V.S.O.P | 0.667 | [Miva](https://www.miva.com.hr/asortiman/proizvod-514-hennessy-xo-cognac) 207,18 € |
+| Hennessy X.O Cognac (0,70L) | Hennessy V.S.O.P | 0.667 | [Miva](https://www.miva.com.hr/asortiman/proizvod-514-hennessy-xo-cognac) 230,20 € |
 | Glenmorangie The Original  (0,70L) | Glenmorangie X Single Malt | 0.5 | [Miva](https://www.miva.com.hr/asortiman/proizvod-509-glenmorangie-the-original) 37,20 € |
 
 ## Kako dodati
