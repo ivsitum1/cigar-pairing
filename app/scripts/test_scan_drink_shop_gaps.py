@@ -92,15 +92,20 @@ class GapHelpers(unittest.TestCase):
             self.assertIn("https://allez.hr/shop/svi-proizvodi/hampden-8", by_url)
 
     def test_classify_tier_a(self) -> None:
-        known = {"https://allez.hr/shop/x"}
+        url = "https://allez.hr/shop/svi-proizvodi/hampden-hlcf-classic-60-43-vol-07l"
+        known = {url}
         by_url = {
-            "https://allez.hr/shop/x": (
+            url: (
                 "rums.json",
-                {"id": "rum-x", "name": "X"},
+                {"id": "rum-hampden-hlcf", "name": "Hampden HLCF Classic 60%"},
             )
         }
         row = sg.classify_listing(
-            {"name": "Anything", "url": "https://allez.hr/shop/x", "category": "rum"},
+            {
+                "name": "Hampden HLCF Classic 60% — shop title may differ",
+                "url": url,
+                "category": "rum",
+            },
             known_urls=known,
             by_url=by_url,
             indexed=[],
@@ -108,7 +113,7 @@ class GapHelpers(unittest.TestCase):
             min_score=0.88,
         )
         self.assertEqual(row["tier"], "A")
-        self.assertEqual(row["matchId"], "rum-x")
+        self.assertEqual(row["matchId"], "rum-hampden-hlcf")
 
 
 if __name__ == "__main__":
