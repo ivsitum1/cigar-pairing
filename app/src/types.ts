@@ -103,6 +103,8 @@ export interface Drink {
   additiveDetail?: LocalizedText;
   additiveSource?: string;
   qualityScore: number | null;
+  /** Urednički prior prije RumRatings Bayesian shrinkage (pairing / within-style). */
+  qualityScoreEditorial?: number | null;
   /** Ocjena za poredak u Katalogu (kalibrirana unutar kategorije / preko stilova za brandy). */
   catalogQualityScore?: number | null;
   qualitySource?:

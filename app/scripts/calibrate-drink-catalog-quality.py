@@ -67,18 +67,29 @@ def community_match(drink: dict, community: list[dict]) -> dict | None:
     return hit
 
 
-def style_medians(drinks: list[dict], tier_ok: set[str]) -> dict[str, float]:
+def editorial_score(d: dict) -> float | None:
+    q = d.get("qualityScoreEditorial")
+    if q is not None:
+        return float(q)
+    q = d.get("qualityScore")
+    return float(q) if q is not None else None
+
+
+def style_medians(
+    drinks: list[dict],
+    youtube_ids: set[str],
+    neutral_q: set[str],
+) -> dict[str, float]:
+    """Medians from editorial tiers/scores only — stable across community re-runs."""
     buckets: dict[str, list[float]] = {}
     for d in drinks:
-        tier = d.get("qualitySource") or "heuristic"
-        if tier not in tier_ok and tier != "heuristic":
-            pass
-        q = d.get("qualityScore")
-        if q is None:
-            continue
+        tier = detect_base_tier(d, youtube_ids, neutral_q)
         if tier == "heuristic":
             continue
-        buckets.setdefault(d.get("style") or "other", []).append(float(q))
+        q = editorial_score(d)
+        if q is None:
+            continue
+        buckets.setdefault(d.get("style") or "other", []).append(q)
     return {s: statistics.median(v) for s, v in buckets.items() if v}
 
 
@@ -97,7 +108,7 @@ def apply_calibration(
     url_fixes = rules.get("urlFixes") or {}
     series = set(rules.get("seriesOverview") or [])
 
-    style_priors = style_medians(drinks, {"curated", "youtube-curated", "blended", "community"})
+    style_priors = style_medians(drinks, youtube_ids, neutral_q)
     anchor_median = style_priors.get(BRANDY_STYLE_ANCHOR)
     if anchor_median is None and style_priors:
         anchor_median = statistics.median(style_priors.values())
@@ -121,13 +132,25 @@ def apply_calibration(
                 d["seriesOverview"] = True
                 changed = True
 
+        # Frozen urednički prior (prije RumRatings shrinkage) — idempotent na --check.
+        if rid in score_fixes:
+            editorial = float(score_fixes[rid])
+        elif d.get("qualityScoreEditorial") is not None:
+            editorial = float(d["qualityScoreEditorial"])
+        else:
+            editorial = float(d.get("qualityScore") or 6.0)
+        if d.get("qualityScoreEditorial") != editorial:
+            d["qualityScoreEditorial"] = editorial
+            changed = True
+
         base_tier = detect_base_tier(d, youtube_ids, neutral_q)
-        prior = float(d.get("qualityScore") or 6.0)
+        prior = editorial
         style_prior = style_priors.get(d.get("style") or "other", prior)
 
         ext_rating = None
         votes = None
         tier = base_tier
+        catalog_q = editorial
         if category == "rum" and community:
             hit = community_match(d, community)
             if hit:
@@ -143,20 +166,25 @@ def apply_calibration(
                 else:
                     blended = bayesian(votes, ext_rating, style_prior, COMMUNITY_M)
                     tier = "community"
-                if d.get("qualityScore") != blended:
-                    d["qualityScore"] = blended
-                    changed = True
+                catalog_q = blended
 
-        meta = {
+        # Pairing ostaje na uredničkom within-style prioru; Katalog na catalog_q.
+        if d.get("qualityScore") != editorial:
+            d["qualityScore"] = editorial
+            changed = True
+
+        meta: dict = {
             "qualitySource": tier,
             "externalRating": ext_rating,
             "reviewCount": votes,
-            "qualityUpdatedAt": today,
+            "qualityUpdatedAt": rules.get("qualityUpdatedAt") or today,
         }
         if tier == "youtube-curated":
             meta["sourceNote"] = rules.get("youtubeChannelNote")
+        elif d.get("sourceNote") is not None:
+            meta["sourceNote"] = None
 
-        cat_q = d.get("qualityScore")
+        cat_q = catalog_q
         if category == "brandy" and cat_q is not None and anchor_median is not None:
             style_med = style_priors.get(d.get("style") or "other", anchor_median)
             offset = style_med - anchor_median
