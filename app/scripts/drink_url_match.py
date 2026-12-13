@@ -18,7 +18,7 @@ class DrinkUrlVerifyError(RuntimeError):
 
 
 def _run_batch(pairs: list[tuple[str, str]]) -> None:
-    missing = [(n, u) for n, u in pairs if (n, u) not in _BATCH_CACHE]
+    missing = list(dict.fromkeys((n, u) for n, u in pairs if (n, u) not in _BATCH_CACHE))
     if not missing:
         return
     payload = "\n".join(
@@ -36,7 +36,15 @@ def _run_batch(pairs: list[tuple[str, str]]) -> None:
     if proc.returncode != 0:
         err = (proc.stderr or proc.stdout or "tsx failed").strip()[:500]
         raise DrinkUrlVerifyError(err)
-    rows = json.loads(proc.stdout.strip() or "[]")
+    try:
+        rows = json.loads(proc.stdout.strip() or "[]")
+    except json.JSONDecodeError as exc:
+        raise DrinkUrlVerifyError(f"invalid JSON from tsx: {exc}") from exc
+    if not isinstance(rows, list) or len(rows) != len(missing):
+        raise DrinkUrlVerifyError(
+            f"unexpected batch size: got {len(rows) if isinstance(rows, list) else type(rows).__name__} "
+            f"for {len(missing)} pairs"
+        )
     for (n, u), row in zip(missing, rows):
         _BATCH_CACHE[(n, u)] = (bool(row.get("product")), bool(row.get("verified")))
 
@@ -55,7 +63,7 @@ def _check(name: str, url: str) -> tuple[bool, bool]:
 
 def warm_cache(pairs: list[tuple[str, str]], *, chunk: int = 200) -> None:
     """Pre-verify many (name, url) pairs in one TS process (for catalog scans)."""
-    todo = [(n, u) for n, u in pairs if u and (n, u) not in _BATCH_CACHE]
+    todo = list(dict.fromkeys((n, u) for n, u in pairs if u and (n, u) not in _BATCH_CACHE))
     for i in range(0, len(todo), chunk):
         _run_batch(todo[i : i + chunk])
 

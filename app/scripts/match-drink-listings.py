@@ -206,6 +206,35 @@ def shop_url_plausible(shop: str | None, url: str | None) -> bool:
     return bool(h and h in (url or "").lower())
 
 
+MINI_RE = re.compile(
+    r"(?:0\s*[,.]\s*0[1-5]\s*l|\b[2-5]0\s*ml\b|\b[2-5]\s*cl\b|\b0,0[1-5]\b|miniature|minijatura|sample set|uzork)",
+    re.I,
+)
+
+
+def is_mini_listing(listing: dict) -> bool:
+    name = listing.get("name") or ""
+    url = listing.get("url") or ""
+    return bool(MINI_RE.search(name) or MINI_RE.search(url))
+
+
+def is_plausible_bottle_price(drink: dict, price: float | int | None) -> bool:
+    """Reject miniature / glass / parse-error prices for full-bottle catalog records."""
+    if not isinstance(price, (int, float)) or price <= 0:
+        return False
+    cat = (drink.get("category") or "").lower()
+    floor = 4.0 if cat == "wine" else 6.0
+    if price < floor:
+        return False
+    pe = drink.get("priceEUR")
+    if isinstance(pe, dict):
+        existing_min = pe.get("min")
+        if isinstance(existing_min, (int, float)) and existing_min >= 15.0:
+            if price < existing_min * 0.30:
+                return False
+    return True
+
+
 def propose_update(
     drink: dict,
     listing: dict,
@@ -232,10 +261,9 @@ def propose_update(
     drink_name = drink.get("name") or ""
     if not _url_matches_drink_name(drink_name, url):
         return None
-    # Reject obvious bad shop prices (mini mis-listed as full bottle).
-    if price is not None and price < 8 and not re.search(
-        r"mini|50\s*ml|0[,.]0[1-5]\s*l", drink_name, re.I
-    ):
+    if is_mini_listing(listing):
+        return None
+    if price is not None and not is_plausible_bottle_price(drink, price):
         return None
 
     before_url = drink.get("priceUrl") or ""
@@ -478,6 +506,7 @@ def main() -> None:
         after = propose_update(
             d,
             {
+                "name": name,
                 "url": url,
                 "price_eur": price,
                 "shop": it.get("shop"),

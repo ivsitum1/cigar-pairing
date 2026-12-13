@@ -6776,9 +6776,12 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.5,
-    "priceEUR": null,
+    "priceEUR": {
+      "min": 37.99,
+      "max": 37.99
+    },
     "priceApprox": false,
-    "shopHR": "webshop.rotodinamic.hr",
+    "shopHR": "tipsy.hr",
     "status": null,
     "pairable": true,
     "serving": {
@@ -6793,7 +6796,7 @@
       "hr": "Uz Martell VS: konjak/armagnac traži sporije dimljenje i srednje tijelo; stil cognac-vs ide uz Habano ili blagi maduro.",
       "en": "With Martell VS: brandy wants a slower smoke and medium body; cognac-vs suits Habano or a mild maduro."
     },
-    "priceUrl": "https://webshop.rotodinamic.hr/martell-vs-cognac-1",
+    "priceUrl": "https://tipsy.hr/zestice/cognac-zestice/martell-vs/",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Martell VS. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Martell VS. Pairing profile, not a lab reading."
@@ -6801,8 +6804,7 @@
     "qualitySource": "heuristic",
     "qualityUpdatedAt": "2026-12-13",
     "catalogQualityScore": 6.7,
-    "qualityScoreEditorial": 5.5,
-    "priceUnreliable": true
+    "qualityScoreEditorial": 5.5
   },
   {
     "id": "br-martell-vsop-red-barrel",

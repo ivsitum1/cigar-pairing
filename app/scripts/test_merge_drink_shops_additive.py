@@ -153,6 +153,104 @@ class ProposeUpdateGuards(unittest.TestCase):
         self.assertTrue(any("not auto-promoted" in (h.get("holdReason") or "") for h in held))
 
 
+    def test_propose_update_rejects_mini_and_implausible_price(self) -> None:
+        drink = {
+            "id": "br-martell-vs",
+            "category": "brandy",
+            "name": "Martell VS",
+            "priceUrl": "https://tipsy.hr/zestice/cognac-zestice/martell-vs/",
+            "shopHR": "tipsy.hr",
+            "priceEUR": {"min": 37.99, "max": 37.99},
+        }
+        after = mdl.propose_update(
+            drink,
+            {
+                "name": "Martell VS Cognac",
+                "url": "https://webshop.rotodinamic.hr/martell-vs-cognac-1",
+                "price_eur": 2.95,
+                "shop": "roto",
+                "shopLabel": "webshop.rotodinamic.hr",
+            },
+            score=1.0,
+        )
+        self.assertIsNone(after)
+
+        after_mini = mdl.propose_update(
+            drink,
+            {
+                "name": "Martell VS Cognac 0,05 L",
+                "url": "https://webshop.rotodinamic.hr/martell-vs-cognac-1",
+                "price_eur": 12.0,
+                "shop": "roto",
+                "shopLabel": "webshop.rotodinamic.hr",
+            },
+            score=1.0,
+        )
+        self.assertIsNone(after_mini)
+
+
+class DrinkUrlMatchBridge(unittest.TestCase):
+    def test_nonzero_cli_raises_and_does_not_cache_false_negative(self) -> None:
+        import subprocess
+        from unittest import mock
+        import drink_url_match as dum
+
+        pair = ("Martell VS", "https://tipsy.hr/zestice/cognac-zestice/martell-vs/")
+        dum._BATCH_CACHE.pop(pair, None)
+        dum._check.cache_clear()
+        failed = subprocess.CompletedProcess(
+            args=["npx"], returncode=1, stdout="", stderr="boom"
+        )
+        with mock.patch.object(dum.subprocess, "run", return_value=failed):
+            with self.assertRaises(dum.DrinkUrlVerifyError):
+                dum.warm_cache([pair])
+        self.assertNotIn(pair, dum._BATCH_CACHE)
+
+
+class ReconcileReplacement(unittest.TestCase):
+    def test_best_listing_returns_shop_and_price(self) -> None:
+        spec = importlib.util.spec_from_file_location(
+            "reconcile", HERE / "reconcile-drink-price-urls.py"
+        )
+        rec = importlib.util.module_from_spec(spec)
+        assert spec.loader is not None
+        spec.loader.exec_module(rec)
+
+        drink = {
+            "id": "br-martell-vs",
+            "category": "brandy",
+            "name": "Martell VS",
+            "priceUrl": "https://old.example/wrong",
+            "shopHR": "old.example",
+            "priceEUR": {"min": 35.0, "max": 35.0},
+        }
+        listings = [
+            {
+                "name": "Martell VS Cognac",
+                "url": "https://webshop.rotodinamic.hr/martell-vs-cognac-1",
+                "price_eur": 2.95,
+                "shop": "roto",
+                "shopLabel": "webshop.rotodinamic.hr",
+            },
+            {
+                "name": "Martell VS Cognac 0.7L",
+                "url": "https://tipsy.hr/zestice/cognac-zestice/martell-vs/",
+                "price_eur": 37.99,
+                "shop": "tipsy",
+            },
+        ]
+        verify = {
+            ("Martell VS", "https://webshop.rotodinamic.hr/martell-vs-cognac-1"),
+            ("Martell VS", "https://tipsy.hr/zestice/cognac-zestice/martell-vs/"),
+        }
+        rep = rec.best_listing_url(mdl, drink, listings, verify)
+        self.assertIsNotNone(rep)
+        assert rep is not None
+        self.assertEqual(rep["url"], "https://tipsy.hr/zestice/cognac-zestice/martell-vs/")
+        self.assertEqual(rec._listing_shop_label(rep), "tipsy.hr")
+        self.assertEqual(rep["price_eur"], 37.99)
+
+
 class ScrapeMivaNoWine(unittest.TestCase):
     def test_miva_categories_exclude_vina(self) -> None:
         sdl_spec = importlib.util.spec_from_file_location(

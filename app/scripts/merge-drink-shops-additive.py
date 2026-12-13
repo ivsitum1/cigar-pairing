@@ -196,6 +196,7 @@ def build_updates(
         after = mdl.propose_update(
             drink,
             {
+                "name": cand.get("name"),
                 "url": url,
                 "price_eur": cand.get("price_eur"),
                 "shop": cand.get("shop"),

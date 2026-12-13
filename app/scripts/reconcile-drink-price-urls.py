@@ -13,6 +13,7 @@ import argparse
 import importlib.util
 import json
 from pathlib import Path
+from urllib.parse import urlparse
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "src" / "data"
@@ -44,17 +45,48 @@ def load_raw() -> list[dict]:
     return raw.get("items") if isinstance(raw, dict) else raw
 
 
+SHOP_LABEL = {
+    "allez": "allez.hr",
+    "tipsy": "tipsy.hr",
+    "cugaklik": "cugaklik.hr",
+    "miva": "miva.com.hr",
+    "roto": "webshop.rotodinamic.hr",
+    "humidor": "humidor.hr",
+    "ecuga": "ecuga.com",
+}
+
+
+def _listing_shop_label(it: dict) -> str | None:
+    label = (
+        it.get("shopLabel")
+        or SHOP_LABEL.get((it.get("shop") or "").lower())
+        or it.get("shop")
+    )
+    if label:
+        return str(label)
+    url = it.get("url") or ""
+    host = urlparse(url).netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    return host or None
+
+
 def best_listing_url(
     mdl, drink: dict, listings: list[dict], verify: set[tuple[str, str]]
 ) -> dict | None:
     name = drink.get("name") or ""
     dt = mdl.tokens(name)
     dy = mdl.meaningful_years(name)
-    best_url = None
+    best_item = None
     best_sc = 0.0
     for it in listings:
         url = it.get("url") or ""
         if not url or (name, url) not in verify:
+            continue
+        if mdl.is_mini_listing(it):
+            continue
+        price = it.get("price_eur")
+        if price is not None and not mdl.is_plausible_bottle_price(drink, price):
             continue
         it_name = it.get("name") or ""
         it_toks = mdl.tokens(it_name)
@@ -65,11 +97,10 @@ def best_listing_url(
         sc = mdl.score(it_toks, dt)
         if sc > best_sc:
             best_sc = sc
-            best_url = url
-    if best_sc < 0.88 or not best_url:
+            best_item = it
+    if best_sc < 0.88:
         return None
-    listing = next((it for it in listings if (it.get("url") or "") == best_url), None)
-    return listing or {"url": best_url}
+    return best_item
 
 
 def main() -> None:
@@ -154,19 +185,36 @@ def main() -> None:
             hit = best_listing_url(mdl, d, listings, verify) if listings else None
             if hit:
                 new_url = hit.get("url") or ""
+                label = _listing_shop_label(hit)
+                pe = hit.get("price_eur")
+                has_valid_price = (
+                    isinstance(pe, (int, float))
+                    and pe > 0
+                    and mdl.is_plausible_bottle_price(d, pe)
+                )
                 fixed += 1
                 changes.append(
-                    {"id": d["id"], "file": fname, "before": url, "after": new_url, "action": "fix"},
+                    {
+                        "id": d["id"],
+                        "file": fname,
+                        "before": url,
+                        "after": new_url,
+                        "shopBefore": d.get("shopHR"),
+                        "shopAfter": label or d.get("shopHR"),
+                        "priceAfter": pe if has_valid_price else None,
+                        "action": "fix",
+                    },
                 )
                 if args.apply:
+                    old_shop = d.get("shopHR")
                     d["priceUrl"] = new_url
-                    pe = hit.get("price_eur")
-                    if isinstance(pe, (int, float)) and pe > 0:
-                        d["priceEUR"] = {"min": pe, "max": pe}
-                        d["priceApprox"] = False
-                    label = hit.get("shopLabel") or hit.get("shop")
                     if label:
                         d["shopHR"] = label
+                    if has_valid_price:
+                        d["priceEUR"] = {"min": pe, "max": pe}
+                        d["priceApprox"] = False
+                    elif label and label != old_shop:
+                        d["priceEUR"] = None
                     file_changed = True
             else:
                 cleared += 1
