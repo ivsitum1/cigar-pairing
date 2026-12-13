@@ -103,6 +103,20 @@ export interface Drink {
   additiveDetail?: LocalizedText;
   additiveSource?: string;
   qualityScore: number | null;
+  /** Ocjena za poredak u Katalogu (kalibrirana unutar kategorije / preko stilova za brandy). */
+  catalogQualityScore?: number | null;
+  qualitySource?:
+    | "community"
+    | "youtube-curated"
+    | "curated"
+    | "blended"
+    | "heuristic";
+  externalRating?: number | null;
+  reviewCount?: number | null;
+  sourceNote?: LocalizedText | string | null;
+  qualityUpdatedAt?: string | null;
+  /** Serijski/pregledni zapis (npr. Foursquare ECS) — ne pojavljuje se u Katalogu kao boca. */
+  seriesOverview?: boolean;
   priceEUR: PriceRange | null;
   priceApprox?: boolean;
   shopHR: string;

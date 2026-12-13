@@ -1,0 +1,21 @@
+{
+  "_comment": "Ručne korekcije kataloga (URL, aliasi, serije) — zero fabrication. Pokreće calibrate-drink-catalog-quality.py.",
+  "seriesOverview": ["rum-foursquare-ecs-detente-2005"],
+  "scoreFixes": {
+    "br-hennessy-xxo": 8.9,
+    "br-hennessy-v-s-o-p": 7.8,
+    "br-hennessy-vsop": 7.8,
+    "br-remy-martin-1738-accord-royal": 7.8,
+    "rum-appleton-estate-15-yo": 8.5,
+    "rum-chairmans-masters-selection-coffey": 8.5
+  },
+  "urlFixes": {
+    "rum-covenant": null,
+    "rum-chairman-s-reserve-1931": "https://drinx.hr/shop/zestoka-pica-rum-1371/rum-1931-finest-st-lucia-chairmans-reserve-gb-07-l-7955",
+    "rum-havana-club-7-anos": "https://drinx.hr/shop/zestoka-pica-rum-1371/rum-havana-club-7-yo-07-l-8734"
+  },
+  "youtubeChannelNote": {
+    "hr": "YouTube korpus (Steve the Barman UK, Rum Verdict, The Rum Revival, Bottled Verdict, Liquid Info) — kurirane bilješke, ne doslovni transkript.",
+    "en": "YouTube corpus (Steve the Barman UK, Rum Verdict, The Rum Revival, Bottled Verdict, Liquid Info) — curated notes, not verbatim transcripts."
+  }
+}
