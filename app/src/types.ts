@@ -109,6 +109,10 @@ export interface Drink {
   status?: string | null; // META / IMAS / PROBAO iz Excela
   /** Poklon kutija / duplikat SKU — nije referentna boca za sparivanje. */
   meta?: boolean;
+  /** Ista boca u poklon pakiranju (SKU duplikat); `name` i dalje nosi rep scrapea. */
+  hasGiftBox?: boolean;
+  /** Cijena iz scrapea ne prolazi volumen/stil provjeru — ne koristi se u poklonu. */
+  priceUnreliable?: boolean;
   pairable: boolean;
   serving: Serving;
   cigarHint?: LocalizedText | null;

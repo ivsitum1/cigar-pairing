@@ -458,7 +458,8 @@ export const STRINGS = {
   // kategorije
   "cat.rum": { hr: "Rum", en: "Rum" },
   "cat.whisky": { hr: "Whisky", en: "Whisky" },
-  "cat.brandy": { hr: "Konjak / Brandy", en: "Cognac / Brandy" },
+  "cat.cognac": { hr: "Cognac", en: "Cognac" },
+  "cat.brandy": { hr: "Brandy", en: "Brandy" },
   "cat.gin": { hr: "Gin", en: "Gin" },
   "cat.wine": { hr: "Vino", en: "Wine" },
   "cat.coffee": { hr: "Kava", en: "Coffee" },

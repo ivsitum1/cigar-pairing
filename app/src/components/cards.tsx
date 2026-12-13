@@ -11,6 +11,7 @@ import { Meter } from "./ui";
 import { getItemState, useCollection } from "../store/collection";
 import { useMarket } from "../store/market";
 import { drinkNameLoc } from "../lib/drinkName";
+import { isCognacStyle } from "../lib/drinkGiftScore";
 import { cigarItemId } from "../lib/cigarItemId";
 import { cigarDescription } from "../lib/cigarNote";
 import { lineTotalStock, totalStock, useHumidors } from "../store/humidor";
@@ -173,7 +174,11 @@ export function DrinkRow({
         </span>
       </div>
       <div className="mt-1 text-xs text-dim">
-        <span className="text-zlato/70">{t(`cat.${drink.category}` as StringKey)}</span>
+        <span className="text-zlato/70">
+          {t(
+            `cat.${drink.category === "brandy" && isCognacStyle(drink.style) ? "cognac" : drink.category}` as StringKey,
+          )}
+        </span>
         {" · "}
         {style ? lx(style) : drink.style}
         {drink.qualityScore != null && (

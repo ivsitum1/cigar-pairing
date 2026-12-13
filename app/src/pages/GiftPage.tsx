@@ -14,9 +14,9 @@ import { useMarket } from "../store/market";
 import { navigate } from "../store/route";
 import { drinkPrimaryLink } from "../lib/drinkShopLinks";
 import { formatEur } from "../lib/cigarPrice";
-import { BUCKETS } from "../lib/shoppingPicks";
 import {
   findGifts,
+  giftBucketsForPref,
   OWNED_STYLES_NONE,
   visibleGiftSteps,
   type GiftAnswers,
@@ -318,10 +318,12 @@ function GiftResultCard({
           {t("gift.match")} {pick.matchScore} %
         </p>
       )}
-      {pick.swappedFromCategory && (
+      {pick.swappedFromCategory && pick.swappedFromCategory !== "unknown" && (
         <p className="mt-1 text-xs text-dim">
           {t("gift.swappedNote")}{" "}
-          <span className="text-papir/90">{t(`cat.${pick.swappedFromCategory}`)}</span>
+          <span className="text-papir/90">
+            {t(`cat.${pick.swappedFromCategory}` as "cat.cognac")}
+          </span>
         </p>
       )}
       {pick.fellBackBudget && (
@@ -421,7 +423,8 @@ function OwnedStylesStep({
 }) {
   const { t, lx } = useI18n();
   const owned = answers.ownedStyles ?? [];
-  const buckets = answers.drink !== "unknown" ? (BUCKETS[answers.drink] ?? []) : [];
+  const buckets =
+    answers.drink !== "unknown" ? giftBucketsForPref(answers.drink) : [];
   const unknownActive = owned.length === 0;
   const noneActive = owned.length === 1 && owned[0] === OWNED_STYLES_NONE;
 

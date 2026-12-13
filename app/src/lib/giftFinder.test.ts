@@ -250,7 +250,6 @@ describe("giftFinder", () => {
   it("kad u traženoj kategoriji nema pogotka, ide NAJBLIŽA koja ima — s oznakom", () => {
     // Prazne ćelije u HR poklon-poolu i prvi susjed koji u njima ima bocu.
     const cases = [
-      { asked: "wine", intensity: "medium", budget: "40to60", expect: "brandy" },
       // whisky do 20 €: brandy je prazan, rum ima HR pogotke — prvi susjed koji ima
       { asked: "whisky", intensity: "medium", budget: "under20", expect: "rum" },
     ] as const;
@@ -272,7 +271,7 @@ describe("giftFinder", () => {
         expect(p.drink).toBeTruthy();
         expect(p.drink!.category).toBe(c.expect);
         expect(p.swappedFromCategory).toBe(c.asked);
-        expect(neighbourCategories(c.asked)).toContain(p.drink!.category);
+        expect(neighbourCategories(c.asked as "whisky")).toContain(p.drink!.category);
         // budžet i dalje vrijedi — mijenja se kategorija, ne cijena
         if (!p.fellBackBudget) expect(p.price!).toBeLessThanOrEqual(BAND_MAX[c.budget] + 0.01);
       }

@@ -6972,7 +6972,8 @@
       "hr": "Barbados preko Foursquare Nobiliary: hrast, orašasti ton i suho voće i srednje tijelo. Ritam gutljaja neka prati dim. Čist",
       "en": "Profile of Foursquare Nobiliary: hrast, orašasti ton i suho voće. That is medium body from Barbados."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "priceUnreliable": true
   },
   {
     "id": "rum-foursquare-sovereignty",
@@ -12558,7 +12559,8 @@
       "hr": "Foursquare Sagacity — Barbados: hrast, orašasti ton i suho voće, srednje tijelo. Čist Čisto ili kap vode.",
       "en": "Barbados via Foursquare Sagacity: hrast, orašasti ton i suho voće and medium body. Let sip rhythm follow the smoke."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "priceUnreliable": true
   },
   {
     "id": "rum-sagatiba-pura",
@@ -14262,13 +14264,11 @@
       "cola": 0,
       "best": "Čisto"
     },
-    "priceEUR": {
-      "min": 1.38,
-      "max": 1.38
-    },
+    "priceEUR": null,
     "shopHR": "drinx.hr",
     "status": null,
     "pairable": true,
+    "priceUnreliable": true,
     "cigarHint": {
       "hr": "Bolje prebaci večer na čisti rum nego gurat Zacapa Centenario 30 Aniversario uz maduro.",
       "en": "With Zacapa Centenario 30 Aniversario do not force a complex cigar; keep the format short."
@@ -14346,8 +14346,8 @@
     "additiveSource": "Systembolaget 1,5 g/100 ml (=15 g/L) — Ron Zacapa Gran Reserva nr 50001",
     "qualityScore": 7,
     "priceEUR": {
-      "min": 680.0,
-      "max": 680.0
+      "min": 69.0,
+      "max": 69.0
     },
     "shopHR": "allez.hr",
     "status": null,
@@ -16116,10 +16116,7 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 6.5,
-    "priceEUR": {
-      "min": 3.73,
-      "max": 3.73
-    },
+    "priceEUR": null,
     "shopHR": "tipsy.hr",
     "status": null,
     "pairable": true,
@@ -16139,7 +16136,8 @@
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Autentico Nativo 15 YO. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Autentico Nativo 15 YO. Pairing profile, not a lab reading."
-    }
+    },
+    "priceUnreliable": true
   },
   {
     "id": "rum-autentico-nativo-20-yo",

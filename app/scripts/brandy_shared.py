@@ -69,14 +69,13 @@ STYLE_RULES: list[tuple[str, str, str, int, int, list[str]]] = [
     (r"asbach|weinbrand|german brandy", "brandy-german", "Njemačka", 3, 3, ["voce", "hrast", "karamela"]),
     (r"badel|vinjak|maraska|lozovaca|rakija", "vinjak", "Hrvatska", 3, 3, ["grozdje", "med", "hrast"]),
     (r"jameson|irish|bushmills|paddy", "brandy-irish", "Irska", 3, 3, ["voce", "vanilija", "med"]),
-    # Cognac age tiers — XO / Extra Old only when cognac context is present.
-    (r"hennessy\s+vs\b|\bvs cognac|\bcognac vs\b|\bvs\b.*cognac|\bvery special\b.*cognac|\bcognac.*\bvery special\b", "cognac-vs", "Cognac, Francuska", 3, 3, ["voce", "vanilija", "hrast"]),
+    # Cognac age tiers — XO / VSOP before VS; no blanket „hennessy → VSOP”.
     (
         r"(?:cognac|hennessy|martell|remy|camus|hine|delamain|courvoisier|davidoff|frapin|leyrat|gautier|ferrand)"
-        r".*(?:\bxo\b|x\.o\.|extra old|hors d)"
-        r"|(?:\bxo\b|x\.o\.|extra old|hors d)"
+        r".*(?:\bxxo\b|\bxo\b|x\.o\.|extra old|hors d|cordon bleu|chanteloup)"
+        r"|(?:\bxxo\b|\bxo\b|x\.o\.|extra old|hors d)"
         r".*(?:cognac|hennessy|martell|remy|camus|hine|delamain|courvoisier|davidoff|frapin|leyrat|gautier|ferrand)"
-        r"|paradis|louis xiii|richard hennessy",
+        r"|paradis|louis xiii|richard hennessy|\bcohiba\b.*martell|martell.*\bcohiba\b",
         "cognac-xo",
         "Cognac, Francuska",
         4,
@@ -84,7 +83,14 @@ STYLE_RULES: list[tuple[str, str, str, int, int, list[str]]] = [
         ["suho-voce", "kakao", "zacini", "koza"],
     ),
     (r"vsop|v\.s\.o\.p|1738|accord royal", "cognac-vsop", "Cognac, Francuska", 3, 3, ["voce", "vanilija", "zacini", "hrast"]),
-    (r"martell|remy|hennessy|camus|hine|delamain|davidoff|courvoisier|gautier|ferrand|frapin|leyrat", "cognac-vsop", "Cognac, Francuska", 3, 3, ["voce", "vanilija", "hrast"]),
+    (
+        r"hennessy\s+v\.?\s*s\.?\b|\bvery special\b|three star|3 star|\bvs\b(?!\s*o)",
+        "cognac-vs",
+        "Cognac, Francuska",
+        2,
+        3,
+        ["voce", "vanilija", "hrast"],
+    ),
 ]
 
 NON_PAIRABLE_CATEGORIES = {"grappa", "pisco", "absinthe", "sake", "liqueur", "other-spirit"}
@@ -100,7 +106,7 @@ PREMIUM_BRANDS = {
 }
 
 AGE_TIER_RE = [
-    (r"\bxo\b|extra old|hors d|paradis|louis xiii", "xo"),
+    (r"\bxxo\b|\bxo\b|extra old|hors d|paradis|louis xiii", "xo"),
     (r"vsop|v\.s\.o\.p|1738|reserve", "vsop"),
     (r"\bvs\b|v\.s\.|three star|3 star", "vs"),
     (r"\b(\d{1,2})\s*(?:yo|years?|jears?|god)\b", "age"),

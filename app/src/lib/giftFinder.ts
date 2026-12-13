@@ -1,6 +1,7 @@
 // Poklon u nekoliko pitanja — odgovori postaju filteri nad postojećim katalogom
-// i pairing engineom. Bez novog modela bodovanja; cijena i blizina trgovine su
-// tvrdi uvjeti (poklon bez cijene nije poklon).
+// i pairing engineom. Ranking boca koristi giftScore (vidi drinkGiftScore.ts);
+// sparivanje i dalje na qualityScore iz pairing enginea. Cijena i blizina
+// trgovine su tvrdi uvjeti (poklon bez cijene nije poklon).
 // Polica i način odabira boce (rupa / vrh / omjer) dolaze iz pitanja, ne iz
 // tuđe kolekcije — isti bucketi i ranking kao na Kupnji.
 //
@@ -18,16 +19,20 @@ import { pairDrinksForCigar } from "../engine/pairing";
 import { pairingBlurb } from "../engine/pairingExplain";
 import { cigarShapes, type ShapeFamily } from "./vitolaShape";
 import { applyVitola, resolveDefaultVitola } from "./cigarVitola";
+import { BUCKETS, type StyleBucket } from "./shoppingPicks";
+import { drinkGiftPriceOk } from "./drinkGiftSanity";
 import {
-  BUCKETS,
-  drinkByQuality,
-  drinkValueScore,
-  type StyleBucket,
-} from "./shoppingPicks";
+  drinkGiftCanonicalKey,
+  drinkMatchesGiftIntensity,
+  isCognacStyle,
+  sortDrinksForGift,
+  type GiftScoreContext,
+} from "./drinkGiftScore";
 
 export type GiftRecipient = "regular" | "beginner" | "drinks-only" | "unknown";
 export type GiftBudget = "under20" | "20to40" | "40to60" | "60to100" | "over100" | "unknown";
-export type GiftDrinkPref = DrinkCategory | "unknown";
+/** `cognac` filtrira brandy na stilove cognac-* (čisti Cognac bez Jereza/Armagnaca). */
+export type GiftDrinkPref = DrinkCategory | "cognac" | "unknown";
 export type GiftIntensity = "mild" | "medium" | "bold" | "unknown";
 export type GiftShape = "cigar" | "bottle" | "pairing" | "unknown";
 export type GiftDrinkPick = "gap" | "top" | "value" | "unknown";
@@ -67,7 +72,7 @@ export interface GiftPick {
   /** Postotak slaganja para (samo kind === "pairing"); uvijek ≥ MIN_PAIRING_SCORE. */
   matchScore?: number;
   /** Kategorija pića koju je korisnik tražio, kad u njoj nije bilo pogotka. */
-  swappedFromCategory?: DrinkCategory;
+  swappedFromCategory?: GiftDrinkPref;
   /** Tražena je kombinacija, ali nijedna nije prešla prag — ide zasebno. */
   droppedPairing?: boolean;
   /** Svih pet odgovora „ne znam” — vrijedi siguran profil. */
@@ -143,6 +148,33 @@ export function neighbourCategories(cat: DrinkCategory): DrinkCategory[] {
   return CATEGORY_NEIGHBOURS[cat] ?? [];
 }
 
+export function giftDrinkCatalogCategory(pref: GiftDrinkPref): DrinkCategory | "unknown" {
+  if (pref === "unknown" || pref === "cognac") {
+    if (pref === "cognac") return "brandy";
+    return "unknown";
+  }
+  return pref;
+}
+
+export function giftBucketsForPref(pref: GiftDrinkPref): StyleBucket[] {
+  if (pref === "unknown") return [];
+  if (pref === "cognac") {
+    return (BUCKETS.brandy ?? []).filter((b) => b.id === "cognac");
+  }
+  if (pref === "brandy") {
+    return (BUCKETS.brandy ?? []).filter((b) => b.id !== "cognac");
+  }
+  return BUCKETS[pref] ?? [];
+}
+
+function drinkMatchesPref(d: Drink, pref: GiftDrinkPref): boolean {
+  const cat = giftDrinkCatalogCategory(pref);
+  if (cat !== "unknown" && d.category !== cat) return false;
+  if (pref === "cognac") return isCognacStyle(d.style);
+  if (pref === "brandy" && isCognacStyle(d.style)) return false;
+  return true;
+}
+
 /** Polica i način odabira boce imaju smisla samo kad znamo kategoriju i
  *  poklon nije sama cigara. */
 export function giftShelfApplies(answers: GiftAnswers): boolean {
@@ -182,8 +214,11 @@ export function resolveDrinkPick(answers: GiftAnswers): GiftDrinkPick {
   return ownedStyleIds(answers).length > 0 ? "gap" : "unknown";
 }
 
-export function bucketForDrink(d: Drink): StyleBucket | undefined {
-  return (BUCKETS[d.category] ?? []).find((b) => b.styles.includes(d.style));
+export function bucketForDrink(d: Drink, pref?: GiftDrinkPref): StyleBucket | undefined {
+  const buckets =
+    pref != null && pref !== "unknown" ? giftBucketsForPref(pref) : (BUCKETS[d.category] ?? []);
+  const pool = buckets.length > 0 ? buckets : (BUCKETS[d.category] ?? []);
+  return pool.find((b) => b.styles.includes(d.style));
 }
 
 /**
@@ -192,10 +227,17 @@ export function bucketForDrink(d: Drink): StyleBucket | undefined {
  * `OWNED_STYLES_NONE` otvara sve buckete.
  */
 export function uncoveredStyleBuckets(
-  category: DrinkCategory,
+  category: DrinkCategory | GiftDrinkPref,
   ownedStyles: string[],
 ): StyleBucket[] {
-  const buckets = BUCKETS[category] ?? [];
+  const buckets =
+    category === "cognac"
+      ? giftBucketsForPref("cognac")
+      : category === "brandy"
+        ? giftBucketsForPref("brandy")
+        : category === "unknown"
+          ? []
+          : (BUCKETS[category] ?? []);
   if (ownedStyles.includes(OWNED_STYLES_NONE)) return buckets;
   if (ownedStyles.length === 0) return buckets.slice(1);
   return buckets.filter((b) => !ownedStyles.includes(b.id));
@@ -205,13 +247,16 @@ function drinkInBuckets(d: Drink, buckets: StyleBucket[]): boolean {
   return buckets.some((b) => b.styles.includes(d.style));
 }
 
-function sortDrinksForPick(pool: Drink[], pick: GiftDrinkPick): Drink[] {
-  if (pick === "value" || pick === "gap") {
-    return [...pool].sort(
-      (a, b) => drinkValueScore(b) - drinkValueScore(a) || drinkByQuality(a, b),
-    );
-  }
-  return [...pool].sort(drinkByQuality);
+function giftScoreContext(answers: GiftAnswers, pick: GiftDrinkPick): GiftScoreContext {
+  return {
+    recipient: answers.recipient,
+    intensity: answers.intensity,
+    pick,
+  };
+}
+
+function sortDrinksForPick(pool: Drink[], pick: GiftDrinkPick, answers: GiftAnswers): Drink[] {
+  return sortDrinksForGift(pool, pick, giftScoreContext(answers, pick));
 }
 
 function gapWhy(bucket: StyleBucket): LocalizedText {
@@ -314,8 +359,12 @@ export function cigarGiftEligible(c: Cigar, region: Region): boolean {
   return cigarAvailableInRegion(c, region);
 }
 
+const GIFT_SPIRIT_CATEGORIES: DrinkCategory[] = ["rum", "brandy", "whisky", "gin", "tequila", "digestif"];
+
 export function drinkGiftEligible(d: Drink, region: Region): boolean {
-  if (!d.pairable || drinkMid(d) == null) return false;
+  if (!d.pairable || d.meta) return false;
+  if (drinkMid(d) == null) return false;
+  if (GIFT_SPIRIT_CATEGORIES.includes(d.category) && !drinkGiftPriceOk(d)) return false;
   if (d.qualityScore == null || d.qualityScore < MIN_GIFT_QUALITY) return false;
   if (region === "HR") return Boolean(d.shopHR?.trim());
   return d.priceEUR != null;
@@ -381,9 +430,6 @@ function intensityStrengthRange(intensity: GiftIntensity): { min: number; max: n
   }
 }
 
-function intensityBodyRange(intensity: GiftIntensity): { min: number; max: number } {
-  return intensityStrengthRange(intensity);
-}
 
 /** Jačina cigare mora poštovati i odgovor „kakav je navečer” i strop primatelja.
  *  Kad se ne sijeku („tek je na početku” + „voli jače stvari”), strop pobjeđuje,
@@ -406,8 +452,7 @@ function cigarMatchesIntensity(c: Cigar, recipient: GiftRecipient, intensity: Gi
 }
 
 function drinkMatchesIntensity(d: Drink, intensity: GiftIntensity): boolean {
-  const { min, max } = intensityBodyRange(intensity);
-  return d.body >= min && d.body <= max;
+  return drinkMatchesGiftIntensity(d, intensity);
 }
 
 function cigarMatchesRecipient(c: Cigar, recipient: GiftRecipient): boolean {
@@ -429,7 +474,7 @@ function gapBucketsForPref(
   ownedStyles: string[],
 ): { buckets: StyleBucket[]; noGapLeft: boolean } {
   if (pref === "unknown") return { buckets: [], noGapLeft: false };
-  const all = BUCKETS[pref] ?? [];
+  const all = giftBucketsForPref(pref);
   const uncovered = uncoveredStyleBuckets(pref, ownedStyles);
   if (all.length > 0 && uncovered.length === 0) {
     return { buckets: [], noGapLeft: true };
@@ -439,13 +484,14 @@ function gapBucketsForPref(
 
 function drinkPool(
   drinks: Drink[],
-  pref: GiftDrinkPref,
+  answers: GiftAnswers,
   region: Region,
-  intensity: GiftIntensity,
   opts?: DrinkPoolOpts,
 ): Drink[] {
+  const pref = answers.drink;
+  const intensity = answers.intensity;
   let pool = drinks.filter((d) => drinkGiftEligible(d, region));
-  if (pref !== "unknown") pool = pool.filter((d) => d.category === pref);
+  if (pref !== "unknown") pool = pool.filter((d) => drinkMatchesPref(d, pref));
   else pool = pool.filter((d) => CLASSIC_GIFT_CATEGORIES.includes(d.category));
   if (!opts?.ignoreIntensity) pool = pool.filter((d) => drinkMatchesIntensity(d, intensity));
 
@@ -467,7 +513,12 @@ function drinkPool(
       if (narrowed.length > 0) pool = narrowed;
     }
   }
-  return sortDrinksForPick(pool, effectivePick);
+  const sortedAnswers: GiftAnswers = {
+    ...answers,
+    ownedStyles: opts?.ownedStyles ?? answers.ownedStyles,
+    drinkPick: opts?.drinkPick ?? answers.drinkPick,
+  };
+  return sortDrinksForPick(pool, effectivePick, sortedAnswers);
 }
 
 function cigarPool(
@@ -517,11 +568,14 @@ function pairingPicks(
   allowCheaper: boolean,
 ): GiftPick[] {
   const cigarCandidates = cigarPool(cigars, region, answers.recipient, answers.intensity);
-  const drinkCandidates = drinkPool(drinks, answers.drink, region, answers.intensity, {
+  const drinkCandidates = drinkPool(drinks, answers, region, {
     ignoreIntensity: true,
     ownedStyles: ownedStyleIds(answers),
     drinkPick: answers.drinkPick,
-  }).filter((d) => !exclude.has(`d:${d.id}`));
+  }).filter(
+    (d) =>
+      !exclude.has(`d:${d.id}`) && !exclude.has(`canon:${drinkGiftCanonicalKey(d)}`),
+  );
   if (cigarCandidates.length === 0 || drinkCandidates.length === 0) return [];
   const drinkRank = new Map(drinkCandidates.map((d, i) => [d.id, i]));
   const pickMode = resolveDrinkPick(answers);
@@ -611,12 +665,14 @@ function bottlePick(
   exclude: Set<string>,
   allowCheaper: boolean,
 ): GiftPick | null {
-  const pool = drinkPool(drinks, answers.drink, region, answers.intensity, {
+  const pool = drinkPool(drinks, answers, region, {
     ownedStyles: ownedStyleIds(answers),
     drinkPick: answers.drinkPick,
   });
   const { items, fellBack } = filterByBudget(pool, drinkMid, answers.budget, allowCheaper);
-  const free = items.filter((d) => !exclude.has(`d:${d.id}`));
+  const free = items.filter(
+    (d) => !exclude.has(`d:${d.id}`) && !exclude.has(`canon:${drinkGiftCanonicalKey(d)}`),
+  );
   // Tri prijedloga iz iste kategorije nisu izbor. Kad korisnik nije rekao što
   // osoba pije, boca radije dolazi iz kategorije koja još nije upotrijebljena.
   const drink =
@@ -695,6 +751,7 @@ function takePicks(exclude: Set<string>, builders: PickBuilder[]): GiftPick[] {
       if (pick.drink) {
         used.add(`d:${pick.drink.id}`);
         used.add(`cat:${pick.drink.category}`);
+        used.add(`canon:${drinkGiftCanonicalKey(pick.drink)}`);
       }
       out.push(pick);
     }
@@ -764,7 +821,7 @@ function findGiftsOnce(
 interface GiftAttempt {
   answers: GiftAnswers;
   /** Tražena kategorija pića, kad se odstupilo od nje. */
-  swappedFromCategory?: DrinkCategory;
+  swappedFromCategory?: GiftDrinkPref;
   /** Kombinacija je pala ispod praga, pa se cigara i piće nude zasebno. */
   droppedPairing?: boolean;
   /** Smije se sići u niži cjenovni pojas (nikad u viši). */
@@ -789,10 +846,13 @@ function buildAttempts(answers: GiftAnswers): GiftAttempt[] {
   const shape = resolveShape(answers.shape, answers.recipient);
   // Kod „samo cigara” kategorija pića ne mijenja glavni prijedlog, pa se
   // ljestvica kategorija preskače.
-  const categoryLadder: GiftDrinkPref[] =
-    shape === "cigar" || requested === "unknown"
-      ? []
-      : [...neighbourCategories(requested), "unknown"];
+  const categoryLadder: GiftDrinkPref[] = (() => {
+    if (shape === "cigar" || requested === "unknown") return [];
+    if (requested === "cognac") {
+      return ["brandy", ...neighbourCategories("brandy"), "unknown"];
+    }
+    return [...neighbourCategories(giftDrinkCatalogCategory(requested) as DrinkCategory), "unknown"];
+  })();
 
   for (const allowCheaper of [false, true]) {
     out.push({ answers, allowCheaper });
@@ -853,7 +913,7 @@ export function findGifts(
       ...(attempt.droppedPairing ? { droppedPairing: true } : null),
       ...(attempt.swappedFromCategory != null &&
       pick.drink != null &&
-      pick.drink.category !== attempt.swappedFromCategory
+      !drinkMatchesPref(pick.drink, attempt.swappedFromCategory)
         ? { swappedFromCategory: attempt.swappedFromCategory }
         : null),
     }));
@@ -879,7 +939,7 @@ export function findGifts(
 export function allGiftAnswerCombos(): GiftAnswers[] {
   const recipients: GiftRecipient[] = ["regular", "beginner", "drinks-only", "unknown"];
   const budgets: GiftBudget[] = ["under20", "20to40", "40to60", "60to100", "over100", "unknown"];
-  const drinks: GiftDrinkPref[] = ["whisky", "rum", "brandy", "wine", "unknown"];
+  const drinks: GiftDrinkPref[] = ["whisky", "rum", "brandy", "cognac", "wine", "unknown"];
   const intensities: GiftIntensity[] = ["mild", "medium", "bold", "unknown"];
   const shapes: GiftShape[] = ["cigar", "bottle", "pairing", "unknown"];
   const out: GiftAnswers[] = [];

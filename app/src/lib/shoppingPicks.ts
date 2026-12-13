@@ -4,6 +4,7 @@
 // + rupe u kolekciji: segmenti u kojima korisnik jos nema nijednu bocu.
 
 import type { Drink, DrinkCategory, LocalizedText } from "../types";
+import { drinkGiftPriceOk } from "./drinkGiftSanity";
 
 export interface StyleBucket {
   id: string;
@@ -136,9 +137,23 @@ export interface SegmentPicks {
 }
 
 /** Tri preporuke za kategoriju: vrh ponude, najbolji omjer, pristupacno (<=30 EUR). */
+const SPIRIT_PRICE_GATE: DrinkCategory[] = ["rum", "brandy", "whisky", "gin", "tequila", "digestif"];
+
+function shoppingPoolBase(drinks: Drink[], isOwned: (id: string) => boolean): Drink[] {
+  return drinks.filter((d) => d.pairable && !d.meta && !isOwned(d.id));
+}
+
+function shoppingPool(drinks: Drink[], isOwned: (id: string) => boolean): Drink[] {
+  return shoppingPoolBase(drinks, isOwned).filter((d) => {
+    if (SPIRIT_PRICE_GATE.includes(d.category) && !drinkGiftPriceOk(d)) return false;
+    return true;
+  });
+}
+
 export function segmentPicks(drinks: Drink[], isOwned: (id: string) => boolean): SegmentPicks {
-  const pool = drinks.filter((d) => d.pairable && !isOwned(d.id));
-  const top = [...pool].sort(byQuality)[0] ?? null;
+  const base = shoppingPoolBase(drinks, isOwned);
+  const top = [...base].sort(byQuality)[0] ?? null;
+  const pool = shoppingPool(drinks, isOwned);
   const priced = pool.filter((d) => price(d) != null);
   const value =
     [...priced].sort((a, b) => valueScore(b) - valueScore(a)).find((d) => d.id !== top?.id) ?? null;
@@ -164,12 +179,8 @@ export function buffetFive(
   const out: { bucket: StyleBucket; drink: Drink }[] = [];
   for (const bucket of buckets) {
     const pick = bestWorthPick(
-      drinks.filter(
-        (d) =>
-          d.pairable &&
-          bucket.styles.includes(d.style) &&
-          !isOwned(d.id) &&
-          !used.has(d.id),
+      shoppingPool(drinks, isOwned).filter(
+        (d) => bucket.styles.includes(d.style) && !used.has(d.id),
       ),
     );
     if (pick) {
@@ -198,8 +209,8 @@ export function collectionGaps(
     .map((bucket) => ({
       bucket,
       suggestion:
-        drinks
-          .filter((d) => d.pairable && bucket.styles.includes(d.style) && !isOwned(d.id))
+        shoppingPool(drinks, isOwned)
+          .filter((d) => bucket.styles.includes(d.style))
           .sort((a, b) => valueScore(b) - valueScore(a))[0] ?? null,
     }));
 }
