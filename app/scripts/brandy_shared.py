@@ -72,10 +72,10 @@ STYLE_RULES: list[tuple[str, str, str, int, int, list[str]]] = [
     # Cognac age tiers — XO / VSOP before VS; no blanket „hennessy → VSOP”.
     (
         r"(?:cognac|hennessy|martell|remy|camus|hine|delamain|courvoisier|davidoff|frapin|leyrat|gautier|ferrand)"
-        r".*(?:\bxo\b|x\.o\.|extra old|hors d)"
-        r"|(?:\bxo\b|x\.o\.|extra old|hors d)"
+        r".*(?:\bxxo\b|\bxo\b|x\.o\.|extra old|hors d|cordon bleu|chanteloup)"
+        r"|(?:\bxxo\b|\bxo\b|x\.o\.|extra old|hors d)"
         r".*(?:cognac|hennessy|martell|remy|camus|hine|delamain|courvoisier|davidoff|frapin|leyrat|gautier|ferrand)"
-        r"|paradis|louis xiii|richard hennessy",
+        r"|paradis|louis xiii|richard hennessy|\bcohiba\b.*martell|martell.*\bcohiba\b",
         "cognac-xo",
         "Cognac, Francuska",
         4,
@@ -106,7 +106,7 @@ PREMIUM_BRANDS = {
 }
 
 AGE_TIER_RE = [
-    (r"\bxo\b|extra old|hors d|paradis|louis xiii", "xo"),
+    (r"\bxxo\b|\bxo\b|extra old|hors d|paradis|louis xiii", "xo"),
     (r"vsop|v\.s\.o\.p|1738|reserve", "vsop"),
     (r"\bvs\b|v\.s\.|three star|3 star", "vs"),
     (r"\b(\d{1,2})\s*(?:yo|years?|jears?|god)\b", "age"),

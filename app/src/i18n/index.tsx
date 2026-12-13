@@ -459,7 +459,7 @@ export const STRINGS = {
   "cat.rum": { hr: "Rum", en: "Rum" },
   "cat.whisky": { hr: "Whisky", en: "Whisky" },
   "cat.cognac": { hr: "Cognac", en: "Cognac" },
-  "cat.brandy": { hr: "Ostali brandy", en: "Other brandy" },
+  "cat.brandy": { hr: "Brandy", en: "Brandy" },
   "cat.gin": { hr: "Gin", en: "Gin" },
   "cat.wine": { hr: "Vino", en: "Wine" },
   "cat.coffee": { hr: "Kava", en: "Coffee" },

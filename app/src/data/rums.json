@@ -6570,7 +6570,10 @@
       "cola": 0,
       "best": "Čisto / kap vode"
     },
-    "priceEUR": null,
+    "priceEUR": {
+      "min": 15.45,
+      "max": 15.45
+    },
     "shopHR": "tipsy.hr",
     "status": null,
     "pairable": true,
@@ -6583,8 +6586,7 @@
       "hr": "Flor de Caña 7 YO Gran Reserva — Nikaragva, 7 godina: hrast, travnato i vanilija, srednje tijelo. Proizvođač: 0 dodanog šećera, bez umjetne boje Čisto ili kap vode.",
       "en": "Nikaragva via Flor de Caña 7 YO Gran Reserva: hrast, travnato i vanilija and medium body. Let sip rhythm follow the smoke."
     },
-    "profileEstimated": false,
-    "priceUnreliable": true
+    "profileEstimated": false
   },
   {
     "id": "rum-flor-de-cana-cognac-cask-1997",
@@ -13191,7 +13193,10 @@
     },
     "additiveSource": "EU etiketa: spirit drink",
     "qualityScore": 5,
-    "priceEUR": null,
+    "priceEUR": {
+      "min": 22.25,
+      "max": 22.25
+    },
     "shopHR": "allez.hr",
     "status": null,
     "pairable": true,
@@ -13212,8 +13217,7 @@
       "hr": "Profil Takamaka Dark Spiced: karamela, kokos i začini na Spiced / aromatizirano (Sejseli). Za sparivanje bolje čisti aged rum.",
       "en": "Takamaka Dark Spiced — Spiced / aromatizirano (Sejseli): karamela, kokos i začini, higher sweetness. More cocktail/dessert than a cigar sipper."
     },
-    "profileEstimated": false,
-    "priceUnreliable": true
+    "profileEstimated": false
   },
   {
     "id": "rum-the-bush-rum-pass-fr-spiced",
@@ -14273,8 +14277,7 @@
     "notes": {
       "hr": "Zacapa Centenario 30 Aniversario je aromatiziraniji stil: karamela, suho voće i hrast. Doslađen solera profil; karamel E150 uobičajen (nije lab g/L)",
       "en": "Zacapa Centenario 30 Aniversario is a more flavoured style: karamela, suho voće i hrast. Sweetened solera profile; E150 caramel usual (no lab g/L)"
-    },
-    "priceUnreliable": true
+    }
   },
   {
     "id": "rum-zacapa-ambar",
@@ -14487,7 +14490,10 @@
       "cola": 0,
       "best": "Čisto"
     },
-    "priceEUR": null,
+    "priceEUR": {
+      "min": 326,
+      "max": 326
+    },
     "shopHR": "allez.hr",
     "status": null,
     "pairable": true,
@@ -14500,8 +14506,7 @@
       "hr": "Zacapa Centenario Etiqueta Negra 23 drži hrast, tamno voće i začini bez peated buke — Gvatemala, punije tijelo. Doslađen solera profil; karamel E150 uobičajen (nije lab g/L)",
       "en": "In Zacapa Centenario Etiqueta Negra 23, hrast, tamno voće i začini leads. Spirit from Gvatemala, body fuller body."
     },
-    "profileEstimated": false,
-    "priceUnreliable": true
+    "profileEstimated": false
   },
   {
     "id": "rum-zacapa-la-doma",
@@ -16154,7 +16159,10 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 7.0,
-    "priceEUR": null,
+    "priceEUR": {
+      "min": 52.99,
+      "max": 52.99
+    },
     "shopHR": "tipsy.hr",
     "status": null,
     "pairable": true,
@@ -16174,8 +16182,7 @@
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Autentico Nativo 20 YO. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Autentico Nativo 20 YO. Pairing profile, not a lab reading."
-    },
-    "priceUnreliable": true
+    }
   },
   {
     "id": "rum-autentico-nativo-salvaje",

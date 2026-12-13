@@ -26,7 +26,7 @@ ALIASES = DATA / "drinkIdAliases.json"
 
 GIFT_BOX = re.compile(r"u poklon kutij|gift\s*box|in giftbox", re.I)
 MINI = re.compile(
-    r"(?:\b0\s*[,.]\s*0[1-5]\s*l\b|\b50\s*ml\b|\b5\s*cl\b|\d\s*x\s*0[.,]\d)",
+    r"(?:\b0\s*[,.]\s*0[1-5]\s*l\b|\b50\s*ml\b|\b5\s*cl\b|\d\s*x\s*0[.,]0[1-5]\b)",
     re.I,
 )
 
@@ -48,11 +48,18 @@ def clean_name(name: str) -> str:
     return html.unescape(name or "")
 
 
+def _parse_liter_token(raw: str) -> float:
+    normalized = raw.replace(",", ".")
+    if re.fullmatch(r"0\d+", normalized) and "." not in normalized:
+        return float(f"0.{normalized[1:]}")
+    return float(normalized)
+
+
 def volume_liters(d: dict) -> float | None:
     hay = f"{d.get('name', '')} {d.get('priceUrl') or ''}"
     m = re.search(r"\b(\d+[.,]?\d*)\s*l\b", hay, re.I)
     if m:
-        return float(m.group(1).replace(",", "."))
+        return _parse_liter_token(m.group(1))
     return None
 
 
@@ -79,7 +86,12 @@ def price_suspect(d: dict) -> bool:
     q = d.get("qualityScore") or 0
     if q >= 8 and mid < 12:
         return True
-    if style == "solera" and "zacapa" in name and "23" in name and mid > 200:
+    if (
+        d.get("id") == "rum-zacapa-centenario-23"
+        and style == "solera"
+        and "zacapa" in name
+        and mid > 200
+    ):
         return True
     return False
 
@@ -95,8 +107,8 @@ def refresh_brandy(record: dict) -> bool:
         if not record.get("hasGiftBox"):
             record["hasGiftBox"] = True
             changed = True
-        if not record.get("meta"):
-            record["meta"] = True
+        if record.get("meta"):
+            del record["meta"]
             changed = True
 
     style, region, body, sweet, tags = detect_style_region(name)
@@ -108,7 +120,10 @@ def refresh_brandy(record: dict) -> bool:
         if record.get("body") != body:
             record["body"] = body
             changed = True
-        if record.get("region") != region:
+        cur_region = record.get("region") or ""
+        if cur_region != region and (
+            not cur_region or cur_region == "Cognac, Francuska" or "," not in cur_region
+        ):
             record["region"] = region
             changed = True
 
@@ -162,8 +177,8 @@ def refresh_rum(record: dict) -> bool:
         if not record.get("hasGiftBox"):
             record["hasGiftBox"] = True
             changed = True
-        if not record.get("meta"):
-            record["meta"] = True
+        if record.get("meta"):
+            del record["meta"]
             changed = True
 
     rid = record["id"]
@@ -182,13 +197,17 @@ def refresh_rum(record: dict) -> bool:
                 record["priceEUR"] = newp
                 changed = True
 
-    if price_suspect(record) and rid not in PRICE_FIXES:
+    suspect = price_suspect(record)
+    if suspect and rid not in PRICE_FIXES:
         if not record.get("priceUnreliable"):
             record["priceUnreliable"] = True
             changed = True
         if record.get("priceEUR"):
             record["priceEUR"] = None
             changed = True
+    elif not suspect and record.get("priceUnreliable") and rid not in PRICE_FIXES:
+        del record["priceUnreliable"]
+        changed = True
 
     return changed
 

@@ -139,17 +139,21 @@ export interface SegmentPicks {
 /** Tri preporuke za kategoriju: vrh ponude, najbolji omjer, pristupacno (<=30 EUR). */
 const SPIRIT_PRICE_GATE: DrinkCategory[] = ["rum", "brandy", "whisky", "gin", "tequila", "digestif"];
 
+function shoppingPoolBase(drinks: Drink[], isOwned: (id: string) => boolean): Drink[] {
+  return drinks.filter((d) => d.pairable && !d.meta && !isOwned(d.id));
+}
+
 function shoppingPool(drinks: Drink[], isOwned: (id: string) => boolean): Drink[] {
-  return drinks.filter((d) => {
-    if (!d.pairable || d.meta || isOwned(d.id)) return false;
+  return shoppingPoolBase(drinks, isOwned).filter((d) => {
     if (SPIRIT_PRICE_GATE.includes(d.category) && !drinkGiftPriceOk(d)) return false;
     return true;
   });
 }
 
 export function segmentPicks(drinks: Drink[], isOwned: (id: string) => boolean): SegmentPicks {
+  const base = shoppingPoolBase(drinks, isOwned);
+  const top = [...base].sort(byQuality)[0] ?? null;
   const pool = shoppingPool(drinks, isOwned);
-  const top = [...pool].sort(byQuality)[0] ?? null;
   const priced = pool.filter((d) => price(d) != null);
   const value =
     [...priced].sort((a, b) => valueScore(b) - valueScore(a)).find((d) => d.id !== top?.id) ?? null;

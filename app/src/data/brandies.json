@@ -44,8 +44,7 @@
       "en": "Fine Champagne elegance — a fruitier, softer style."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-hennessy-paradis-rare-cognac-40-vol-0-7l-u-poklon-kutiji",
@@ -92,8 +91,7 @@
       "en": ""
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-ararat-erebuni-30",
@@ -232,8 +230,7 @@
       "en": "The most elegant dry XO — no sweetening or colouring. Precizan pick with Connecticut."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-ararat-aznavour-25",
@@ -506,8 +503,7 @@
       "en": "The XO archetype — rich, chocolate-spice, made for a cigar."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-hennessy-xo-cognac-ice-ritual-set-40-vol-0-7l-u-poklon-kutiji-s-posudom-za-led",
@@ -555,8 +551,7 @@
       "en": "The XO archetype — rich, chocolate-spice, made for a cigar."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-hine-antique-xo",
@@ -790,8 +785,7 @@
       "en": "The perfumed XO — floral-honeyed opulence."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-carlos-i-imperial-xo",
@@ -1076,8 +1070,7 @@
       "en": "The older Ararat — depth for a serious cigar."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-ararat-vaspurakan-15",
@@ -1442,8 +1435,7 @@
       "hr": "Obiteljska kuća, 100% Grande Champagne — rafiniran value.",
       "en": "Family house, 100% Grande Champagne — refined value."
     },
-    "profileEstimated": false,
-    "priceUnreliable": true
+    "profileEstimated": false
   },
   {
     "id": "br-gaja-grappa-di-barolo",
@@ -1532,18 +1524,17 @@
       "en": "Drinx catalogue orientation — Hennessy X.X.O Cognac Hors D&#039;Âge 40% Vol. 1l u poklon kutiji. Pairing profile, not a lab reading."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-martell-cordon-bleu",
     "category": "brandy",
     "name": "Martell Cordon Bleu",
-    "style": "cognac-vsop",
+    "style": "cognac-xo",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 2,
     "flavorTags": [
       "cedar",
@@ -1951,8 +1942,7 @@
       "en": "Richer, darker Rémy — caramel-chocolate, great cigar value."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-remy-martin-vsop",
@@ -2328,8 +2318,7 @@
       "en": "The perfumed XO — floral-honeyed opulence."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-cardenal-mendoza-solera-gran-reserva",
@@ -2514,8 +2503,7 @@
       "en": "The British court's supplier — fresh, fruity style."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-hine-rare-vsop",
@@ -2914,8 +2902,7 @@
       "en": "Drinx catalogue orientation — Davidoff XO Prestige Extra Old Cognac 40% Vol. 0,7l u poklon kutiji. Pairing profile, not a lab reading."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-hennessy-xxo",
@@ -2969,11 +2956,11 @@
     "id": "br-martell-chanteloup-xxo",
     "category": "brandy",
     "name": "Martell Chanteloup Xxo",
-    "style": "cognac-vsop",
+    "style": "cognac-xo",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "kakao",
@@ -3017,11 +3004,11 @@
     "id": "br-martell-cohiba",
     "category": "brandy",
     "name": "Martell Cohiba",
-    "style": "cognac-vsop",
+    "style": "cognac-xo",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 2,
     "flavorTags": [
       "hrast",
@@ -3152,8 +3139,7 @@
       "hr": "Orijentir iz Drinx kataloga — Asbach Selection Extra Old 21 Jears 40% Vol. 0,7l u poklon kutiji. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Asbach Selection Extra Old 21 Jears 40% Vol. 0,7l u poklon kutiji. Pairing profile, not a lab reading."
     },
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-boulard-calvados-pays-d-039-auge-xo-40-vol-0-7l-u-poklon-kutiji",
@@ -3200,8 +3186,7 @@
       "en": "The accessible calvados — baked apple and caramel."
     },
     "profileEstimated": false,
-    "hasGiftBox": true,
-    "meta": true
+    "hasGiftBox": true
   },
   {
     "id": "br-boulard-calvados-vsop",
@@ -5997,8 +5982,7 @@
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Hennessy V.S.O.P. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Hennessy V.S.O.P. Pairing profile, not a lab reading."
-    },
-    "priceUnreliable": true
+    }
   },
   {
     "id": "br-hennessy-vs-gold-bottle-2025",

@@ -7,17 +7,25 @@ import { drinkMidPrice } from "./shoppingPicks";
 const MIN_FULL_BOTTLE_L = 0.35;
 
 const MINIATURE =
-  /(?:\b0\s*[,.]\s*0[1-5]\s*l\b|\b50\s*ml\b|\b5\s*cl\b|\b0[,.]05\b|\d\s*x\s*0[.,]\d|miniature|minijatura|tasting set|uzorak)/i;
+  /(?:\b0\s*[,.]\s*0[1-5]\s*l\b|\b50\s*ml\b|\b5\s*cl\b|\b0[,.]05\b|\d\s*x\s*0[.,]0[1-5]\b|miniature|minijatura|tasting set|uzorak)/i;
 
 const COGNAC_STYLES = new Set(["cognac-vs", "cognac-vsop", "cognac-xo"]);
 
-/** Litri iz imena ili priceUrl (0,7 l / 70cl). */
+function parseLiterToken(raw: string): number {
+  const normalized = raw.replace(",", ".");
+  if (/^0\d+$/.test(normalized) && !normalized.includes(".")) {
+    return Number(`0.${normalized.slice(1)}`);
+  }
+  return Number(normalized);
+}
+
+/** Litri iz imena ili priceUrl (0,7 l / 70cl / slug 070l). */
 export function extractVolumeLiters(d: Drink): number | null {
   const hay = `${d.name} ${d.priceUrl ?? ""}`;
   const multi = hay.match(/\b(\d+)\s*x\s*(\d+[.,]?\d*)\s*l\b/i);
-  if (multi) return Number(multi[1]) * Number(multi[2].replace(",", "."));
+  if (multi) return Number(multi[1]) * parseLiterToken(multi[2]);
   const m = hay.match(/\b(\d+[.,]?\d*)\s*l\b/i);
-  if (m) return Number(m[1].replace(",", "."));
+  if (m) return parseLiterToken(m[1]);
   const cl = hay.match(/\b(\d{2,3})\s*cl\b/i);
   if (cl) return Number(cl[1]) / 100;
   return null;
@@ -62,8 +70,6 @@ export function isImplausibleGiftPrice(d: Drink): boolean {
   const q = d.qualityScore ?? 0;
   if (q >= 8 && mid < 12) return true;
   if (q >= 7.5 && mid < 8 && d.category === "brandy") return true;
-
-  if (floor != null && mid > floor * 12 && mid > 150) return true;
 
   return false;
 }

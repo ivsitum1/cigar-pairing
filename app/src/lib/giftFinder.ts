@@ -233,9 +233,11 @@ export function uncoveredStyleBuckets(
   const buckets =
     category === "cognac"
       ? giftBucketsForPref("cognac")
-      : category === "unknown"
-        ? []
-        : (BUCKETS[category] ?? []);
+      : category === "brandy"
+        ? giftBucketsForPref("brandy")
+        : category === "unknown"
+          ? []
+          : (BUCKETS[category] ?? []);
   if (ownedStyles.includes(OWNED_STYLES_NONE)) return buckets;
   if (ownedStyles.length === 0) return buckets.slice(1);
   return buckets.filter((b) => !ownedStyles.includes(b.id));
@@ -570,7 +572,10 @@ function pairingPicks(
     ignoreIntensity: true,
     ownedStyles: ownedStyleIds(answers),
     drinkPick: answers.drinkPick,
-  }).filter((d) => !exclude.has(`d:${d.id}`));
+  }).filter(
+    (d) =>
+      !exclude.has(`d:${d.id}`) && !exclude.has(`canon:${drinkGiftCanonicalKey(d)}`),
+  );
   if (cigarCandidates.length === 0 || drinkCandidates.length === 0) return [];
   const drinkRank = new Map(drinkCandidates.map((d, i) => [d.id, i]));
   const pickMode = resolveDrinkPick(answers);
