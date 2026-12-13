@@ -6472,10 +6472,7 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 7.8,
-    "priceEUR": {
-      "min": 4.99,
-      "max": 4.99
-    },
+    "priceEUR": null,
     "priceApprox": false,
     "shopHR": "webshop.rotodinamic.hr",
     "status": null,
@@ -6779,10 +6776,7 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.5,
-    "priceEUR": {
-      "min": 2.95,
-      "max": 2.95
-    },
+    "priceEUR": null,
     "priceApprox": false,
     "shopHR": "webshop.rotodinamic.hr",
     "status": null,
@@ -6807,7 +6801,8 @@
     "qualitySource": "heuristic",
     "qualityUpdatedAt": "2026-12-13",
     "catalogQualityScore": 6.7,
-    "qualityScoreEditorial": 5.5
+    "qualityScoreEditorial": 5.5,
+    "priceUnreliable": true
   },
   {
     "id": "br-martell-vsop-red-barrel",

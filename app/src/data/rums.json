@@ -6993,10 +6993,7 @@
     },
     "additiveSource": "Proizvodjac dekl. (bez dod.)",
     "qualityScore": 8.5,
-    "priceEUR": {
-      "min": 59.5,
-      "max": 59.5
-    },
+    "priceEUR": null,
     "shopHR": "cugaklik.hr",
     "status": "META",
     "pairable": true,
@@ -7023,7 +7020,8 @@
     "sourceNote": null,
     "qualityScoreEditorial": 8.5,
     "externalRating": 7.1,
-    "reviewCount": 65
+    "reviewCount": 65,
+    "priceUnreliable": true
   },
   {
     "id": "rum-exchange-hampden-5-2013",
@@ -16717,8 +16715,8 @@
     "additiveSource": "Systembolaget 1,5 g/100 ml (=15 g/L) — Ron Zacapa Gran Reserva nr 50001",
     "qualityScore": 7,
     "priceEUR": {
-      "min": 680.0,
-      "max": 680.0
+      "min": 69.0,
+      "max": 69.0
     },
     "shopHR": "allez.hr",
     "status": null,
@@ -18697,10 +18695,7 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 6.5,
-    "priceEUR": {
-      "min": 3.73,
-      "max": 3.73
-    },
+    "priceEUR": null,
     "shopHR": "tipsy.hr",
     "status": null,
     "pairable": true,

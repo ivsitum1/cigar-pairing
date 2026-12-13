@@ -46,7 +46,7 @@ def load_raw() -> list[dict]:
 
 def best_listing_url(
     mdl, drink: dict, listings: list[dict], verify: set[tuple[str, str]]
-) -> str | None:
+) -> dict | None:
     name = drink.get("name") or ""
     dt = mdl.tokens(name)
     dy = mdl.meaningful_years(name)
@@ -66,9 +66,10 @@ def best_listing_url(
         if sc > best_sc:
             best_sc = sc
             best_url = url
-    if best_sc < 0.88:
+    if best_sc < 0.88 or not best_url:
         return None
-    return best_url
+    listing = next((it for it in listings if (it.get("url") or "") == best_url), None)
+    return listing or {"url": best_url}
 
 
 def main() -> None:
@@ -108,16 +109,22 @@ def main() -> None:
                 continue
             if mdl.score(it_toks, dt) >= 0.88:
                 prewarm.append((name, url))
-    warm_cache(prewarm)
-    from drink_url_match import url_matches_drink_name as _url_ok
+    from drink_url_match import DrinkUrlVerifyError, url_matches_drink_name as _url_ok
 
-    verify = {
-        (n, u)
-        for n, u in prewarm
-        if _url_ok(n, u)
-    }
+    try:
+        warm_cache(prewarm)
+    except DrinkUrlVerifyError as exc:
+        raise SystemExit(f"drink URL verify failed during warm_cache: {exc}") from exc
 
-    cleared = fixed = ok = 0
+    verify = set()
+    for n, u in prewarm:
+        try:
+            if _url_ok(n, u):
+                verify.add((n, u))
+        except DrinkUrlVerifyError:
+            continue
+
+    cleared = fixed = ok = skipped = 0
     changes: list[dict] = []
 
     for fname in FILES:
@@ -128,17 +135,38 @@ def main() -> None:
             url = d.get("priceUrl")
             if not url:
                 continue
-            if mdl.verified_price_url(d):
+            try:
+                is_verified = bool(mdl.verified_price_url(d))
+            except DrinkUrlVerifyError:
+                skipped += 1
+                continue
+            if is_verified:
                 ok += 1
                 continue
-            replacement = best_listing_url(mdl, d, listings, verify) if listings else None
-            if replacement:
+            try:
+                mismatched = not _url_ok(d.get("name") or "", url)
+            except DrinkUrlVerifyError:
+                skipped += 1
+                continue
+            if not mismatched:
+                ok += 1
+                continue
+            hit = best_listing_url(mdl, d, listings, verify) if listings else None
+            if hit:
+                new_url = hit.get("url") or ""
                 fixed += 1
                 changes.append(
-                    {"id": d["id"], "file": fname, "before": url, "after": replacement, "action": "fix"},
+                    {"id": d["id"], "file": fname, "before": url, "after": new_url, "action": "fix"},
                 )
                 if args.apply:
-                    d["priceUrl"] = replacement
+                    d["priceUrl"] = new_url
+                    pe = hit.get("price_eur")
+                    if isinstance(pe, (int, float)) and pe > 0:
+                        d["priceEUR"] = {"min": pe, "max": pe}
+                        d["priceApprox"] = False
+                    label = hit.get("shopLabel") or hit.get("shop")
+                    if label:
+                        d["shopHR"] = label
                     file_changed = True
             else:
                 cleared += 1
@@ -153,7 +181,8 @@ def main() -> None:
             print(f"wrote {fname}")
 
     print(
-        f"verified_ok={ok} fixed={fixed} cleared={cleared} raw_listings={len(listings)} mode="
+        f"verified_ok={ok} fixed={fixed} cleared={cleared} skipped={skipped} "
+        f"raw_listings={len(listings)} mode="
         f"{'apply' if args.apply else 'dry-run'}",
     )
     report = HERE / "output" / "reconcile_drink_price_urls.json"

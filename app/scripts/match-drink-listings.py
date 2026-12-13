@@ -232,6 +232,11 @@ def propose_update(
     drink_name = drink.get("name") or ""
     if not _url_matches_drink_name(drink_name, url):
         return None
+    # Reject obvious bad shop prices (mini mis-listed as full bottle).
+    if price is not None and price < 8 and not re.search(
+        r"mini|50\s*ml|0[,.]0[1-5]\s*l", drink_name, re.I
+    ):
+        return None
 
     before_url = drink.get("priceUrl") or ""
     new_url = before_url

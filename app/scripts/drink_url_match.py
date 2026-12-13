@@ -13,6 +13,10 @@ CLI = APP / "scripts" / "drink_url_match_cli.ts"
 _BATCH_CACHE: dict[tuple[str, str], tuple[bool, bool]] = {}
 
 
+class DrinkUrlVerifyError(RuntimeError):
+    """TS drink URL verifier failed — do not treat URLs as mismatched."""
+
+
 def _run_batch(pairs: list[tuple[str, str]]) -> None:
     missing = [(n, u) for n, u in pairs if (n, u) not in _BATCH_CACHE]
     if not missing:
@@ -30,9 +34,8 @@ def _run_batch(pairs: list[tuple[str, str]]) -> None:
         check=False,
     )
     if proc.returncode != 0:
-        for n, u in missing:
-            _BATCH_CACHE[(n, u)] = (False, False)
-        return
+        err = (proc.stderr or proc.stdout or "tsx failed").strip()[:500]
+        raise DrinkUrlVerifyError(err)
     rows = json.loads(proc.stdout.strip() or "[]")
     for (n, u), row in zip(missing, rows):
         _BATCH_CACHE[(n, u)] = (bool(row.get("product")), bool(row.get("verified")))
@@ -45,7 +48,9 @@ def _check(name: str, url: str) -> tuple[bool, bool]:
     if (name, url) in _BATCH_CACHE:
         return _BATCH_CACHE[(name, url)]
     _run_batch([(name, url)])
-    return _BATCH_CACHE.get((name, url), (False, False))
+    if (name, url) not in _BATCH_CACHE:
+        raise DrinkUrlVerifyError("missing batch result")
+    return _BATCH_CACHE[(name, url)]
 
 
 def warm_cache(pairs: list[tuple[str, str]], *, chunk: int = 200) -> None:
