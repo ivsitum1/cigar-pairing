@@ -13,6 +13,7 @@ import {
 import { useMarket } from "../store/market";
 import { navigate } from "../store/route";
 import { drinkPrimaryLink } from "../lib/drinkShopLinks";
+import { drinkBuyLink } from "../lib/drinkBuyLink";
 import { formatEur } from "../lib/cigarPrice";
 import {
   findGifts,
@@ -303,7 +304,13 @@ function GiftResultCard({
     }
   })();
 
-  const drinkHref = pick.drink ? drinkPrimaryLink(pick.drink).href : null;
+  const drinkHref = (() => {
+    if (!pick.drink) return null;
+    const buy = drinkBuyLink(pick.drink);
+    if (buy.label === "buy") return buy.href;
+    const primary = drinkPrimaryLink(pick.drink);
+    return primary.kind === "product" ? primary.href : null;
+  })();
 
   return (
     <article className="rounded-xl border border-zlato/25 bg-cedar/80 p-3.5">
@@ -383,9 +390,9 @@ function GiftResultCard({
             {t("gift.buyDrink")}
           </a>
         )}
-        {pick.drink && pick.region === "HR" && pick.drink.priceUrl && (
+        {pick.drink && pick.region === "HR" && drinkHref && (
           <a
-            href={pick.drink.priceUrl}
+            href={drinkHref}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg border border-zlato/40 px-3 py-1.5 text-xs uppercase tracking-wider text-zlato"

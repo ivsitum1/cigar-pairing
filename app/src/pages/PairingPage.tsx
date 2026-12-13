@@ -1,6 +1,27 @@
 import { useEffect, useMemo, useState } from "react";
-import type { Cigar, Drink, DrinkCategory, PairingResult, ServeStyle, Vitola } from "../types";
-import { ALL_DRINKS, CIGARS, brandDisplayName, brandSearchHaystack, cigarInRegion, cigarForItemId, cigarLinkForMarket, cigarPriceForMarket, drinkBrand, drinkById, formatPrice, resolveCigarId } from "../data";
+import type {
+  Cigar,
+  Drink,
+  DrinkCategory,
+  PairingResult,
+  RegionFilter,
+  ServeStyle,
+  Vitola,
+} from "../types";
+import {
+  ALL_DRINKS,
+  CIGARS,
+  brandDisplayName,
+  brandSearchHaystack,
+  cigarInRegion,
+  cigarForItemId,
+  cigarPriceForMarket,
+  cigarShopLinks,
+  drinkBrand,
+  drinkById,
+  formatPrice,
+  resolveCigarId,
+} from "../data";
 import { pairCigarsForDrink, pairDrinksForCigar } from "../engine/pairing";
 import { dayKey, softBandWindow, stableBestRotate } from "../engine/softBandRank";
 import { buildPrefs } from "../engine/personal";
@@ -38,6 +59,18 @@ import { withTasteAll } from "../lib/tasteProfile";
 import { consumePairingIntent, usePairingNavVersion } from "../store/pairingNav";
 import { navigate, useRoute } from "../store/route";
 import { CustomPairing } from "./CustomPairing";
+
+function cigarProductPriceUrl(cigar: Cigar, region: RegionFilter): string | undefined {
+  const links = cigarShopLinks(cigar);
+  const pool = region === "ALL" ? links : links.filter((l) => l.region === region);
+  const direct = pool.find((l) => l.kind === "product") ?? pool.find((l) => l.kind === "line");
+  return direct?.url;
+}
+
+function drinkProductPriceUrl(drink: Drink): string | undefined {
+  const link = drinkPrimaryLink(drink);
+  return link.kind === "product" ? link.href : undefined;
+}
 
 type Mode = "cigarToDrink" | "drinkToCigar" | "custom";
 type DrinkTypeFilter = "any" | DrinkCategory;
@@ -802,7 +835,7 @@ export function PairingPage() {
                           : ""
                       }`}
                       price={formatPrice(result.item.priceEUR)}
-                      priceUrl={drinkPrimaryLink(result.item).href}
+                      priceUrl={drinkProductPriceUrl(result.item)}
                       onOpen={() => openDrink(result.item)}
                       onLog={() =>
                         openSession({
@@ -859,7 +892,7 @@ export function PairingPage() {
                         : ""
                     }`}
                     price={priceStr}
-                    priceUrl={cigarLinkForMarket(r.item, market)}
+                    priceUrl={cigarProductPriceUrl(r.item, market)}
                     vitolas={r.item.vitolas}
                     serve={serve}
                     onOpen={() => openCigar(r.item)}

@@ -11,10 +11,13 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
 DATA = HERE.parent / "src" / "data"
 RAW = HERE / "output" / "drink_shop_listings_raw.json"
 REPORT = HERE / "output" / "drink_listing_match_report.json"
@@ -47,6 +50,16 @@ PACK = {
 
 # 0.70 L / 0.75 L / 1 L — not an age.
 VOLUME_NUMS = {"70", "75", "50", "05", "07"}
+
+from drink_url_match import url_matches_drink_name as _url_matches_drink_name
+
+
+def verified_price_url(drink: dict) -> str | None:
+    url = drink.get("priceUrl") or ""
+    name = drink.get("name") or ""
+    if not url:
+        return None
+    return url if _url_matches_drink_name(name, url) else None
 
 
 def is_weak_price_url(url: str | None) -> bool:
@@ -193,6 +206,35 @@ def shop_url_plausible(shop: str | None, url: str | None) -> bool:
     return bool(h and h in (url or "").lower())
 
 
+MINI_RE = re.compile(
+    r"(?:0\s*[,.]\s*0[1-5]\s*l|\b[2-5]0\s*ml\b|\b[2-5]\s*cl\b|\b0,0[1-5]\b|miniature|minijatura|sample set|uzork)",
+    re.I,
+)
+
+
+def is_mini_listing(listing: dict) -> bool:
+    name = listing.get("name") or ""
+    url = listing.get("url") or ""
+    return bool(MINI_RE.search(name) or MINI_RE.search(url))
+
+
+def is_plausible_bottle_price(drink: dict, price: float | int | None) -> bool:
+    """Reject miniature / glass / parse-error prices for full-bottle catalog records."""
+    if not isinstance(price, (int, float)) or price <= 0:
+        return False
+    cat = (drink.get("category") or "").lower()
+    floor = 4.0 if cat == "wine" else 6.0
+    if price < floor:
+        return False
+    pe = drink.get("priceEUR")
+    if isinstance(pe, dict):
+        existing_min = pe.get("min")
+        if isinstance(existing_min, (int, float)) and existing_min >= 15.0:
+            if price < existing_min * 0.30:
+                return False
+    return True
+
+
 def propose_update(
     drink: dict,
     listing: dict,
@@ -202,7 +244,8 @@ def propose_update(
     """Propose priceUrl/shopHR/priceEUR changes for an existing drink.
 
     Returns an ``after`` dict if anything would change, else None.
-    Respects allez/ecuga lock, humidor gap-fill-only, and weak-URL rules.
+    Respects verified allez/ecuga lock, humidor gap-fill-only, and weak-URL rules.
+    Never writes a listing URL unless it passes the same slug/name checks as the PWA.
     """
     url = listing.get("url") or ""
     price = listing.get("price_eur")
@@ -215,15 +258,24 @@ def propose_update(
         return None
     if drink.get("lineup"):
         return None
+    drink_name = drink.get("name") or ""
+    if not _url_matches_drink_name(drink_name, url):
+        return None
+    if is_mini_listing(listing):
+        return None
+    if price is not None and not is_plausible_bottle_price(drink, price):
+        return None
 
     before_url = drink.get("priceUrl") or ""
     new_url = before_url
     changed = False
+    verified_before = verified_price_url(drink)
+    weak_before = is_weak_price_url(before_url) or verified_before is None
 
-    # Strong primary shops: never replace with another host.
-    if "allez.hr" in before_url or "ecuga.com" in before_url:
+    # Verified allez/ecuga URLs are authoritative; mismatched slug URLs are weak.
+    if verified_before and ("allez.hr" in before_url or "ecuga.com" in before_url):
         new_url = before_url
-    elif is_weak_price_url(before_url):
+    elif weak_before:
         new_url = url
         changed = True
     elif shop in ("tipsy", "cugaklik", "miva", "roto") and score >= 0.9:
@@ -233,7 +285,7 @@ def propose_update(
     elif shop == "humidor":
         # fill gaps only — already handled by weak URL branch
         pass
-    elif shop == "allez" and is_weak_price_url(before_url):
+    elif shop == "allez" and weak_before:
         new_url = url
         changed = True
 
@@ -345,6 +397,8 @@ def years_compatible(listing_years: set[str], drink_years: set[str]) -> bool:
 
 
 def main() -> None:
+    from drink_url_match import warm_cache
+
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--min-score", type=float, default=0.88)
@@ -377,6 +431,36 @@ def main() -> None:
 
     updates = []
     used_drink_ids: set[str] = set()
+
+  # Batch TS verification once before the per-listing merge loop.
+    prewarm: list[tuple[str, str]] = []
+    for fname, d, dt, dy in indexed:
+        u = d.get("priceUrl") or ""
+        if u:
+            prewarm.append((d.get("name") or "", u))
+    for it in items:
+        name = it.get("name") or ""
+        url = it.get("url") or ""
+        if not url or not name:
+            continue
+        it_toks = tokens(name)
+        if len(it_toks) < 2:
+            continue
+        it_years = meaningful_years(name)
+        best = None
+        best_sc = 0.0
+        for fname, d, dt, dy in indexed:
+            if not years_compatible(it_years, dy):
+                continue
+            if not listing_extras_ok(it_toks, dt):
+                continue
+            sc = score(it_toks, dt)
+            if sc > best_sc:
+                best_sc = sc
+                best = d
+        if best and best_sc >= args.min_score:
+            prewarm.append((best.get("name") or "", url))
+    warm_cache(prewarm)
 
     for it in items:
         name = it.get("name") or ""
@@ -422,6 +506,7 @@ def main() -> None:
         after = propose_update(
             d,
             {
+                "name": name,
                 "url": url,
                 "price_eur": price,
                 "shop": it.get("shop"),
@@ -430,6 +515,8 @@ def main() -> None:
             score=best_sc,
         )
         if not after:
+            continue
+        if not _url_matches_drink_name(d.get("name") or "", after["priceUrl"] or ""):
             continue
         d["priceUrl"] = after["priceUrl"]
         d["priceEUR"] = after["priceEUR"]

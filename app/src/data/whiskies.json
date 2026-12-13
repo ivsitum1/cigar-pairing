@@ -684,11 +684,11 @@
     ],
     "qualityScore": 8,
     "priceEUR": {
-      "min": 62.5,
-      "max": 62.5
+      "min": 56.79,
+      "max": 56.79
     },
     "priceApprox": false,
-    "shopHR": "cugaklik.hr",
+    "shopHR": "tipsy.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto"
@@ -702,7 +702,7 @@
       "en": "Ardbeg 10 keeps a peated character (Islay, Škotska): dim, kava i papar. Body reads fuller body na 46 %. Serviranje: Cisto."
     },
     "status": null,
-    "priceUrl": "https://www.cugaklik.hr/proizvod/ardbeg-10-y-o-070-l/",
+    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/ardbeg-10-y-o/",
     "additiveStatus": "clean",
     "additiveDetail": {
       "hr": "Prirodna boja, bez doslađivanja (deklaracija destilerije)",
@@ -1297,7 +1297,7 @@
       "hr": "Ne sparuj Benriach 22 YO Triple Distilled Three Cask Matured sa spiced rumom iste večeri — profil se zamuti.",
       "en": "With Benriach 22 YO Triple Distilled Three Cask Matured a medium Habano or Cameroon — cvijet, hrast i voće wants a clean bridge."
     },
-    "priceUrl": "https://allez.hr/shop/svi-proizvodi/the-benriach-13-years-old-cask-bottling-peatedoloroso-sherry-cask-finish-2006-571-vol-07l-in-giftbox",
+    "priceUrl": null,
     "notes": {
       "hr": "U Benriach 22 YO Triple Distilled Three Cask Matured vodi cvijet, hrast i voće. Regija Speyside, Škotska, tijelo srednje na 46.8 %. Serviranje: Cisto.",
       "en": "Benriach 22 YO Triple Distilled Three Cask Matured holds cvijet, hrast i voće without peated noise — Speyside, Škotska na 46.8 %, medium body. Serviranje: Cisto."
@@ -1614,11 +1614,11 @@
     ],
     "qualityScore": 8,
     "priceEUR": {
-      "min": 42,
-      "max": 52
+      "min": 55.0,
+      "max": 55.0
     },
-    "priceApprox": true,
-    "shopHR": "allez.hr",
+    "priceApprox": false,
+    "shopHR": "humidor.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto"
@@ -1632,7 +1632,7 @@
       "en": "Benromach 10 from the peated circle (Speyside, Škotska) na 43 %: dim, suho voće i začini in fuller body. Smoke does not want haste. Serviranje: Cisto."
     },
     "status": null,
-    "priceUrl": null,
+    "priceUrl": "https://humidor.hr/hr/proizvod/benromach-10yo-070-l/",
     "additiveStatus": "clean",
     "additiveDetail": {
       "hr": "Prirodna boja, bez doslađivanja (deklaracija destilerije)",
@@ -2065,7 +2065,7 @@
       "hr": "Ne forsiraš lagani shade uz Bowmore 12 YO Sherry Oak Cask Islay Single Malt: jod i dim preglase nijansu.",
       "en": "With Bowmore 12 YO Sherry Oak Cask Islay Single Malt pick maduro or a full Habano — bridge on ash and earth, not citrus."
     },
-    "priceUrl": "https://allez.hr/shop/svi-proizvodi/4",
+    "priceUrl": null,
     "notes": {
       "hr": "Bowmore 12 YO Sherry Oak Cask Islay Single Malt, oznaka 12 godina s Islaya/dimljenog kruga (Islay, Škotska) na 40 %: cvijet, dim i voće u srednje tijelo, sherry finish. Dim ne traži žurbu. Serviranje: Kap vode (cask strength).",
       "en": "With Bowmore 12 YO Sherry Oak Cask Islay Single Malt, smoke leads — cvijet, dim i voće, medium body na 40 %. Region: Islay, Škotska, sherry finish. Serviranje: Kap vode (cask strength)."
@@ -5045,11 +5045,11 @@
     ],
     "qualityScore": 7.5,
     "priceEUR": {
-      "min": 60.05,
-      "max": 60.05
+      "min": 61.99,
+      "max": 61.99
     },
     "priceApprox": false,
-    "shopHR": "webshop.rotodinamic.hr",
+    "shopHR": "tipsy.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto"
@@ -5063,7 +5063,7 @@
       "en": "Glenfiddich 15 Solera (Speyside, Škotska) na 40 %: med, voće i hrast with medium body. Serviranje: Cisto."
     },
     "status": null,
-    "priceUrl": "https://webshop.rotodinamic.hr/glenfiddich-15-yo-whisky-gift-box",
+    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/glenfiddich-15-y-o/",
     "additiveStatus": "unknown",
     "additiveDetail": {
       "hr": "E150a boja / chill-filtracija nije deklarirana (EU ne zahtijeva)",
@@ -5087,11 +5087,11 @@
     ],
     "qualityScore": 7.5,
     "priceEUR": {
-      "min": 99.99,
-      "max": 99.99
+      "min": 105.0,
+      "max": 105.0
     },
     "priceApprox": false,
-    "shopHR": "tipsy.hr",
+    "shopHR": "cugaklik.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto"
@@ -5105,7 +5105,7 @@
       "en": "Profile of Glenfiddich 18: hrast i jabuka. That is medium body from Speyside, Škotska na 40 %. Serviranje: Cisto."
     },
     "status": null,
-    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/glenfiddich-18-y-o/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/glenfiddich-18-yo-070-l-kutija/",
     "additiveStatus": "unknown",
     "additiveDetail": {
       "hr": "E150a boja / chill-filtracija nije deklarirana (EU ne zahtijeva)",
@@ -5949,7 +5949,7 @@
       "hr": "Peated boca kao Highland Park 21 YO Release 2020 sjeda uz tamniji pokrov; prva trećina cigare neka bude mirna.",
       "en": "The peated profile of Highland Park 21 YO Release 2020 wants a slower puff and a smaller sip; Connecticut stays too mild."
     },
-    "priceUrl": "https://allez.hr/shop/svi-proizvodi/highland-park-21-yo-single-malt-scotch-whisky-release-2019-46-vol-07l-u-poklon-kutiji",
+    "priceUrl": null,
     "notes": {
       "hr": "Highland Park 21 YO Release 2020 drži peated karakter (Orkney, Škotska): dim, hrast i suho voće. Tijelo je punije na 46 %. Serviranje: Cisto.",
       "en": "Highland Park 21 YO Release 2020 keeps a peated character (Orkney, Škotska): dim, hrast i suho voće. Body reads fuller body na 46 %. Serviranje: Cisto."
@@ -6879,11 +6879,11 @@
     ],
     "qualityScore": 7,
     "priceEUR": {
-      "min": 56.25,
-      "max": 56.25
+      "min": 62.5,
+      "max": 62.5
     },
     "priceApprox": false,
-    "shopHR": "tipsy.hr",
+    "shopHR": "cugaklik.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto"
@@ -6897,7 +6897,7 @@
       "en": "Jack Daniel's Single Barrel Select (Tennessee, SAD) na 45 %: American oak carries hrast, karamela i vanilija in fuller body. Serviranje: Cisto."
     },
     "status": null,
-    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/jack-daniels-select-single-barrel-07l/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/jack-daniels-single-barrel-070-l/",
     "additiveStatus": "clean",
     "additiveDetail": {
       "hr": "Bez aditiva (US „straight” pravila ne dopuštaju dodatke)",
@@ -9156,11 +9156,11 @@
     ],
     "qualityScore": 8,
     "priceEUR": {
-      "min": 53.99,
-      "max": 53.99
+      "min": 72.5,
+      "max": 72.5
     },
     "priceApprox": false,
-    "shopHR": "tipsy.hr",
+    "shopHR": "cugaklik.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto / kap vode"
@@ -9174,7 +9174,7 @@
       "en": "Laphroaig 10 from the peated circle (Islay, Škotska) na 40 %: dim, jod i medicinska nota in fuller body. Smoke does not want haste. Serviranje: Cisto / kap vode."
     },
     "status": null,
-    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/laphroaig-single-malt-10-y-o/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/laphroaig-10-yo-070l/",
     "additiveStatus": "unknown",
     "additiveDetail": {
       "hr": "E150a boja / chill-filtracija nije deklarirana (EU ne zahtijeva)",
@@ -10134,11 +10134,11 @@
     ],
     "qualityScore": 7.5,
     "priceEUR": {
-      "min": 84.99,
-      "max": 84.99
+      "min": 89.5,
+      "max": 89.5
     },
     "priceApprox": false,
-    "shopHR": "tipsy.hr",
+    "shopHR": "cugaklik.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto"
@@ -10152,7 +10152,7 @@
       "en": "West Highlands, Škotska in the glass via Oban 14: citrus, dim i umami and medium body na 43 %. A drop of water often opens iodine or ash. Serviranje: Cisto."
     },
     "status": null,
-    "priceUrl": "https://tipsy.hr/zestice/oban-14-y-o-whiskey/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/oban-14-yo-070-l/",
     "additiveStatus": "unknown",
     "additiveDetail": {
       "hr": "E150a boja / chill-filtracija nije deklarirana (EU ne zahtijeva)",
@@ -10195,7 +10195,7 @@
       "en": "With Octomore (Bruichladdich), smoke leads — dim i travnato, fuller body na 57 %. Region: Islay, Škotska. Serviranje: Kap vode. To nije ulazna boca po ocjeni u našem katalogu."
     },
     "status": null,
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/skotski-viski-bruichladdich-octomore-11-07-l-656",
+    "priceUrl": null,
     "additiveStatus": "clean",
     "additiveDetail": {
       "hr": "Prirodna boja, bez doslađivanja (deklaracija destilerije)",
@@ -11375,11 +11375,11 @@
     ],
     "qualityScore": 8,
     "priceEUR": {
-      "min": 44.99,
-      "max": 44.99
+      "min": 83.5,
+      "max": 83.5
     },
     "priceApprox": false,
-    "shopHR": "tipsy.hr",
+    "shopHR": "cugaklik.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto / kap vode"
@@ -11393,7 +11393,7 @@
       "en": "Talisker 10 keeps a peated character (Skye, Škotska): dim, papar i umami. Body reads fuller body na 45.8 %. Serviranje: Cisto / kap vode."
     },
     "status": null,
-    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/talisker-10-y-o-070l/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/talisker-10-yo-070-l/",
     "additiveStatus": "unknown",
     "additiveDetail": {
       "hr": "E150a boja / chill-filtracija nije deklarirana (EU ne zahtijeva)",
@@ -11757,8 +11757,8 @@
     "additiveSource": "EU pravila: whisky smije samo E150a",
     "qualityScore": 5.5,
     "priceEUR": {
-      "min": 25.5,
-      "max": 25.5
+      "min": 31.8,
+      "max": 31.8
     },
     "priceApprox": false,
     "shopHR": "cugaklik.hr",
@@ -11771,7 +11771,7 @@
       "hr": "Uz The Famous Grouse srednji Habano ili Cameroon — med i voće traži čist most. Gutljaj neka prati prvi dim; bočica the drži svoj ritam do kraja večeri.",
       "en": "The body of The Famous Grouse sits with a robusto; skip the heaviest maduro if the bottle is drier."
     },
-    "priceUrl": "https://www.cugaklik.hr/proizvod/the-famous-grouse-070l/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/the-famous-grouse-100-l/",
     "notes": {
       "hr": "U The Famous Grouse vodi med i voće. Regija Škotska, tijelo laganije na 40 %. Serviranje: Cisto / highball.",
       "en": "Škotska via The Famous Grouse: med i voće and lighter body na 40 %. Do not force an overproof pace. Serviranje: Cisto / highball."
@@ -12102,7 +12102,7 @@
       "hr": "Tijelo The Macallan 18 YO DOUBLE CASK 2023 u pokon kutiji sjeda uz robusto; izbjegni najteži maduro ako je boca suša.",
       "en": "With The Macallan 18 YO DOUBLE CASK 2023 u pokon kutiji choose a format that lasts as long as the sip, not longer."
     },
-    "priceUrl": "https://allez.hr/shop/svi-proizvodi/the-macallan-18-yo-double-cask-2022-43-vol-07l-u-pokon-kutiji",
+    "priceUrl": null,
     "notes": {
       "hr": "The Macallan 18 YO DOUBLE CASK 2023 u pokon kutiji (Speyside, Škotska), oznaka 18 godina na 43 %: hrast, kakao i suho voće uz punije tijelo. Serviranje: Kap vode (cask strength).",
       "en": "The Macallan 18 YO DOUBLE CASK 2023 u pokon kutiji holds hrast, kakao i suho voće without peated noise — Speyside, Škotska na 43 %, fuller body. Serviranje: Kap vode (cask strength)."
@@ -12849,11 +12849,11 @@
     ],
     "qualityScore": 7,
     "priceEUR": {
-      "min": 55.5,
-      "max": 55.5
+      "min": 39.99,
+      "max": 39.99
     },
     "priceApprox": false,
-    "shopHR": "cugaklik.hr",
+    "shopHR": "tipsy.hr",
     "pairable": true,
     "serving": {
       "best": "Cisto / Old Fashioned"
@@ -12867,7 +12867,7 @@
       "en": "Woodford Reserve is a sweet-oak American profile: hrast, karamela i vanilija, fuller body na 43.2 %. Serviranje: Cisto / Old Fashioned."
     },
     "status": null,
-    "priceUrl": "https://www.cugaklik.hr/proizvod/woodford-reserve-070-l/",
+    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/woodford-reserve-whiskey/",
     "additiveStatus": "clean",
     "additiveDetail": {
       "hr": "Bez aditiva (US „straight” pravila ne dopuštaju dodatke)",
@@ -14223,8 +14223,8 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.5,
     "priceEUR": {
-      "min": 49.6,
-      "max": 49.6
+      "min": 42.5,
+      "max": 42.5
     },
     "shopHR": "cugaklik.hr",
     "status": null,
@@ -14241,7 +14241,7 @@
       "hr": "Uz Gentleman Jack: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Gentleman Jack: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://www.cugaklik.hr/proizvod/gentleman-jack-10-l/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/gentleman-jack-070-l/",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Gentleman Jack. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Gentleman Jack. Pairing profile, not a lab reading."
@@ -16372,7 +16372,7 @@
       "hr": "Uz Blended Proclamation: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Blended Proclamation: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/irski-viski-blended-proclamation-gb-07-l-7275",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Blended Proclamation. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Blended Proclamation. Pairing profile, not a lab reading."
@@ -16598,7 +16598,7 @@
       "hr": "Uz Busker Single malt: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Busker Single malt: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/irski-viski-busker-single-malt-07-l-9252",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Busker Single malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Busker Single malt. Pairing profile, not a lab reading."
@@ -16756,8 +16756,8 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.5,
     "priceEUR": {
-      "min": 212.99,
-      "max": 212.99
+      "min": 47.99,
+      "max": 47.99
     },
     "shopHR": "tipsy.hr",
     "status": null,
@@ -16774,7 +16774,7 @@
       "hr": "Uz Cognac Cask Finish McConnell's: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Cognac Cask Finish McConnell's: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/mcconnells-single-malt-single-cask-07l/",
+    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/mcconnells-cognac-cask-finish-07l/",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Cask Finish McConnell's. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Cask Finish McConnell's. Pairing profile, not a lab reading."
@@ -17956,10 +17956,10 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.8,
     "priceEUR": {
-      "min": 22.5,
-      "max": 22.5
+      "min": 36.5,
+      "max": 36.5
     },
-    "shopHR": "tipsy.hr",
+    "shopHR": "cugaklik.hr",
     "status": null,
     "pairable": true,
     "serving": {
@@ -17974,7 +17974,7 @@
       "hr": "Uz Jameson Caskmates IPA: uskladi snagu cigare sa stilom irish-pot-still; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Jameson Caskmates IPA: match cigar strength to irish-pot-still; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://tipsy.hr/zestice/whiskey-zestice/jameson-caskmates-ipa-07l/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/jameson-caskmates-ipa-070-l/",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Jameson Caskmates IPA. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Jameson Caskmates IPA. Pairing profile, not a lab reading."
@@ -18110,7 +18110,7 @@
       "hr": "Uz Natterjack: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Natterjack: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/irski-viski-natterjack-gb-07-l-9739",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Natterjack. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Natterjack. Pairing profile, not a lab reading."
@@ -19017,7 +19017,7 @@
       "hr": "Uz Teeling Single Malt: uskladi snagu cigare sa stilom irish-pot-still; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Teeling Single Malt: match cigar strength to irish-pot-still; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/irski-viski-teeling-single-malt-gb-07-l-5236",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Teeling Single Malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Teeling Single Malt. Pairing profile, not a lab reading."
@@ -19583,8 +19583,8 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.5,
     "priceEUR": {
-      "min": 169.5,
-      "max": 169.5
+      "min": 59.0,
+      "max": 59.0
     },
     "shopHR": "cugaklik.hr",
     "status": null,
@@ -19601,7 +19601,7 @@
       "hr": "Uz Tullamore Dew XO Rum Finish: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Tullamore Dew XO Rum Finish: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://www.cugaklik.hr/proizvod/tullamore-dew-450-l-2/",
+    "priceUrl": "https://www.cugaklik.hr/proizvod/tullamore-dew-070l-xo-rum-cask-finish/",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Tullamore Dew XO Rum Finish. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Tullamore Dew XO Rum Finish. Pairing profile, not a lab reading."
@@ -20961,7 +20961,7 @@
       "hr": "Uz Enso: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Enso: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-enso-07-l-6017",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Enso. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Enso. Pairing profile, not a lab reading."
@@ -21053,7 +21053,7 @@
       "hr": "Uz Fuji Single blended: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Fuji Single blended: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-fuji-single-blended-gb-07-l-4791",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Fuji Single blended. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Fuji Single blended. Pairing profile, not a lab reading."
@@ -21328,7 +21328,7 @@
       "hr": "Uz Kokorodama Single malt: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Kokorodama Single malt: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-kokorodama-single-malt-07-l-1886",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Kokorodama Single malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Kokorodama Single malt. Pairing profile, not a lab reading."
@@ -21742,7 +21742,7 @@
       "hr": "Uz Nobushi Blended: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Nobushi Blended: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-nobushi-blended-07-l-6315",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Nobushi Blended. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Nobushi Blended. Pairing profile, not a lab reading."
@@ -21788,7 +21788,7 @@
       "hr": "Uz Premium Blended Togouchi: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Premium Blended Togouchi: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-premium-blended-togouchi-gb-07-l-7804",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Premium Blended Togouchi. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Premium Blended Togouchi. Pairing profile, not a lab reading."
@@ -21972,7 +21972,7 @@
       "hr": "Uz Single Malt Yushan: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Single Malt Yushan: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-single-malt-yushan-07-l-7865",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Single Malt Yushan. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Single Malt Yushan. Pairing profile, not a lab reading."
@@ -22386,7 +22386,7 @@
       "hr": "Uz The Tottori Blended: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With The Tottori Blended: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-the-tottori-blended-07-l-733",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — The Tottori Blended. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — The Tottori Blended. Pairing profile, not a lab reading."
@@ -22708,7 +22708,7 @@
       "hr": "Uz Yamazakura Fine Blended: uskladi snagu cigare sa stilom japanese; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Yamazakura Fine Blended: match cigar strength to japanese; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/japanski-viski-yamazakura-fine-blended-07-l-1216",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Yamazakura Fine Blended. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Yamazakura Fine Blended. Pairing profile, not a lab reading."
@@ -25258,7 +25258,7 @@
       "hr": "Uz Slyrs Single Malt: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Slyrs Single Malt: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/viski-slyrs-single-malt-07-l-9320",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Slyrs Single Malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Slyrs Single Malt. Pairing profile, not a lab reading."
@@ -25393,7 +25393,7 @@
       "hr": "Uz Starward Solera Single Malt: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Starward Solera Single Malt: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/viski-starward-solera-single-malt-07-l-5936",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Starward Solera Single Malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Starward Solera Single Malt. Pairing profile, not a lab reading."
@@ -26809,10 +26809,10 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 6.8,
     "priceEUR": {
-      "min": 66.5,
-      "max": 66.5
+      "min": 62.0,
+      "max": 62.0
     },
-    "shopHR": "cugaklik.hr",
+    "shopHR": "Miva",
     "status": null,
     "pairable": true,
     "serving": {
@@ -26827,7 +26827,7 @@
       "hr": "Uz Ardbeg An Oa: uskladi snagu cigare sa stilom islay-peated; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Ardbeg An Oa: match cigar strength to islay-peated; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://www.cugaklik.hr/proizvod/ardbeg-an-oa-07-l/",
+    "priceUrl": "https://www.miva.com.hr/asortiman/proizvod-828-ardbeg-an-oa",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Ardbeg An Oa. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Ardbeg An Oa. Pairing profile, not a lab reading."
@@ -29360,7 +29360,7 @@
       "hr": "Uz Chapter 7 Monologue 11 Year Old Tomintoul 2010: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Chapter 7 Monologue 11 Year Old Tomintoul 2010: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/skotski-viski-chapter-7-monologue-11-year-old-tomintoul-2010-07-l-1896",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Chapter 7 Monologue 11 Year Old Tomintoul 2010. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Chapter 7 Monologue 11 Year Old Tomintoul 2010. Pairing profile, not a lab reading."
@@ -29610,10 +29610,10 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.5,
     "priceEUR": {
-      "min": 58.5,
-      "max": 58.5
+      "min": 53.65,
+      "max": 53.65
     },
-    "shopHR": "cugaklik.hr",
+    "shopHR": "webshop.rotodinamic.hr",
     "status": null,
     "pairable": true,
     "serving": {
@@ -29628,7 +29628,7 @@
       "hr": "Uz Chivas Regal 15: uskladi snagu cigare sa stilom blended-scotch; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Chivas Regal 15: match cigar strength to blended-scotch; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://www.cugaklik.hr/proizvod/chivas-regal-15yo-070-l/",
+    "priceUrl": "https://webshop.rotodinamic.hr/chivas-regal-xv-15-yo-whisky",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Chivas Regal 15. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Chivas Regal 15. Pairing profile, not a lab reading."
@@ -29982,7 +29982,7 @@
       "hr": "Uz Deacon Blended: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Deacon Blended: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/skotski-viski-deacon-blended-07-l-2090",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Deacon Blended. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Deacon Blended. Pairing profile, not a lab reading."
@@ -33083,7 +33083,7 @@
       "hr": "Uz Glenmorangie X Single Malt: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Glenmorangie X Single Malt: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/skotski-viski-glenmorangie-x-single-malt-07-l-8844",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Glenmorangie X Single Malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Glenmorangie X Single Malt. Pairing profile, not a lab reading."
@@ -35923,10 +35923,10 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 5.7,
     "priceEUR": {
-      "min": 80.0,
-      "max": 80.0
+      "min": 80.2,
+      "max": 80.2
     },
-    "shopHR": "cugaklik.hr",
+    "shopHR": "Miva",
     "status": null,
     "pairable": true,
     "serving": {
@@ -35941,7 +35941,7 @@
       "hr": "Uz Nectar D'Or Glenmorangie: uskladi snagu cigare sa stilom world; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Nectar D'Or Glenmorangie: match cigar strength to world; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://www.cugaklik.hr/proizvod/glenmorangie-nectar-dor-070-l/",
+    "priceUrl": "https://www.miva.com.hr/asortiman/proizvod-528-glenmorangie-the-nectar-d039or",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Nectar D'Or Glenmorangie. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Nectar D'Or Glenmorangie. Pairing profile, not a lab reading."
@@ -37350,7 +37350,7 @@
       "hr": "Uz Smokehead Islay Single Malt: uskladi snagu cigare sa stilom islay-peated; treset traži puniji pokrov, voćni speyside blažeg.",
       "en": "With Smokehead Islay Single Malt: match cigar strength to islay-peated; peat wants a fuller wrapper, fruity Speyside a milder one."
     },
-    "priceUrl": "https://drinx.hr/shop/zestoka-pica-viski-1364/skotski-viski-smokehead-islay-single-malt-07-l-2925",
+    "priceUrl": null,
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Smokehead Islay Single Malt. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Smokehead Islay Single Malt. Pairing profile, not a lab reading."
