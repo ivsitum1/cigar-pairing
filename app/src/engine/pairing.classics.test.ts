@@ -25,7 +25,7 @@ describe("pairing classic floors — smisleni parovi ostaju visoko", () => {
     const robusto = uniqueVitolas(line).find((v) => /robusto/i.test(v.name))!;
     const cigar = applyVitola(line, robusto);
     const hennessy = scorePairing(cigar, drinkById("br-hennessy-vs")!).score;
-    const courvoisier = scorePairing(cigar, drinkById("br-courvoisier-vs")!).score;
+    const courvoisier = scorePairing(cigar, drinkById("br-courvoisier-v-s-o-p")!).score;
     const remy = scorePairing(cigar, drinkById("br-remy-martin-vsop")!).score;
     const camusXo = scorePairing(
       cigar,

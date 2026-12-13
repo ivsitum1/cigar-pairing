@@ -4,6 +4,7 @@
 // + rupe u kolekciji: segmenti u kojima korisnik jos nema nijednu bocu.
 
 import type { Drink, DrinkCategory, LocalizedText } from "../types";
+import { drinkGiftPriceOk } from "./drinkGiftSanity";
 
 export interface StyleBucket {
   id: string;
@@ -136,8 +137,18 @@ export interface SegmentPicks {
 }
 
 /** Tri preporuke za kategoriju: vrh ponude, najbolji omjer, pristupacno (<=30 EUR). */
+const SPIRIT_PRICE_GATE: DrinkCategory[] = ["rum", "brandy", "whisky", "gin", "tequila", "digestif"];
+
+function shoppingPool(drinks: Drink[], isOwned: (id: string) => boolean): Drink[] {
+  return drinks.filter((d) => {
+    if (!d.pairable || d.meta || isOwned(d.id)) return false;
+    if (SPIRIT_PRICE_GATE.includes(d.category) && !drinkGiftPriceOk(d)) return false;
+    return true;
+  });
+}
+
 export function segmentPicks(drinks: Drink[], isOwned: (id: string) => boolean): SegmentPicks {
-  const pool = drinks.filter((d) => d.pairable && !isOwned(d.id));
+  const pool = shoppingPool(drinks, isOwned);
   const top = [...pool].sort(byQuality)[0] ?? null;
   const priced = pool.filter((d) => price(d) != null);
   const value =
@@ -164,12 +175,8 @@ export function buffetFive(
   const out: { bucket: StyleBucket; drink: Drink }[] = [];
   for (const bucket of buckets) {
     const pick = bestWorthPick(
-      drinks.filter(
-        (d) =>
-          d.pairable &&
-          bucket.styles.includes(d.style) &&
-          !isOwned(d.id) &&
-          !used.has(d.id),
+      shoppingPool(drinks, isOwned).filter(
+        (d) => bucket.styles.includes(d.style) && !used.has(d.id),
       ),
     );
     if (pick) {
@@ -198,8 +205,8 @@ export function collectionGaps(
     .map((bucket) => ({
       bucket,
       suggestion:
-        drinks
-          .filter((d) => d.pairable && bucket.styles.includes(d.style) && !isOwned(d.id))
+        shoppingPool(drinks, isOwned)
+          .filter((d) => bucket.styles.includes(d.style))
           .sort((a, b) => valueScore(b) - valueScore(a))[0] ?? null,
     }));
 }

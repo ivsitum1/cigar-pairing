@@ -4,7 +4,7 @@
     "category": "brandy",
     "name": "Rémy Martin LOUIS XIII Cognac Fine Champagne 40% Vol. 0,7l u poklon kutiji",
     "style": "cognac-xo",
-    "region": "Cognac (Fine Champagne), Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
     "body": 4,
@@ -43,7 +43,9 @@
       "hr": "Fine Champagne elegancija — voćniji i mekši stil.",
       "en": "Fine Champagne elegance — a fruitier, softer style."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-hennessy-paradis-rare-cognac-40-vol-0-7l-u-poklon-kutiji",
@@ -89,7 +91,9 @@
       "hr": "Paradis — ekstremni XO; gusta večer uz oscuro.",
       "en": ""
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-ararat-erebuni-30",
@@ -142,10 +146,10 @@
     "category": "brandy",
     "name": "Delamain Pale & Dry XO",
     "style": "cognac-xo",
-    "region": "Grande Champagne, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 2,
     "flavorTags": [
       "cvjetno",
@@ -188,10 +192,10 @@
     "category": "brandy",
     "name": "Delamain XO Grande Champagne Cognac 40% Vol. 0,7l u poklon kutiji",
     "style": "cognac-xo",
-    "region": "Grande Champagne, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 2,
     "flavorTags": [
       "cvjetno",
@@ -227,7 +231,9 @@
       "hr": "Najelegantniji suhi XO — bez doslađivanja i bojenja. Precizan izbor uz Connecticut.",
       "en": "The most elegant dry XO — no sweetening or colouring. Precizan pick with Connecticut."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-ararat-aznavour-25",
@@ -366,7 +372,7 @@
     "category": "brandy",
     "name": "Frapin Château de Fontpinot XO",
     "style": "cognac-xo",
-    "region": "Grande Champagne, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
     "body": 4,
@@ -499,7 +505,9 @@
       "hr": "Arhetip XO kategorije — bogat, čokoladno-začinski, stvoren za cigaru.",
       "en": "The XO archetype — rich, chocolate-spice, made for a cigar."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-hennessy-xo-cognac-ice-ritual-set-40-vol-0-7l-u-poklon-kutiji-s-posudom-za-led",
@@ -546,17 +554,19 @@
       "hr": "Arhetip XO kategorije — bogat, čokoladno-začinski, stvoren za cigaru.",
       "en": "The XO archetype — rich, chocolate-spice, made for a cigar."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-hine-antique-xo",
     "category": "brandy",
     "name": "Hine Antique XO",
     "style": "cognac-xo",
-    "region": "Fine Champagne, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "cvjetno",
@@ -599,10 +609,10 @@
     "category": "brandy",
     "name": "Rémy Martin XO",
     "style": "cognac-xo",
-    "region": "Cognac (Fine Champagne), Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "cvjetno",
@@ -740,10 +750,10 @@
     "category": "brandy",
     "name": "Camus XO Intensely Aromatic Cognac 40% Vol. 0,7l u poklon kutiji",
     "style": "cognac-xo",
-    "region": "Borderies, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 4,
     "flavorTags": [
       "cvjetno",
@@ -779,7 +789,9 @@
       "hr": "Mirisni XO — cvjetno-medena raskoš.",
       "en": "The perfumed XO — floral-honeyed opulence."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-carlos-i-imperial-xo",
@@ -837,7 +849,7 @@
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "cvjetno",
@@ -1063,7 +1075,9 @@
       "hr": "Stariji Ararat — dubina uz ozbiljnu cigaru.",
       "en": "The older Ararat — depth for a serious cigar."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-ararat-vaspurakan-15",
@@ -1340,10 +1354,10 @@
     "category": "brandy",
     "name": "Frapin VSOP",
     "style": "cognac-vsop",
-    "region": "Grande Champagne, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 4,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "hrast",
@@ -1388,10 +1402,10 @@
     "category": "brandy",
     "name": "Frapin VSOP Grande Champagne",
     "style": "cognac-vsop",
-    "region": "Grande Champagne, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 4,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "hrast",
@@ -1405,14 +1419,12 @@
     },
     "additiveSource": "Excel MASTER",
     "qualityScore": 8,
-    "priceEUR": {
-      "min": 2.62,
-      "max": 2.62
-    },
+    "priceEUR": null,
     "priceApprox": false,
     "shopHR": "drinx.hr",
     "status": "META",
     "pairable": true,
+    "priceUnreliable": true,
     "serving": {
       "neat": 3,
       "water": 2,
@@ -1430,7 +1442,8 @@
       "hr": "Obiteljska kuća, 100% Grande Champagne — rafiniran value.",
       "en": "Family house, 100% Grande Champagne — refined value."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "priceUnreliable": true
   },
   {
     "id": "br-gaja-grappa-di-barolo",
@@ -1474,12 +1487,12 @@
   {
     "id": "br-hennessy-x-x-o-cognac-hors-d-039-age-40-vol-1l-u-poklon-kutiji",
     "category": "brandy",
-    "name": "Hennessy X.X.O Cognac Hors D&#039;Âge 40% Vol. 1l u poklon kutiji",
+    "name": "Hennessy X.X.O Cognac Hors D'Âge 40% Vol. 1l u poklon kutiji",
     "style": "cognac-xo",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 5,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "kakao",
@@ -1518,13 +1531,15 @@
       "hr": "Orijentir iz Drinx kataloga — Hennessy X.X.O Cognac Hors D&#039;Âge 40% Vol. 1l u poklon kutiji. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Hennessy X.X.O Cognac Hors D&#039;Âge 40% Vol. 1l u poklon kutiji. Pairing profile, not a lab reading."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-martell-cordon-bleu",
     "category": "brandy",
     "name": "Martell Cordon Bleu",
-    "style": "cognac-xo",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
@@ -1757,7 +1772,7 @@
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "cvjetno",
@@ -1935,14 +1950,16 @@
       "hr": "Bogatiji, tamniji Rémy — karamelno-čokoladni, odličan value za cigaru.",
       "en": "Richer, darker Rémy — caramel-chocolate, great cigar value."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-remy-martin-vsop",
     "category": "brandy",
     "name": "Rémy Martin VSOP",
     "style": "cognac-vsop",
-    "region": "Cognac (Fine Champagne), Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
     "body": 3,
@@ -2224,10 +2241,10 @@
     "category": "brandy",
     "name": "Camus VS Intensely Aromatic",
     "style": "cognac-vs",
-    "region": "Borderies, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 2,
     "sweetness": 3,
     "flavorTags": [
       "ester-funk",
@@ -2271,7 +2288,7 @@
     "category": "brandy",
     "name": "Camus VSOP Intensely Aromatic Cognac 40% Vol. 0,7l u poklon kutiji",
     "style": "cognac-vsop",
-    "region": "Borderies, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
     "body": 3,
@@ -2310,7 +2327,9 @@
       "hr": "Mirisni XO — cvjetno-medena raskoš.",
       "en": "The perfumed XO — floral-honeyed opulence."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-cardenal-mendoza-solera-gran-reserva",
@@ -2494,7 +2513,9 @@
       "hr": "Britanski dvorski dobavljač — svjež, voćni stil.",
       "en": "The British court's supplier — fresh, fruity style."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-hine-rare-vsop",
@@ -2892,7 +2913,9 @@
       "hr": "Orijentir iz Drinx kataloga — Davidoff XO Prestige Extra Old Cognac 40% Vol. 0,7l u poklon kutiji. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Davidoff XO Prestige Extra Old Cognac 40% Vol. 0,7l u poklon kutiji. Pairing profile, not a lab reading."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-hennessy-xxo",
@@ -2902,7 +2925,7 @@
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 5,
+    "body": 4,
     "sweetness": 3,
     "flavorTags": [
       "kakao",
@@ -2946,11 +2969,11 @@
     "id": "br-martell-chanteloup-xxo",
     "category": "brandy",
     "name": "Martell Chanteloup Xxo",
-    "style": "cognac-xo",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 4,
+    "body": 3,
     "sweetness": 3,
     "flavorTags": [
       "kakao",
@@ -2994,11 +3017,11 @@
     "id": "br-martell-cohiba",
     "category": "brandy",
     "name": "Martell Cohiba",
-    "style": "cognac-xo",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 4,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "hrast",
@@ -3128,12 +3151,14 @@
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Asbach Selection Extra Old 21 Jears 40% Vol. 0,7l u poklon kutiji. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Asbach Selection Extra Old 21 Jears 40% Vol. 0,7l u poklon kutiji. Pairing profile, not a lab reading."
-    }
+    },
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-boulard-calvados-pays-d-039-auge-xo-40-vol-0-7l-u-poklon-kutiji",
     "category": "brandy",
-    "name": "Boulard Calvados Pays d&#039;Auge XO 40% Vol. 0,7l u poklon kutiji",
+    "name": "Boulard Calvados Pays d'Auge XO 40% Vol. 0,7l u poklon kutiji",
     "style": "calvados",
     "region": "Pays d'Auge, Francuska",
     "country": "Francuska",
@@ -3174,7 +3199,9 @@
       "hr": "Dostupniji calvados — pečena jabuka i karamela.",
       "en": "The accessible calvados — baked apple and caramel."
     },
-    "profileEstimated": false
+    "profileEstimated": false,
+    "hasGiftBox": true,
+    "meta": true
   },
   {
     "id": "br-boulard-calvados-vsop",
@@ -3227,7 +3254,7 @@
     "category": "brandy",
     "name": "Camus VSOP Borderies",
     "style": "cognac-vsop",
-    "region": "Borderies, Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
     "body": 3,
@@ -3403,7 +3430,7 @@
     "category": "brandy",
     "name": "Rémy Martin V.S.O.P Cognac Fine Champagne Frosted glass Design 40% Vol. 0,7l",
     "style": "cognac-vsop",
-    "region": "Cognac (Fine Champagne), Francuska",
+    "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
     "body": 3,
@@ -3593,7 +3620,7 @@
     "region": "Cognac, Francuska",
     "country": "Francuska",
     "abv": 40,
-    "body": 3,
+    "body": 2,
     "sweetness": 3,
     "flavorTags": [
       "cvjetno",
@@ -5179,10 +5206,10 @@
     "id": "br-courvoisier-v-s-o-p",
     "category": "brandy",
     "name": "Courvoisier V.S.O.P.",
-    "style": "cognac-vs",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
-    "body": 2,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "suho-voce",
@@ -5226,10 +5253,10 @@
     "id": "br-courvoisier-x-o",
     "category": "brandy",
     "name": "Courvoisier X.O.",
-    "style": "cognac-vs",
+    "style": "cognac-xo",
     "region": "Cognac, Francuska",
     "country": "Francuska",
-    "body": 2,
+    "body": 4,
     "sweetness": 2,
     "flavorTags": [
       "suho-voce",
@@ -5931,10 +5958,10 @@
     "id": "br-hennessy-v-s-o-p",
     "category": "brandy",
     "name": "Hennessy V.S.O.P",
-    "style": "cognac-vs",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
-    "body": 2,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "suho-voce",
@@ -5948,14 +5975,12 @@
     },
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 6.5,
-    "priceEUR": {
-      "min": 4.99,
-      "max": 4.99
-    },
+    "priceEUR": null,
     "priceApprox": false,
     "shopHR": "webshop.rotodinamic.hr",
     "status": null,
     "pairable": true,
+    "priceUnreliable": true,
     "serving": {
       "neat": 3,
       "water": 2,
@@ -5972,7 +5997,8 @@
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Hennessy V.S.O.P. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Hennessy V.S.O.P. Pairing profile, not a lab reading."
-    }
+    },
+    "priceUnreliable": true
   },
   {
     "id": "br-hennessy-vs-gold-bottle-2025",
@@ -6072,10 +6098,10 @@
     "id": "br-leyrat-v-s-o-p-reserve",
     "category": "brandy",
     "name": "Leyrat V.S.O.P. Reserve",
-    "style": "cognac-vs",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
-    "body": 2,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "suho-voce",
@@ -6824,10 +6850,10 @@
     "id": "br-remy-martin-1738-accord-royal",
     "category": "brandy",
     "name": "Remy Martin 1738 ACCORD ROYAL",
-    "style": "cognac-vs",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
-    "body": 2,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "suho-voce",
@@ -6871,10 +6897,10 @@
     "id": "br-remy-martin-v-s-o-p",
     "category": "brandy",
     "name": "Remy Martin V.S.O.P.",
-    "style": "cognac-vs",
+    "style": "cognac-vsop",
     "region": "Cognac, Francuska",
     "country": "Francuska",
-    "body": 2,
+    "body": 3,
     "sweetness": 2,
     "flavorTags": [
       "suho-voce",

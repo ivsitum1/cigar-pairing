@@ -57,6 +57,11 @@ jobs:
       - name: HR availability reconcile logic
         working-directory: app
         run: python scripts/test_reconcile_hr.py
+      - name: Gift spirit catalog (cognac/rum HR prices)
+        working-directory: app
+        run: |
+          python scripts/reconcile-gift-spirits-catalog.py --check
+          python scripts/test_gift_spirits_catalog.py
       - name: Shop stock ping helpers (parse + catalog apply)
         working-directory: app
         run: |

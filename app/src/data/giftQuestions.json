@@ -115,7 +115,8 @@
     "options": [
       { "id": "whisky", "label": { "hr": "Whisky", "en": "Whisky" } },
       { "id": "rum", "label": { "hr": "Rum", "en": "Rum" } },
-      { "id": "brandy", "label": { "hr": "Konjak / brandy", "en": "Brandy / cognac" } },
+      { "id": "cognac", "label": { "hr": "Cognac", "en": "Cognac" } },
+      { "id": "brandy", "label": { "hr": "Ostali brandy", "en": "Other brandy" } },
       { "id": "wine", "label": { "hr": "Vino", "en": "Wine" } },
       { "id": "unknown", "label": { "hr": "Ne znam", "en": "Not sure" } }
     ]
