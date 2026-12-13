@@ -10,9 +10,16 @@ indeksima rangiranim po kvaliteti za sipping uz cigaru.
 - **Deklaracija umjesto osude.** Sve što ima dodatke ostaje na popisu; app
   jasno navodi *što* je dodano i *koliko* (izmjerene vrijednosti g/L gdje
   postoji javni izvor: Systembolaget/Alko lab, hidrometrijski testovi).
-- **Ocjena unutar stila.** `qualityScore` je neovisna procjena unutar vlastite
-  kategorije (agregat javnih ocjena i recenzija) — dodaci se ne kažnjavaju u
-  ocjeni, nego se transparentno deklariraju.
+- **Ocjena unutar stila + transparentan Katalog.** `qualityScore` (1–10) je
+  procjena *unutar vlastitog stila* (pairing engine). Rum/konjak u
+  **Katalogu** (`Kvaliteta ↓`) koristi `catalogQualityScore` (konjak:
+  usporedba preko stilova), `qualitySource` (zajednica / YouTube-kurirano iz
+  `scripts/data/youtube/rum_enrichments.json` + kanala u `clubSources.json` /
+  urednički MASTER / procjena) i Bayesian shrinkage kad postoji
+  `scripts/output/rumratings_raw.json` (`calibrate-drink-catalog-quality.py`).
+  Heurističke ocjene nose prefiks ≈ i ne smiju nadmašiti provjerene samo zbog
+  cijene. Serijski pregledi (Foursquare ECS) i duplikat SKU-ovi (poklon kutije)
+  se dedupliciraju u prikazu.
 - **Sve je pairable.** Engine pošteno boduje spoj po tijelu/slatkoći/okusima;
   korisnik bira što voli.
 - **Različita pravila po kategoriji** (prikazano u appu): rum EU ≤20 g/L

@@ -12,6 +12,7 @@ import { getItemState, useCollection } from "../store/collection";
 import { useMarket } from "../store/market";
 import { drinkNameLoc } from "../lib/drinkName";
 import { isCognacStyle } from "../lib/drinkGiftScore";
+import { formatCatalogQualityScore, isHeuristicQualitySource } from "../lib/drinkCatalogQuality";
 import { cigarItemId } from "../lib/cigarItemId";
 import { cigarDescription } from "../lib/cigarNote";
 import { lineTotalStock, totalStock, useHumidors } from "../store/humidor";
@@ -149,10 +150,15 @@ export function CigarRow({
 export function DrinkRow({
   drink,
   rank,
+  rankLabel,
+  catalogRanking,
   onClick,
 }: {
   drink: Drink;
   rank?: number;
+  rankLabel?: string;
+  /** Katalog: prikaži kalibrirani catalogQualityScore umjesto within-style qualityScore. */
+  catalogRanking?: boolean;
   onClick?: () => void;
 }) {
   const { t, lx, lxStrict } = useI18n();
@@ -165,7 +171,11 @@ export function DrinkRow({
     >
       <div className="flex items-baseline justify-between gap-2">
         <span className="font-display text-base text-papir">
-          {rank != null && <span className="mr-1.5 text-xs text-dim">#{rank}</span>}
+          {(rankLabel ?? (rank != null ? `#${rank}` : null)) && (
+            <span className="mr-1.5 text-xs text-dim">
+              {rankLabel ?? `#${rank}`}
+            </span>
+          )}
           {lx(drinkNameLoc(drink))}
           <OwnedDot id={drink.id} />
         </span>
@@ -182,7 +192,19 @@ export function DrinkRow({
         {" · "}
         {style ? lx(style) : drink.style}
         {drink.qualityScore != null && (
-          <span className="text-zlato-2"> · {drink.qualityScore}/10</span>
+          <span className="text-zlato-2">
+            {" · "}
+            {formatCatalogQualityScore(drink, { catalog: catalogRanking })}/10
+            {isHeuristicQualitySource(drink) && (
+              <span className="text-dim/80"> · {t("quality.badge.estimate")}</span>
+            )}
+            {drink.qualitySource === "community" && (
+              <span className="text-dim/80"> · {t("quality.badge.community")}</span>
+            )}
+            {drink.qualitySource === "youtube-curated" && (
+              <span className="text-dim/80"> · {t("quality.badge.youtube")}</span>
+            )}
+          </span>
         )}
         {drink.additiveStatus && (
           <span> · {lx(ADDITIVE_LABELS[drink.additiveStatus])}</span>

@@ -380,9 +380,12 @@ export const STRINGS = {
     en: "check — data older than 14 days",
   },
   "rate.qualityWhat": {
-    hr: "Neovisna procjena kvalitete (1–10) unutar vlastitog stila — agregat javnih ocjena i recenzija. Dodaci se ne kažnjavaju u ocjeni, nego se zasebno deklariraju.",
-    en: "Independent quality estimate (1–10) within its own style — aggregated from public ratings and reviews. Additives are not penalized in the score; they are declared separately.",
+    hr: "Kvaliteta (1–10): unutar stila za sparivanje; u Katalogu rum/konjak koristi kalibrirani poredak s oznakom izvora (zajednica, YouTube-kurirano, urednički, procjena). Dodaci se ne kažnjavaju u ocjeni — deklariraju se zasebno.",
+    en: "Quality (1–10): within-style for pairing; rum/cognac Catalog ranking uses calibrated order with source tags (community, YouTube-curated, editorial, estimate). Additives are not penalized — they are declared separately.",
   },
+  "quality.badge.estimate": { hr: "procjena", en: "estimate" },
+  "quality.badge.community": { hr: "zajednica", en: "community" },
+  "quality.badge.youtube": { hr: "YouTube-kurirano", en: "YouTube-curated" },
   "rate.matchWhat": {
     hr: "Postotak slaganja — koliko se ovo piće i cigara slažu prema pravilima sparivanja (tijelo, okusi, pokrovni list).",
     en: "Match percentage — how well this drink and cigar fit per the pairing rules (body, flavours, wrapper).",

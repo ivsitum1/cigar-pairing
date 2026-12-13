@@ -49,6 +49,11 @@ import {
   type SortDir,
   type SortState,
 } from "../lib/sortToggle";
+import { dedupeCatalogDrinks } from "../lib/drinkCatalogDedupe";
+import {
+  catalogCompetitionRanks,
+  compareCatalogQuality,
+} from "../lib/drinkCatalogQuality";
 import {
   SHAPE_FAMILIES,
   firstVitolaOfShapeInRegion,
@@ -649,7 +654,7 @@ export function CatalogPage({
 
   const drinks = useMemo(() => {
     if (tab === "cigars") return [];
-    const list = DRINKS[tab].filter((d) => {
+    const list = dedupeCatalogDrinks(DRINKS[tab]).filter((d) => {
       if (!matchesSearch(`${d.name} ${d.region} ${d.style}`, q)) return false;
       if (styleFilter != null && d.style !== styleFilter) return false;
       if (roastFilter != null && d.roast !== roastFilter) return false;
@@ -668,10 +673,12 @@ export function CatalogPage({
     const mid = (d: Drink) =>
       d.priceEUR ? (d.priceEUR.min + d.priceEUR.max) / 2 : Number.MAX_SAFE_INTEGER;
     const by: Partial<Record<SortKey, (a: Drink, b: Drink) => number>> = {
-      quality: (a, b) => (b.qualityScore ?? 0) - (a.qualityScore ?? 0),
+      quality: (a, b) => compareCatalogQuality(a, b),
       price: (a, b) => mid(a) - mid(b),
-      body: (a, b) => b.body - a.body || (b.qualityScore ?? 0) - (a.qualityScore ?? 0),
-      sweetness: (a, b) => b.sweetness - a.sweetness || (b.qualityScore ?? 0) - (a.qualityScore ?? 0),
+      body: (a, b) =>
+        b.body - a.body || compareCatalogQuality(a, b),
+      sweetness: (a, b) =>
+        b.sweetness - a.sweetness || compareCatalogQuality(a, b),
     };
     const cmp = sort ? by[sort.key] : undefined;
     if (!cmp || !sort) return [...list].sort(by.quality!);
@@ -689,6 +696,8 @@ export function CatalogPage({
     favOnly,
     favorites,
   ]);
+
+  const drinkRanks = useMemo(() => catalogCompetitionRanks(drinks), [drinks]);
 
   useEffect(() => {
     setLimit(120);
@@ -1214,14 +1223,32 @@ export function CatalogPage({
           </button>
         )}
         {!browseBrands &&
-          drinks.map((d, i) => (
-            <DrinkRow
-              key={d.id}
-              drink={d}
-              rank={i + 1}
-              onClick={() => openDrinkFromList(d)}
-            />
-          ))}
+          drinks.slice(0, limit).map((d) => {
+            const ri = drinkRanks.get(d.id);
+            const rankLabel = ri
+              ? ri.tied
+                ? `=${ri.rank}`
+                : `#${ri.rank}`
+              : undefined;
+            return (
+              <DrinkRow
+                key={d.id}
+                drink={d}
+                rankLabel={rankLabel}
+                catalogRanking
+                onClick={() => openDrinkFromList(d)}
+              />
+            );
+          })}
+        {!browseBrands && tab !== "cigars" && drinks.length > limit && (
+          <button
+            type="button"
+            onClick={() => setLimit((n) => n + 200)}
+            className="w-full rounded-xl border border-zlato/30 bg-cedar/60 py-2.5 text-xs uppercase tracking-widest text-zlato hover:bg-zlato/10"
+          >
+            {t("catalog.showMore")} ({drinks.length - limit})
+          </button>
+        )}
       </div>
 
       {showRail && <AlphabetRail letters={railLetters} onJump={jumpToLetter} />}
