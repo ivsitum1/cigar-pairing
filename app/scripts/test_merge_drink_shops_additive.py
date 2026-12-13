@@ -23,12 +23,14 @@ class ProposeUpdateGuards(unittest.TestCase):
     def test_weak_url_gets_listing(self) -> None:
         drink = {
             "id": "rum-x",
+            "name": "Foo Bar Rum",
             "priceUrl": None,
             "shopHR": None,
             "priceEUR": {"min": 10, "max": 10},
         }
         listing = {
-            "url": "https://tipsy.hr/proizvod/foo",
+            "name": "Foo Bar Rum",
+            "url": "https://tipsy.hr/proizvod/foo-bar-rum",
             "price_eur": 42.5,
             "shop": "tipsy",
             "shopLabel": "tipsy.hr",
@@ -39,6 +41,25 @@ class ProposeUpdateGuards(unittest.TestCase):
         self.assertEqual(after["priceUrl"], listing["url"])
         self.assertEqual(after["priceEUR"]["min"], 42.5)
         self.assertEqual(after["shopHR"], "tipsy.hr")
+
+    def test_allez_mismatch_can_be_replaced_by_verified_listing(self) -> None:
+        drink = {
+            "id": "rum-compagnie-guyana-30",
+            "name": "Compagnie des Indes Guyana 30 Ans",
+            "priceUrl": "https://allez.hr/shop/svi-proizvodi/compagnie-des-indes-jamaica-single-cask-rum-9-ans-43-vol-07l-in-giftbox",
+            "shopHR": "allez.hr",
+            "priceEUR": {"min": 50, "max": 50},
+        }
+        listing = {
+            "url": "https://allez.hr/shop/svi-proizvodi/compagnie-des-indes-guyana-single-cask-rum-30-ans-48-vol-07l-in-giftbox",
+            "price_eur": 120,
+            "shop": "allez",
+            "shopLabel": "allez.hr",
+        }
+        after = mdl.propose_update(drink, listing, score=0.99)
+        self.assertIsNotNone(after)
+        assert after is not None
+        self.assertEqual(after["priceUrl"], listing["url"])
 
     def test_allez_lock_blocks_tipsy_replace(self) -> None:
         drink = {

@@ -147,6 +147,23 @@ def build_updates(
     def norm_url(u: str | None) -> str:
         return (u or "").split("?")[0].rstrip("/").lower()
 
+    from drink_url_match import warm_cache
+
+    prewarm: list[tuple[str, str]] = []
+    for cand in candidates:
+        drink_id = cand.get("matchId")
+        url = cand.get("url") or ""
+        if not drink_id or not url:
+            continue
+        hit = by_id.get(drink_id)
+        if not hit:
+            continue
+        _fname, drink = hit
+        prewarm.append((drink.get("name") or "", url))
+        if drink.get("priceUrl"):
+            prewarm.append((drink.get("name") or "", drink["priceUrl"]))
+    warm_cache(prewarm)
+
     for cand in candidates:
         drink_id = cand.get("matchId")
         url = cand.get("url") or ""

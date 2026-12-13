@@ -241,7 +241,7 @@ def _scrape_one(shop: str, category: str | None) -> list[dict]:
     if shop == "ecuga":
         ecuga = _load_module("ecuga_listings", HERE / "ecuga_listings.py")
         return ecuga.scrape_ecuga()
-    sdl = sys.modules.get("sdl") or _load_module("sdl", HERE / "scrape-drink-shop-listings.py")
+    sdl = _load_module("scrape_drink_shop_listings", HERE / "scrape-drink-shop-listings.py")
     fn = {
         "tipsy": sdl.scrape_tipsy,
         "cugaklik": sdl.scrape_cugaklik,
@@ -317,33 +317,45 @@ def classify_listing(
         "newSinceLastRun": url_key in new_urls,
     }
 
+    mdl = sys.modules.get("mdl") or _load_module("mdl", HERE / "match-drink-listings.py")
+
     if url_key and url_key in known_urls:
         fname, drink = by_url.get(url_key, (None, None))
-        return {
-            **base,
-            "tier": "A",
-            "bestScore": 1.0,
-            "matchId": (drink or {}).get("id"),
-            "matchFile": fname,
-            "matchName": (drink or {}).get("name"),
-        }
+        drink = drink or {}
+        if mdl._url_matches_drink_name(drink.get("name") or "", listing.get("url") or ""):
+            return {
+                **base,
+                "tier": "A",
+                "bestScore": 1.0,
+                "matchId": drink.get("id"),
+                "matchFile": fname,
+                "matchName": drink.get("name"),
+            }
 
     matches = best_catalog_matches(listing, indexed, top_n=3)
     best = matches[0] if matches else None
     best_sc = best[1] if best else 0.0
 
     if best and best_sc >= min_score:
-        return {
-            **base,
-            "tier": "B",
-            "bestScore": round(best_sc, 3),
-            "matchId": best[0]["id"],
-            "matchFile": best[0]["file"],
-            "matchName": best[0]["name"],
-            "candidates": [
-                {**m[0], "score": round(m[1], 3)} for m in matches
-            ],
-        }
+        best_drink = next(
+            (d for f, d, _t, _y in indexed if d.get("id") == best[0]["id"]),
+            None,
+        )
+        if best_drink and mdl._url_matches_drink_name(
+            best_drink.get("name") or "",
+            listing.get("url") or "",
+        ):
+            return {
+                **base,
+                "tier": "B",
+                "bestScore": round(best_sc, 3),
+                "matchId": best[0]["id"],
+                "matchFile": best[0]["file"],
+                "matchName": best[0]["name"],
+                "candidates": [
+                    {**m[0], "score": round(m[1], 3)} for m in matches
+                ],
+            }
 
     if best and best_sc >= 0.5:
         return {
@@ -558,6 +570,32 @@ def main() -> None:
     listings = load_raw_listings(args.skip_fetch, wanted, args.category or None, failed_shops)
     known_urls, by_url, indexed = load_catalog()
     new_urls = diff_new_urls(listings, prev_snapshot)
+
+    from drink_url_match import warm_cache
+
+    mdl = sys.modules.get("mdl") or _load_module("mdl", HERE / "match-drink-listings.py")
+    prewarm: list[tuple[str, str]] = []
+    for _fname, d, _t, _y in indexed:
+        u = d.get("priceUrl") or ""
+        if u:
+            prewarm.append((d.get("name") or "", u))
+    for it in listings:
+        if should_skip_listing(it):
+            continue
+        matches = best_catalog_matches(it, indexed, top_n=1)
+        if not matches:
+            continue
+        hit = next((d for f, d, _t, _y in indexed if d.get("id") == matches[0][0]["id"]), None)
+        url = it.get("url") or ""
+        if hit and url:
+            prewarm.append((hit.get("name") or "", url))
+        url_key = normalize_url(it.get("url"))
+        if url_key:
+            owner = by_url.get(url_key)
+            if owner:
+                _f, drink = owner
+                prewarm.append((drink.get("name") or "", it.get("url") or ""))
+    warm_cache(prewarm)
 
     classified: list[dict] = []
     skipped = 0
