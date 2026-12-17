@@ -393,6 +393,8 @@ def resolve_drink_shop(
         "vrutak.hr": "vrutak",
         "vivat": "vivat",
         "vivat fina vina": "vivat",
+        "miva.com.hr": "miva",
+        "www.miva.com.hr": "miva",
     }
     sid = aliases.get(shop_hr)
     if sid and sid in by_id:
@@ -764,12 +766,23 @@ def run() -> dict[str, int]:
     d_products, d_offers = migrate_drinks(drink_pairs, shops)
 
     products = sorted(c_products + d_products, key=lambda p: p["id"])
-    # Merge offers with dedupe
+    # Merge offers: catalogue-derived rows first, then keep prior shop links
+    # so a missing URL in one scrape does not drop historical offers.
     offers_map: dict[tuple[str, str, str, str], dict[str, Any]] = {}
     for o in c_offers + d_offers:
-        k = dedupe_key(o)
-        if k not in offers_map:
-            offers_map[k] = o
+        offers_map[dedupe_key(o)] = o
+    product_ids = {p["id"] for p in products}
+    prev_offers_path = OUT / "offers.json"
+    if prev_offers_path.exists():
+        prev_rows = load_json(prev_offers_path)
+        if isinstance(prev_rows, list):
+            for o in prev_rows:
+                if not isinstance(o, dict):
+                    continue
+                pid = o.get("productId")
+                if pid not in product_ids:
+                    continue
+                offers_map.setdefault(dedupe_key(o), o)
     offers = sorted(offers_map.values(), key=lambda o: o["id"])
 
     dump_sorted(OUT / "shops.json", shops)

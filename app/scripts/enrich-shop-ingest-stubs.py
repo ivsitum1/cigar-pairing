@@ -376,6 +376,8 @@ def enrich_drink(category: str, drink: dict, *, prefer_corpus: bool = True) -> b
     before = json.dumps(drink, sort_keys=True, ensure_ascii=False)
     patch = PROFILE_FN[category](drink)
     drink.update(patch)
+    if drink.get("shopIngest") and patch.get("qualityScore") is not None:
+        drink["qualityScoreEditorial"] = patch["qualityScore"]
 
     corpus_used = False
     if prefer_corpus:
@@ -395,6 +397,8 @@ def enrich_drink(category: str, drink: dict, *, prefer_corpus: bool = True) -> b
         drink["cigarHint"] = hint
 
     drink["shopIngestEnriched"] = True
+    if drink.get("shopIngest"):
+        drink["pairable"] = True
     after = json.dumps(drink, sort_keys=True, ensure_ascii=False)
     return before != after
 
