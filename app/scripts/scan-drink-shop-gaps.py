@@ -56,7 +56,18 @@ SKIP_NAME_RE = re.compile(
     re.I,
 )
 
-ALL_SHOPS = ("allez", "ecuga", "tipsy", "cugaklik", "miva", "roto", "humidor", "vivat")
+ALL_SHOPS = (
+    "allez",
+    "ecuga",
+    "tipsy",
+    "cugaklik",
+    "miva",
+    "roto",
+    "humidor",
+    "vivat",
+    "finestvari",
+    "drinx",
+)
 
 SHOP_LABEL = {
     "allez": "allez.hr",
@@ -67,11 +78,14 @@ SHOP_LABEL = {
     "humidor": "humidor.hr",
     "ecuga": "ecuga.com",
     "vivat": "vivat-finavina.hr",
+    "finestvari": "finestvari.hr",
+    "drinx": "drinx.hr",
 }
 
 ECS_WORDS = re.compile(
-    r"\b(?:convocation|equidem|covenant|sovereignty|principia|exceptional\s+cask|"
-    r"selection\s+mark|ecs)\b",
+    r"\b(?:convocation|equidem|absolutio|fidelitas|indomitas|raconteur|supernum|"
+    r"covenant|sovereignty|principia|exceptional\s+cask|selection\s+mark|ecs|"
+    r"mark\s+[ivxlc]{2,})\b",
     re.I,
 )
 
@@ -136,7 +150,17 @@ def snapshot_urls(
 def suggested_category(listing: dict) -> str | None:
     cat = (listing.get("category") or "").lower()
     blob = f"{cat} {(listing.get('url') or '')} {(listing.get('name') or '')}".lower()
-    if any(k in blob for k in ("whisky", "whiskey", "bourbon", "scotch")):
+    if any(
+        k in blob
+        for k in (
+            "whisky",
+            "whiskey",
+            "viski",
+            "bourbon",
+            "scotch",
+            "malt",
+        )
+    ):
         return "whisky"
     if "rum" in blob or "rhum" in blob or "ron " in blob:
         return "rum"
@@ -144,7 +168,20 @@ def suggested_category(listing: dict) -> str | None:
         return "gin"
     if any(k in blob for k in ("tequila", "mezcal", "mezcal")):
         return "tequila"
-    if any(k in blob for k in ("cognac", "armagnac", "calvados", "brandy", "grappa")):
+    if any(
+        k in blob
+        for k in (
+            "cognac",
+            "armagnac",
+            "armanjak",
+            "calvados",
+            "brandy",
+            "grappa",
+            "konjak",
+            "vinjak",
+            "rakija",
+        )
+    ):
         return "brandy"
     if any(k in blob for k in ("digestif", "amaro", "absinthe", "chartreuse")):
         return "digestif"
@@ -246,6 +283,12 @@ def _scrape_one(shop: str, category: str | None) -> list[dict]:
     if shop == "vivat":
         vivat = _load_module("vivat_listings", HERE / "vivat_listings.py")
         return vivat.scrape_vivat()
+    if shop == "finestvari":
+        fv = _load_module("finestvari_listings", HERE / "finestvari_listings.py")
+        return fv.scrape_finestvari()
+    if shop == "drinx":
+        drinx = _load_module("drinx_listings", HERE / "drinx_listings.py")
+        return drinx.scrape_drinx()
     sdl = _load_module("scrape_drink_shop_listings", HERE / "scrape-drink-shop-listings.py")
     fn = {
         "tipsy": sdl.scrape_tipsy,
@@ -405,9 +448,18 @@ def classify_listing(
             (d for f, d, _t, _y in indexed if d.get("id") == best[0]["id"]),
             None,
         )
-        if best_drink and mdl._url_matches_drink_name(
-            best_drink.get("name") or "",
-            listing.get("url") or "",
+        lineup_parent = bool(best_drink and best_drink.get("lineup"))
+        child_ok = (
+            not lineup_parent
+            or ecs_lineup_parent(best_drink, listing.get("name") or "")
+        )
+        if (
+            best_drink
+            and child_ok
+            and mdl._url_matches_drink_name(
+                best_drink.get("name") or "",
+                listing.get("url") or "",
+            )
         ):
             return {
                 **base,
@@ -422,17 +474,35 @@ def classify_listing(
             }
 
     if best and best_sc >= 0.5:
-        return {
-            **base,
-            "tier": "C",
-            "bestScore": round(best_sc, 3),
-            "matchId": best[0]["id"],
-            "matchFile": best[0]["file"],
-            "matchName": best[0]["name"],
-            "candidates": [
-                {**m[0], "score": round(m[1], 3)} for m in matches
-            ],
-        }
+        best_drink = next(
+            (d for f, d, _t, _y in indexed if d.get("id") == best[0]["id"]),
+            None,
+        )
+        if best_drink and best_drink.get("lineup"):
+            if ecs_lineup_parent(best_drink, listing.get("name") or ""):
+                return {
+                    **base,
+                    "tier": "C",
+                    "bestScore": round(best_sc, 3),
+                    "matchId": best[0]["id"],
+                    "matchFile": best[0]["file"],
+                    "matchName": best[0]["name"],
+                    "candidates": [
+                        {**m[0], "score": round(m[1], 3)} for m in matches
+                    ],
+                }
+        else:
+            return {
+                **base,
+                "tier": "C",
+                "bestScore": round(best_sc, 3),
+                "matchId": best[0]["id"],
+                "matchFile": best[0]["file"],
+                "matchName": best[0]["name"],
+                "candidates": [
+                    {**m[0], "score": round(m[1], 3)} for m in matches
+                ],
+            }
 
     # ECS child only when we matched a real series parent — otherwise stage as new bottle (D).
     if ECS_WORDS.search(listing.get("name") or "") and matches and best_sc >= 0.5:

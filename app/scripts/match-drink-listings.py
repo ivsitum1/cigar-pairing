@@ -201,6 +201,9 @@ def shop_url_plausible(shop: str | None, url: str | None) -> bool:
         "humidor": "humidor.hr",
         "allez": "allez.hr",
         "ecuga": "ecuga.com",
+        "vivat": "vivat-finavina.hr",
+        "finestvari": "finestvari.hr",
+        "drinx": "drinx.hr",
     }
     h = hosts.get((shop or "").lower())
     return bool(h and h in (url or "").lower())
@@ -363,6 +366,10 @@ def meaningful_years(name: str) -> set[str]:
     """Ages (5–99) and vintage years. Volumes must already be stripped."""
     s = strip_volume(norm(name))
     ages = set()
+    for n in re.findall(r"\b(\d{1,2})\s*ans\b", s):
+        v = int(n)
+        if 5 <= v <= 99:
+            ages.add(n.lstrip("0") or n)
     for n in re.findall(r"\b(\d{1,2})\b", s):
         v = int(n)
         if n in VOLUME_NUMS:
@@ -371,6 +378,29 @@ def meaningful_years(name: str) -> set[str]:
             ages.add(n.lstrip("0") or n)
     years = set(re.findall(r"\b((?:17|18|19|20)\d{2})\b", s))
     return ages | years
+
+
+def lineup_child_name_ok(drink: dict, listing_name: str) -> bool:
+    """False when a shop title is a distinct child SKU for a lineup/series parent."""
+    lineup = drink.get("lineup")
+    if not lineup:
+        return True
+    low = (listing_name or "").lower()
+    for item in lineup:
+        if not isinstance(item, str):
+            continue
+        token = item.lower().strip()
+        if len(token) >= 4 and token in low:
+            return True
+    # ECS / single-cask naming without a lineup token → do not merge onto parent.
+    if re.search(
+        r"\b(?:convocation|equidem|absolutio|fidelitas|indomitas|raconteur|supernum|"
+        r"exceptional\s+cask|selection\s+mark|single\s+cask|cask\s+strength|ecs|"
+        r"mark\s+[ivxlc]{2,})\b",
+        low,
+    ):
+        return False
+    return True
 
 
 def listing_extras_ok(listing_toks: set[str], drink_toks: set[str]) -> bool:
@@ -483,6 +513,8 @@ def main() -> None:
             if not years_compatible(it_years, dy):
                 continue
             if not listing_extras_ok(it_toks, dt):
+                continue
+            if not lineup_child_name_ok(d, name):
                 continue
             sc = score(it_toks, dt)
             if sc > best_sc:

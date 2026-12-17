@@ -40,6 +40,8 @@ SHOP_META = {
     "humidor": {"label": "humidor.hr", "host": "humidor.hr"},
     "ecuga": {"label": "ecuga.com", "host": "ecuga.com"},
     "vivat": {"label": "vivat-finavina.hr", "host": "vivat-finavina.hr"},
+    "finestvari": {"label": "finestvari.hr", "host": "finestvari.hr"},
+    "drinx": {"label": "drinx.hr", "host": "drinx.hr"},
     "coolitura": {"label": "Cooltura", "host": None},  # no catalog
 }
 
@@ -482,8 +484,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument(
         "--shops",
-        default="allez,ecuga,tipsy,cugaklik,miva,roto,humidor,vivat",
-        help="Comma list: allez,ecuga,tipsy,cugaklik,miva,roto,humidor,vivat,coolitura",
+        default="allez,ecuga,tipsy,cugaklik,miva,roto,humidor,vivat,finestvari,drinx",
+        help="Comma list: allez,ecuga,tipsy,cugaklik,miva,roto,humidor,vivat,finestvari,drinx,coolitura",
     )
     ap.add_argument(
         "--merge",

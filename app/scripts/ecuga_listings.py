@@ -195,6 +195,7 @@ def _scrape_path(page, url: str, category: str, seen: set[str]) -> list[dict]:
                 body = next_page_payload(post, products)
                 if body is None:
                     break
+                before_replay = len(path_seen)
                 resp = page.request.post(
                     gql_url, data=body, headers={"Content-Type": "application/json"}
                 )
@@ -204,6 +205,8 @@ def _scrape_path(page, url: str, category: str, seen: set[str]) -> list[dict]:
                 if nxt is None:
                     break
                 items.extend(items_from_products(nxt, category, seen, path_seen))
+                if len(path_seen) == before_replay:
+                    break
                 products, post = nxt, body
         seen.update(path_seen)
         return items
