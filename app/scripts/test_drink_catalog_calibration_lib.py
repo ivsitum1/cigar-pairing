@@ -5,9 +5,12 @@ from __future__ import annotations
 import unittest
 
 from drink_catalog_calibration_lib import (
+    WHISKY_HEURISTIC_CAP,
     brandy_catalog_score,
     damp_brandy_style_offset,
+    damp_whisky_style_offset,
     rum_community_catalog_score,
+    whisky_catalog_score,
 )
 
 
@@ -53,6 +56,39 @@ class RumCalibrationTests(unittest.TestCase):
         blended, tier = rum_community_catalog_score(8.5, 6.6, 229, "youtube-curated", 6.0)
         self.assertEqual(tier, "blended")
         self.assertGreaterEqual(blended, 7.35)
+
+
+class WhiskyCalibrationTests(unittest.TestCase):
+    def test_world_low_editorial_gets_smaller_boost_than_bourbon(self) -> None:
+        anchor = 7.5
+        off_world = 5.7 - anchor
+        off_bourbon = 6.0 - anchor
+        lift_world = -damp_whisky_style_offset(off_world, 5.6, "heuristic")
+        lift_bourbon = -damp_whisky_style_offset(off_bourbon, 7.2, "curated")
+        self.assertLessEqual(lift_world, 0.12)
+        self.assertGreater(lift_bourbon, lift_world)
+
+    def test_heuristic_cap_without_external(self) -> None:
+        score = whisky_catalog_score(
+            8.2,
+            8.0,
+            0.0,
+            "heuristic",
+            anchor_median=7.5,
+            ext_rating=None,
+        )
+        self.assertLessEqual(score, WHISKY_HEURISTIC_CAP)
+
+    def test_curated_speyside_near_editorial(self) -> None:
+        score = whisky_catalog_score(
+            8.5,
+            8.5,
+            0.0,
+            "curated",
+            anchor_median=7.5,
+            ext_rating=None,
+        )
+        self.assertEqual(score, 8.5)
 
 
 if __name__ == "__main__":

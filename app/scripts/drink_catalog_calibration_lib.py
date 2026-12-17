@@ -11,6 +11,12 @@ BRANDY_STYLE_ANCHOR = "cognac-xo"
 BRANDY_CATALOG_CEILING = 9.35
 BRANDY_CURATED_MAX_ABOVE_EDITORIAL = 0.2
 
+WHISKY_STYLE_ANCHOR = "speyside-sherry"
+WHISKY_CATALOG_CEILING = 9.25
+WHISKY_CURATED_MAX_ABOVE_EDITORIAL = 0.25
+WHISKY_HEURISTIC_CAP = 7.8
+WHISKY_LOW_EDITORIAL_BOOST_CAP = 0.12  # world / low editorial styles
+
 COMMUNITY_M = 20
 COMMUNITY_M_CURATED = 28
 COMMUNITY_FLOOR_BELOW_CURATED = 1.15
@@ -76,9 +82,36 @@ def rum_community_catalog_score(
     return blended, "blended"
 
 
-def whisky_catalog_score(editorial: float) -> float:
-    """Whisky: no RumRatings layer yet — catalog sort tracks frozen editorial."""
-    return round(float(editorial), 2)
+def damp_whisky_style_offset(offset: float, editorial: float, tier: str) -> float:
+    """Damped cross-style shift; limit upward boost for low editorial / world styles."""
+    damped = damp_brandy_style_offset(offset, editorial, tier)
+    if offset < 0 and float(editorial) < 6.75:
+        # Style below anchor would inflate cheap world blends — cap lift.
+        damped = max(damped, -WHISKY_LOW_EDITORIAL_BOOST_CAP)
+    return damped
+
+
+def whisky_catalog_score(
+    cat_q: float,
+    editorial: float,
+    style_offset: float,
+    tier: str,
+    *,
+    anchor_median: float,
+    ext_rating: float | None,
+) -> float:
+    damped = damp_whisky_style_offset(style_offset, editorial, tier)
+    calibrated = float(cat_q) - damped
+    if tier in ("curated", "blended", "youtube-curated"):
+        calibrated = min(calibrated, float(editorial) + WHISKY_CURATED_MAX_ABOVE_EDITORIAL)
+    calibrated = min(calibrated, WHISKY_CATALOG_CEILING)
+    if tier == "heuristic" and ext_rating is None:
+        calibrated = min(calibrated, WHISKY_HEURISTIC_CAP)
+    return round(calibrated, 2)
+
+
+# Whisky community blend uses the same curated/youtube floors as rum.
+whisky_community_catalog_score = rum_community_catalog_score
 
 
 def style_medians_from_drinks(
