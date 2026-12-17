@@ -8,6 +8,7 @@ import importlib.util
 import pathlib
 
 from drink_catalog_calibration_lib import (
+    BRANDY_HEURISTIC_CAP,
     WHISKY_HEURISTIC_CAP,
     brandy_catalog_score,
     damp_brandy_style_offset,
@@ -54,6 +55,32 @@ class BrandyCalibrationTests(unittest.TestCase):
             ext_rating=None,
         )
         self.assertLessEqual(score, 8.2)
+
+    def test_vinjak_heuristic_low_editorial_not_inflated(self) -> None:
+        offset = -2.85  # vinjak median vs cognac-xo anchor (catalog snapshot)
+        damped = damp_brandy_style_offset(offset, 6.0, "heuristic")
+        self.assertGreaterEqual(damped, -0.12)
+        score = brandy_catalog_score(
+            6.0,
+            6.0,
+            offset,
+            "heuristic",
+            anchor_median=8.35,
+            ext_rating=None,
+        )
+        self.assertLessEqual(score, BRANDY_HEURISTIC_CAP)
+        self.assertLess(score, 7.0)
+
+    def test_brandy_heuristic_cap(self) -> None:
+        score = brandy_catalog_score(
+            8.5,
+            8.0,
+            0.0,
+            "heuristic",
+            anchor_median=8.0,
+            ext_rating=None,
+        )
+        self.assertLessEqual(score, BRANDY_HEURISTIC_CAP)
 
 
 class RumCalibrationTests(unittest.TestCase):
