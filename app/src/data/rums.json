@@ -6637,7 +6637,7 @@
       "en": "Doorly's 5 YO — Barbados, 5 godina: citrus, hrast i voće, lighter body. Neat or a drop of water."
     },
     "profileEstimated": false,
-    "catalogQualityScore": 6.84,
+    "catalogQualityScore": 6.85,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,
@@ -6690,7 +6690,7 @@
       "en": "Doorly's 8 YO holds citrus, hrast i suho voće without peated noise — Barbados, medium body."
     },
     "profileEstimated": false,
-    "catalogQualityScore": 7.55,
+    "catalogQualityScore": 7.57,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,
@@ -7980,13 +7980,67 @@
     "profileEstimated": false,
     "inStock": true,
     "stockFetchedAt": "2026-08-18",
-    "catalogQualityScore": 8.49,
+    "catalogQualityScore": 8.51,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,
     "qualityScoreEditorial": 9.0,
     "externalRating": 8.5,
     "reviewCount": 70
+  },
+  {
+    "id": "rum-foursquare-mark-xxiv-12-ecs",
+    "category": "rum",
+    "name": "Foursquare Mark XXIV 12 YO Exceptional Cask Selection 2011 60%",
+    "style": "barbados",
+    "region": "Barbados",
+    "body": 4,
+    "sweetness": 1,
+    "flavorTags": [
+      "hrast",
+      "orasasti",
+      "suho-voce",
+      "overproof"
+    ],
+    "additiveStatus": "clean",
+    "additiveDetail": {
+      "hr": "Čist",
+      "en": "Clean"
+    },
+    "additiveSource": "Dekl. (R.Seale)",
+    "qualityScore": 9.3,
+    "priceEUR": {
+      "min": 163.3,
+      "max": 163.3
+    },
+    "shopHR": "allez.hr",
+    "status": "META",
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 3,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Čisto / kap vode"
+    },
+    "cigarHint": {
+      "hr": "Punije tijelo Mark XXIV (ECS) traži maduro ili Habano — hrast, overproof i suho voće kao most.",
+      "en": "With Mark XXIV (ECS) lean maduro or Habano — oak, overproof and dried fruit as the bridge."
+    },
+    "priceUrl": null,
+    "notes": {
+      "hr": "Foursquare Mark XXIV (ECS 2011) — Barbados single blended, 12 godina, 60%: hrast, orašasti ton i suho voće, punije tijelo. Čisto ili kap vode.",
+      "en": "Foursquare Mark XXIV (ECS 2011) — Barbados single blended, 12 years, 60%: oak, nuts and dried fruit, fuller body. Neat or a drop of water."
+    },
+    "profileEstimated": false,
+    "qualityScoreEditorial": 9.3,
+    "catalogQualityScore": 9.12,
+    "qualitySource": "blended",
+    "qualityUpdatedAt": "2026-12-13",
+    "sourceNote": null,
+    "externalRating": 9.0,
+    "reviewCount": 31
   },
   {
     "id": "rum-foursquare-ecs-detente-2005",
@@ -8051,6 +8105,7 @@
       "Mandamus",
       "Penultimus",
       "Epilogue",
+      "Mark XXIV",
       "Vintage bottlings: 1998, 2004, 2005, 2007, 2008, 2010"
     ],
     "profileEstimated": false,
@@ -8107,7 +8162,7 @@
     },
     "profileEstimated": false,
     "priceUnreliable": true,
-    "catalogQualityScore": 8.69,
+    "catalogQualityScore": 8.72,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,
@@ -8217,7 +8272,7 @@
       "en": "Foursquare Spiced Rum is a more flavoured style: karamela, vanilija i začini. Flavoured/spiced — sugar and flavourings; colour often adjusted"
     },
     "profileEstimated": false,
-    "catalogQualityScore": 6.93,
+    "catalogQualityScore": 6.94,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,
@@ -11221,7 +11276,7 @@
     },
     "inStock": true,
     "stockFetchedAt": "2026-08-18",
-    "catalogQualityScore": 8.05,
+    "catalogQualityScore": 8.06,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,
@@ -14629,7 +14684,7 @@
     },
     "profileEstimated": false,
     "priceUnreliable": true,
-    "catalogQualityScore": 8.65,
+    "catalogQualityScore": 8.67,
     "qualitySource": "blended",
     "qualityUpdatedAt": "2026-12-13",
     "sourceNote": null,

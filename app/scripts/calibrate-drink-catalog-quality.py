@@ -56,15 +56,14 @@ def detect_base_tier(d: dict, youtube_ids: set[str], neutral_q: set[str]) -> str
     return "curated"
 
 
-def community_match(drink: dict, community: list[dict]) -> dict | None:
-    from rumratings_shared import best_match  # noqa: WPS433
+def community_match(
+    drink: dict,
+    community: list[dict],
+    aliases: dict[str, str] | None,
+) -> dict | None:
+    from rumratings_shared import community_match_for_catalog  # noqa: WPS433
 
-    hit, score = best_match(drink["name"], community, floor=0.7)
-    if not hit or (hit.get("votes") or 0) < 25:
-        return None
-    if score < 0.72:
-        return None
-    return hit
+    return community_match_for_catalog(drink, community, aliases=aliases)
 
 
 def editorial_score(d: dict) -> float | None:
@@ -107,6 +106,7 @@ def apply_calibration(
     score_fixes = rules.get("scoreFixes") or {}
     url_fixes = rules.get("urlFixes") or {}
     series = set(rules.get("seriesOverview") or [])
+    rr_aliases: dict[str, str] = dict(rules.get("rumratingsAliases") or {})
 
     style_priors = style_medians(drinks, youtube_ids, neutral_q)
     anchor_median = style_priors.get(BRANDY_STYLE_ANCHOR)
@@ -152,7 +152,7 @@ def apply_calibration(
         tier = base_tier
         catalog_q = editorial
         if category == "rum" and community:
-            hit = community_match(d, community)
+            hit = community_match(d, community, rr_aliases)
             if hit:
                 ext_rating = float(hit["rating"])
                 votes = int(hit.get("votes") or 0)
@@ -189,14 +189,14 @@ def apply_calibration(
             style_med = style_priors.get(d.get("style") or "other", anchor_median)
             offset = style_med - anchor_median
             calibrated = round(float(cat_q) - offset, 2)
-            if tier == "heuristic":
+            if tier == "heuristic" and ext_rating is None:
                 calibrated = min(calibrated, anchor_median + 0.8)
             if d.get("catalogQualityScore") != calibrated:
                 d["catalogQualityScore"] = calibrated
                 changed = True
         elif category == "rum" and cat_q is not None:
             calibrated = float(cat_q)
-            if tier == "heuristic":
+            if tier == "heuristic" and ext_rating is None:
                 calibrated = min(calibrated, 7.8)
             if d.get("catalogQualityScore") != calibrated:
                 d["catalogQualityScore"] = calibrated

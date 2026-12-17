@@ -2,14 +2,33 @@ import type { Drink } from "../types";
 
 const HEURISTIC_SOURCE = /drinx ingest heuristika|heuristika — nije lab|procjena \(nije lab/i;
 
+const TRUSTED_COMMUNITY_VOTES = 25;
+
+/** RumRatings (or blended community tier) with enough votes — not a bare price heuristic. */
+export function hasTrustedExternalRating(d: Drink): boolean {
+  if (d.qualitySource === "community" || d.qualitySource === "blended") {
+    return true;
+  }
+  const votes = d.reviewCount ?? 0;
+  if (d.externalRating != null && votes >= TRUSTED_COMMUNITY_VOTES) {
+    return true;
+  }
+  return false;
+}
+
 export function isHeuristicQualitySource(d: Drink): boolean {
-  if (d.qualitySource) return d.qualitySource === "heuristic";
+  if (d.qualitySource && d.qualitySource !== "heuristic") {
+    return false;
+  }
+  if (hasTrustedExternalRating(d)) {
+    return false;
+  }
   const src = (d.additiveSource ?? "").trim();
   if (HEURISTIC_SOURCE.test(src)) return true;
   if (d.profileEstimated && !/excel master|systembolaget|fat rum pirate|alko lab/i.test(src)) {
     return true;
   }
-  return false;
+  return d.qualitySource === "heuristic";
 }
 
 export function qualityConfidenceRank(d: Drink): number {

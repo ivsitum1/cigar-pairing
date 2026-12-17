@@ -2,6 +2,9 @@
   "_comment": "Ručne korekcije kataloga (URL, aliasi, serije) — zero fabrication. Pokreće calibrate-drink-catalog-quality.py.",
   "qualityUpdatedAt": "2026-12-13",
   "seriesOverview": ["rum-foursquare-ecs-detente-2005"],
+  "rumratingsAliases": {
+    "rum-foursquare-mark-xxiv-12-ecs": "https://rumratings.com/rum/16902-foursquare-2011-single-blended-ecs-mark-xxiv-12-year"
+  },
   "scoreFixes": {
     "br-hennessy-xxo": 8.9,
     "br-hennessy-v-s-o-p": 7.8,

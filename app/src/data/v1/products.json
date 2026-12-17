@@ -455,7 +455,7 @@
     ],
     "id": "br-boulard-calvados-pays-d-039-auge-xo-40-vol-0-7l-u-poklon-kutiji",
     "kind": "brandy",
-    "line": "Boulard Calvados Pays d&#039;Auge XO 40% Vol. 0,7l u poklon kutiji",
+    "line": "Boulard Calvados Pays d'Auge XO 40% Vol. 0,7l u poklon kutiji",
     "profileSource": "curated",
     "strength": null,
     "sweetness": 3
@@ -545,7 +545,7 @@
     "sweetness": 3
   },
   {
-    "body": 3,
+    "body": 2,
     "brand": "cognac-vs",
     "country": "Francuska",
     "description": {
@@ -607,7 +607,7 @@
     "sweetness": 3
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -902,8 +902,8 @@
     "sweetness": 2
   },
   {
-    "body": 2,
-    "brand": "cognac-vs",
+    "body": 3,
+    "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
       "en": "Drinx catalogue orientation — Courvoisier V.S.O.P.. Pairing profile, not a lab reading.",
@@ -923,7 +923,7 @@
     "sweetness": 2
   },
   {
-    "body": 3,
+    "body": 2,
     "brand": "cognac-vs",
     "country": "Francuska",
     "description": {
@@ -965,8 +965,8 @@
     "sweetness": 2
   },
   {
-    "body": 2,
-    "brand": "cognac-vs",
+    "body": 4,
+    "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
       "en": "Drinx catalogue orientation — Courvoisier X.O.. Pairing profile, not a lab reading.",
@@ -986,7 +986,7 @@
     "sweetness": 2
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -1002,6 +1002,28 @@
     "id": "br-courvoisier-xo",
     "kind": "brandy",
     "line": "Courvoisier XO",
+    "profileSource": "curated",
+    "strength": null,
+    "sweetness": 3
+  },
+  {
+    "body": 4,
+    "brand": "armagnac",
+    "country": "Francuska",
+    "description": {
+      "en": "Grand Assemblage 40 ans — top of the Darroze line, prune and dried fruit, a serious cigar companion.",
+      "hr": "Grand Assemblage 40 ans — vrhunac Darroze linije, prune i suho voće, ozbiljna boca uz puniju cigaru.",
+      "reviewedAt": null
+    },
+    "flavorTags": [
+      "prune",
+      "suho-voce",
+      "hrast",
+      "zacini"
+    ],
+    "id": "br-darroze-grand-assemblage-40-ans",
+    "kind": "brandy",
+    "line": "Darroze Grand Assemblage 40 ans Bas-Armagnac",
     "profileSource": "curated",
     "strength": null,
     "sweetness": 3
@@ -1091,7 +1113,7 @@
     "sweetness": 2
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -1112,7 +1134,7 @@
     "sweetness": 2
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -1259,7 +1281,7 @@
     "sweetness": 2
   },
   {
-    "body": 4,
+    "body": 3,
     "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
@@ -1280,7 +1302,7 @@
     "sweetness": 2
   },
   {
-    "body": 4,
+    "body": 3,
     "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
@@ -1489,7 +1511,7 @@
     "sweetness": 2
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -1679,8 +1701,8 @@
     "sweetness": 4
   },
   {
-    "body": 2,
-    "brand": "cognac-vs",
+    "body": 3,
+    "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
       "en": "Drinx catalogue orientation — Hennessy V.S.O.P. Pairing profile, not a lab reading.",
@@ -1784,7 +1806,7 @@
     "sweetness": 3
   },
   {
-    "body": 5,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -1799,7 +1821,7 @@
     ],
     "id": "br-hennessy-x-x-o-cognac-hors-d-039-age-40-vol-1l-u-poklon-kutiji",
     "kind": "brandy",
-    "line": "Hennessy X.X.O Cognac Hors D&#039;Âge 40% Vol. 1l u poklon kutiji",
+    "line": "Hennessy X.X.O Cognac Hors D'Âge 40% Vol. 1l u poklon kutiji",
     "profileSource": "curated",
     "strength": null,
     "sweetness": 3
@@ -1871,7 +1893,7 @@
     "sweetness": 3
   },
   {
-    "body": 5,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -1892,7 +1914,7 @@
     "sweetness": 3
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -2040,8 +2062,8 @@
     "sweetness": 3
   },
   {
-    "body": 2,
-    "brand": "cognac-vs",
+    "body": 3,
+    "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
       "en": "Drinx catalogue orientation — Leyrat V.S.O.P. Reserve. Pairing profile, not a lab reading.",
@@ -2145,7 +2167,7 @@
     "sweetness": 2
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -2690,8 +2712,8 @@
     "sweetness": 3
   },
   {
-    "body": 2,
-    "brand": "cognac-vs",
+    "body": 3,
+    "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
       "en": "Drinx catalogue orientation — Remy Martin 1738 ACCORD ROYAL. Pairing profile, not a lab reading.",
@@ -2753,8 +2775,8 @@
     "sweetness": 4
   },
   {
-    "body": 2,
-    "brand": "cognac-vs",
+    "body": 3,
+    "brand": "cognac-vsop",
     "country": "Francuska",
     "description": {
       "en": "Drinx catalogue orientation — Remy Martin V.S.O.P.. Pairing profile, not a lab reading.",
@@ -2817,7 +2839,7 @@
     "sweetness": 3
   },
   {
-    "body": 3,
+    "body": 4,
     "brand": "cognac-xo",
     "country": "Francuska",
     "description": {
@@ -90849,6 +90871,28 @@
     "id": "rum-foursquare-ecs-detente-2005",
     "kind": "rum",
     "line": "Foursquare ECS (Exceptional Cask Selection)",
+    "profileSource": "curated",
+    "strength": null,
+    "sweetness": 1
+  },
+  {
+    "body": 4,
+    "brand": "barbados",
+    "country": "Barbados",
+    "description": {
+      "en": "Foursquare Mark XXIV (ECS 2011) — Barbados single blended, 12 years, 60%: oak, nuts and dried fruit, fuller body. Neat or a drop of water.",
+      "hr": "Foursquare Mark XXIV (ECS 2011) — Barbados single blended, 12 godina, 60%: hrast, orašasti ton i suho voće, punije tijelo. Čisto ili kap vode.",
+      "reviewedAt": null
+    },
+    "flavorTags": [
+      "hrast",
+      "orasasti",
+      "suho-voce",
+      "overproof"
+    ],
+    "id": "rum-foursquare-mark-xxiv-12-ecs",
+    "kind": "rum",
+    "line": "Foursquare Mark XXIV 12 YO Exceptional Cask Selection 2011 60%",
     "profileSource": "curated",
     "strength": null,
     "sweetness": 1

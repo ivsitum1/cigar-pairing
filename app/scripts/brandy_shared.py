@@ -109,7 +109,7 @@ AGE_TIER_RE = [
     (r"\bxxo\b|\bxo\b|extra old|hors d|paradis|louis xiii", "xo"),
     (r"vsop|v\.s\.o\.p|1738|reserve", "vsop"),
     (r"\bvs\b|v\.s\.|three star|3 star", "vs"),
-    (r"\b(\d{1,2})\s*(?:yo|years?|jears?|god)\b", "age"),
+    (r"\b(\d{1,2})\s*(?:yo|years?|jears?|god|ans)\b", "age"),
 ]
 
 
@@ -169,7 +169,7 @@ def detect_age_tier(name: str) -> str:
             if tier == "age":
                 return "nas"
             return tier
-    if re.search(r"\b\d{1,2}\s*(?:yo|years?|jears?)\b", low, re.I):
+    if re.search(r"\b\d{1,2}\s*(?:yo|years?|jears?|ans)\b", low, re.I):
         return "nas"
     return "unknown"
 

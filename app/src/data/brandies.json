@@ -1409,6 +1409,61 @@
     "qualityScoreEditorial": 8.0
   },
   {
+    "id": "br-darroze-grand-assemblage-40-ans",
+    "category": "brandy",
+    "name": "Darroze Grand Assemblage 40 ans Bas-Armagnac",
+    "style": "armagnac",
+    "region": "Bas-Armagnac, Francuska",
+    "country": "Francuska",
+    "abv": 43,
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "prune",
+      "suho-voce",
+      "hrast",
+      "zacini"
+    ],
+    "additiveStatus": "clean",
+    "additiveDetail": {
+      "hr": "Bez poznatih dodataka",
+      "en": "No known additives"
+    },
+    "additiveSource": "Excel MASTER",
+    "qualityScore": 9,
+    "priceEUR": {
+      "min": 158,
+      "max": 158
+    },
+    "priceApprox": false,
+    "shopHR": "Vivat",
+    "status": "META",
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Darroze 40 ans — dubok armagnac uz zrele maduro ili Habano; gutljaj neka bude sporiji.",
+      "en": "Darroze 40 ans — deep armagnac with mature maduro or Habano; let sips stay unhurried."
+    },
+    "priceUrl": null,
+    "notes": {
+      "hr": "Grand Assemblage 40 ans — vrhunac Darroze linije, prune i suho voće, ozbiljna boca uz puniju cigaru.",
+      "en": "Grand Assemblage 40 ans — top of the Darroze line, prune and dried fruit, a serious cigar companion."
+    },
+    "profileEstimated": false,
+    "qualityScoreEditorial": 9,
+    "catalogQualityScore": 9.85,
+    "qualitySource": "curated",
+    "qualityUpdatedAt": "2026-12-13",
+    "sourceNote": null
+  },
+  {
     "id": "br-delord-15-ans-bas-armagnac",
     "category": "brandy",
     "name": "Delord 15 Ans Bas-Armagnac",
