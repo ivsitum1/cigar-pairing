@@ -10,6 +10,8 @@ import statistics
 BRANDY_STYLE_ANCHOR = "cognac-xo"
 BRANDY_CATALOG_CEILING = 9.35
 BRANDY_CURATED_MAX_ABOVE_EDITORIAL = 0.2
+BRANDY_HEURISTIC_CAP = 7.8
+BRANDY_LOW_EDITORIAL_BOOST_CAP = 0.12
 
 WHISKY_STYLE_ANCHOR = "speyside-sherry"
 WHISKY_CATALOG_CEILING = 9.25
@@ -33,7 +35,11 @@ def damp_brandy_style_offset(offset: float, editorial: float, tier: str) -> floa
     damp = min(1.0, headroom / 2.5)
     if tier in ("curated", "blended", "youtube-curated"):
         damp *= 0.35
-    return offset * damp
+    damped = offset * damp
+    if offset < 0 and float(editorial) < 6.75:
+        # Cheap styles (vinjak, cognac-vs) must not lift bare heuristics past peers.
+        damped = max(damped, -BRANDY_LOW_EDITORIAL_BOOST_CAP)
+    return damped
 
 
 def brandy_catalog_score(
@@ -52,7 +58,7 @@ def brandy_catalog_score(
         calibrated = min(calibrated, float(editorial) + BRANDY_CURATED_MAX_ABOVE_EDITORIAL)
     calibrated = min(calibrated, BRANDY_CATALOG_CEILING)
     if tier == "heuristic" and ext_rating is None:
-        calibrated = min(calibrated, float(anchor_median) + 0.8)
+        calibrated = min(calibrated, BRANDY_HEURISTIC_CAP)
     return round(calibrated, 2)
 
 

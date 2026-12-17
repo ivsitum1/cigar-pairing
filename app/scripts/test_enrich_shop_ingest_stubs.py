@@ -56,6 +56,28 @@ class EnrichStub(unittest.TestCase):
         self.assertTrue(out.get("pairable"))
         self.assertTrue(out.get("cigarHint", {}).get("hr"))
 
+    def test_brandy_french_ans_raises_quality_score(self) -> None:
+        enr = _load("enrich_shop", "enrich-shop-ingest-stubs.py")
+        cases = [
+            ("Darroze Grand Assemblage 12 ans", 70.0),
+            ("Darroze Grand Assemblage 20 ans", 95.0),
+            ("Darroze Grand Assemblage 30 ans", 117.0),
+        ]
+        scores = []
+        for name, price in cases:
+            stub = {
+                "id": "br-darroze-test",
+                "category": "brandy",
+                "name": name,
+                "priceEUR": {"min": price, "max": price},
+                "pairable": False,
+                "shopIngest": True,
+            }
+            out = enr.enrich_stub_fields("brandy", stub)
+            scores.append(float(out["qualityScore"]))
+        self.assertLess(scores[0], scores[1])
+        self.assertLess(scores[1], scores[2])
+
 
 if __name__ == "__main__":
     unittest.main()

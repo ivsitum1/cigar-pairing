@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 
-from brandy_shared import detect_age_tier, detect_style_region
+from brandy_shared import detect_age_tier, detect_style_region, estimate_quality, extract_age
 
 
 class DetectStyleRegionTests(unittest.TestCase):
@@ -69,6 +69,22 @@ class DetectAgeTierTests(unittest.TestCase):
             "Baron de Sigognac 20 ans",
         ):
             self.assertEqual(detect_age_tier(name), "nas", msg=name)
+
+    def test_extract_age_french_ans_and_singular_an(self) -> None:
+        self.assertEqual(extract_age("Darroze Grand Assemblage 12 ans"), 12)
+        self.assertEqual(extract_age("Sample 1 an brandy"), 1)
+        self.assertEqual(extract_age("Darroze Les Grands Assemblages 8"), 8)
+
+    def test_darroze_assemblage_estimates_scale_with_age(self) -> None:
+        scores = []
+        for years, price in ((12, 70.0), (20, 95.0), (30, 117.0)):
+            name = f"Darroze Grand Assemblage {years} ans"
+            tier = detect_age_tier(name)
+            q = estimate_quality(name, price, "armagnac", "armagnac", tier, None)
+            scores.append(q)
+        self.assertLess(scores[0], scores[1])
+        self.assertLess(scores[1], scores[2])
+        self.assertLessEqual(max(scores), 7.8)
 
 
 if __name__ == "__main__":
