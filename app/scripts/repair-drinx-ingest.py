@@ -103,66 +103,15 @@ def ensure_notes(d: dict, name: str) -> None:
 
 
 def whisky_country(style: str, region: str) -> str:
-    r = region or ""
-    s = style or ""
-    if "Irska" in r or s.startswith("irish"):
-        return "Irska"
-    if "SAD" in r or s in ("bourbon", "rye", "tennessee"):
-        return "SAD"
-    if "Japan" in r or s == "japanese":
-        return "Japan"
-    if s == "canadian" or "Kanada" in r or "Canada" in r:
-        return "Kanada"
-    if (
-        "Škotska" in r
-        or "Skotska" in r
-        or s.startswith("speyside")
-        or s
-        in (
-            "highland",
-            "islay-peated",
-            "island",
-            "campbeltown",
-            "lowland",
-            "blended-scotch",
-        )
-    ):
-        return "Škotska"
-    if "Tajvan" in r or "Taiwan" in r:
-        return "Tajvan"
-    if "Indija" in r or "India" in r:
-        return "Indija"
-    if "Austral" in r:
-        return "Australija"
-    return "World"
+    import whisky_shared as ws
+
+    return ws.whisky_origin_country(style, region)
 
 
 def normalize_whisky_region(style: str, region: str) -> str:
-    """Map heuristic Scotch labels to keys scotchRegionOf understands."""
-    r = region or ""
-    if r in (
-        "Peated, Škotska",
-        "Sherry cask, Škotska",
-        "Blended, Škotska",
-        "Škotska (blended malt)",
-    ):
-        if style == "islay-peated" or r.startswith("Peated"):
-            return "Islay, Škotska"
-        if style == "speyside-sherry" or "Sherry" in r:
-            return "Speyside, Škotska"
-        if style.startswith("speyside"):
-            return "Speyside, Škotska"
-        if style == "highland":
-            return "Highland, Škotska"
-        if style == "campbeltown":
-            return "Campbeltown, Škotska"
-        if style == "lowland":
-            return "Lowland, Škotska"
-        if style == "island":
-            return "Orkney, Škotska"
-        # blends / blended malt — intentionally regionless
-        return "Škotska (blend)"
-    return r
+    import whisky_shared as ws
+
+    return ws.normalize_scotch_region(style, region)
 
 
 def fix_leading_age_name(name: str) -> str:

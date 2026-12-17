@@ -179,6 +179,7 @@ def enrich_whisky(drink: dict) -> dict[str, Any]:
     name = drink.get("name") or ""
     price = _price_min(drink)
     style, region, body, sweet, tags = ws.detect_style_region(name)
+    region = ws.normalize_scotch_region(style, region)
     expr = ws.detect_expression_type(name)
     abv = ws.extract_abv(name)
     quality = ws.estimate_quality(name, price, style, expr, abv)
@@ -190,6 +191,7 @@ def enrich_whisky(drink: dict) -> dict[str, Any]:
     patch: dict[str, Any] = {
         "style": style,
         "region": region,
+        "country": ws.whisky_origin_country(style, region),
         "body": body,
         "sweetness": sweet,
         "flavorTags": tags,

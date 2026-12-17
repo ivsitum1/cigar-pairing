@@ -130,8 +130,7 @@ def short_name(name: str) -> str:
     n = re.sub(r"\s+u poklon.*$", "", name, flags=re.I).strip()
     n = re.sub(r"\s+\d+[.,]?\d*\s*%.*$", "", n).strip()
     # avoid English common noun leaking into HR sentences from product lines
-    n = re.sub(r"\bCigar\b", "linija za sparivanje", n)
-    n = re.sub(r"\bcigar\b", "linija za sparivanje", n)
+    n = re.sub(r"\bcigar\b", "linija za sparivanje", n, flags=re.I)
     if len(n) > 70:
         n = n[:67].rstrip() + "…"
     return n or name
