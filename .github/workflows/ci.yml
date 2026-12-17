@@ -64,6 +64,8 @@ jobs:
           python scripts/test_gift_spirits_catalog.py
           python scripts/calibrate-drink-catalog-quality.py --check
           python scripts/test_drink_catalog_quality.py
+          python scripts/test_drink_catalog_calibration_lib.py
+          python scripts/test_shop_scan_coverage.py
       - name: Shop stock ping helpers (parse + catalog apply)
         working-directory: app
         run: |

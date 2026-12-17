@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Provenance + Bayesian calibration for rum/brandy catalog quality scores.
+"""Provenance + Bayesian calibration for rum/brandy/whisky catalog quality scores.
 
 Reads optional scripts/output/rumratings_raw.json (never fabricates community data).
 Honours scripts/data/youtube/rum_enrichments.json as youtube-curated tier.
@@ -17,34 +17,32 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from drink_catalog_calibration_lib import (
+    BRANDY_STYLE_ANCHOR,
+    brandy_catalog_score,
+    rum_community_catalog_score,
+    style_medians_from_drinks,
+    whisky_catalog_score,
+)
+
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "src" / "data"
 RULES = HERE / "data" / "drink_catalog_quality_rules.json"
 ENRICH = HERE / "data" / "youtube" / "rum_enrichments.json"
 NEUTRAL = HERE / "neutral_overrides.json"
 RAW_RR = HERE / "output" / "rumratings_raw.json"
-ALIASES = DATA / "drinkIdAliases.json"
 
-BRANDY_STYLE_ANCHOR = "cognac-xo"
-COMMUNITY_M = 20
-YOUTUBE_M = 15
-CURATED_M = 12
+RUM_HEURISTIC_CAP = 7.8
 
 
 def load_json(path: Path) -> dict | list:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def bayesian(n: float, ext: float, prior: float, m: float) -> float:
-    return round((n * ext + m * prior) / (n + m), 2)
-
-
 def detect_base_tier(d: dict, youtube_ids: set[str], neutral_q: set[str]) -> str:
     src = (d.get("additiveSource") or "").strip()
     if "Drinx ingest heuristika" in src or "Heuristika — nije lab" in (d.get("additiveDetail") or {}).get("en", ""):
         return "heuristic"
-    if d["id"] in youtube_ids and d["id"] in neutral_q:
-        return "youtube-curated"
     if d["id"] in youtube_ids:
         return "youtube-curated"
     if "Excel MASTER" in src or d["id"] in neutral_q:
@@ -74,24 +72,6 @@ def editorial_score(d: dict) -> float | None:
     return float(q) if q is not None else None
 
 
-def style_medians(
-    drinks: list[dict],
-    youtube_ids: set[str],
-    neutral_q: set[str],
-) -> dict[str, float]:
-    """Medians from editorial tiers/scores only — stable across community re-runs."""
-    buckets: dict[str, list[float]] = {}
-    for d in drinks:
-        tier = detect_base_tier(d, youtube_ids, neutral_q)
-        if tier == "heuristic":
-            continue
-        q = editorial_score(d)
-        if q is None:
-            continue
-        buckets.setdefault(d.get("style") or "other", []).append(q)
-    return {s: statistics.median(v) for s, v in buckets.items() if v}
-
-
 def apply_calibration(
     drinks: list[dict],
     *,
@@ -108,7 +88,11 @@ def apply_calibration(
     series = set(rules.get("seriesOverview") or [])
     rr_aliases: dict[str, str] = dict(rules.get("rumratingsAliases") or {})
 
-    style_priors = style_medians(drinks, youtube_ids, neutral_q)
+    style_priors = style_medians_from_drinks(
+        drinks,
+        detect_base_tier=lambda d: detect_base_tier(d, youtube_ids, neutral_q),
+        editorial_score=editorial_score,
+    )
     anchor_median = style_priors.get(BRANDY_STYLE_ANCHOR)
     if anchor_median is None and style_priors:
         anchor_median = statistics.median(style_priors.values())
@@ -132,7 +116,6 @@ def apply_calibration(
                 d["seriesOverview"] = True
                 changed = True
 
-        # Frozen urednički prior (prije RumRatings shrinkage) — idempotent na --check.
         if rid in score_fixes:
             editorial = float(score_fixes[rid])
         elif d.get("qualityScoreEditorial") is not None:
@@ -144,31 +127,26 @@ def apply_calibration(
             changed = True
 
         base_tier = detect_base_tier(d, youtube_ids, neutral_q)
-        prior = editorial
-        style_prior = style_priors.get(d.get("style") or "other", prior)
+        style_prior = style_priors.get(d.get("style") or "other", editorial)
 
         ext_rating = None
         votes = None
         tier = base_tier
         catalog_q = editorial
+
         if category == "rum" and community:
             hit = community_match(d, community, rr_aliases)
             if hit:
                 ext_rating = float(hit["rating"])
                 votes = int(hit.get("votes") or 0)
-                if base_tier == "youtube-curated":
-                    prior_blend = bayesian(1, prior, style_prior, YOUTUBE_M)
-                    blended = bayesian(votes, ext_rating, prior_blend, COMMUNITY_M)
-                    tier = "blended"
-                elif base_tier == "curated":
-                    blended = bayesian(votes, ext_rating, prior, COMMUNITY_M)
-                    tier = "blended"
-                else:
-                    blended = bayesian(votes, ext_rating, style_prior, COMMUNITY_M)
-                    tier = "community"
-                catalog_q = blended
+                catalog_q, tier = rum_community_catalog_score(
+                    editorial,
+                    ext_rating,
+                    votes,
+                    base_tier,
+                    style_prior,
+                )
 
-        # Pairing ostaje na uredničkom within-style prioru; Katalog na catalog_q.
         if d.get("qualityScore") != editorial:
             d["qualityScore"] = editorial
             changed = True
@@ -184,25 +162,35 @@ def apply_calibration(
         elif d.get("sourceNote") is not None:
             meta["sourceNote"] = None
 
-        cat_q = catalog_q
-        if category == "brandy" and cat_q is not None and anchor_median is not None:
+        if category == "brandy" and catalog_q is not None and anchor_median is not None:
             style_med = style_priors.get(d.get("style") or "other", anchor_median)
             offset = style_med - anchor_median
-            calibrated = round(float(cat_q) - offset, 2)
+            calibrated = brandy_catalog_score(
+                float(catalog_q),
+                editorial,
+                offset,
+                tier,
+                anchor_median=float(anchor_median),
+                ext_rating=ext_rating,
+            )
+        elif category == "rum" and catalog_q is not None:
+            calibrated = float(catalog_q)
             if tier == "heuristic" and ext_rating is None:
-                calibrated = min(calibrated, anchor_median + 0.8)
-            if d.get("catalogQualityScore") != calibrated:
-                d["catalogQualityScore"] = calibrated
+                calibrated = min(calibrated, RUM_HEURISTIC_CAP)
+        elif category == "whisky":
+            calibrated = whisky_catalog_score(editorial)
+            if d.get("qualitySource") != tier:
                 changed = True
-        elif category == "rum" and cat_q is not None:
-            calibrated = float(cat_q)
-            if tier == "heuristic" and ext_rating is None:
-                calibrated = min(calibrated, 7.8)
-            if d.get("catalogQualityScore") != calibrated:
-                d["catalogQualityScore"] = calibrated
-                changed = True
+        else:
+            calibrated = None
+
+        if calibrated is not None and d.get("catalogQualityScore") != calibrated:
+            d["catalogQualityScore"] = calibrated
+            changed = True
 
         for k, v in meta.items():
+            if category == "whisky" and k == "externalRating":
+                continue
             if d.get(k) != v:
                 d[k] = v
                 changed = True
@@ -234,7 +222,11 @@ def main() -> int:
 
     today = date.today().isoformat()
     changed = False
-    for fname, cat in (("rums.json", "rum"), ("brandies.json", "brandy")):
+    for fname, cat in (
+        ("rums.json", "rum"),
+        ("brandies.json", "brandy"),
+        ("whiskies.json", "whisky"),
+    ):
         path = DATA / fname
         drinks = load_json(path)
         if apply_calibration(

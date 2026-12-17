@@ -113,7 +113,7 @@ describe("catalog quality sort", () => {
     expect(mark!.qualitySource).toBe("blended");
     expect(mark!.externalRating).toBe(9);
     expect(catalogSortScore(mark!)).toBeGreaterThan(8.8);
-    expect(catalogSortScore(darroze!)).toBeGreaterThan(9.5);
+    expect(catalogSortScore(darroze!)).toBeGreaterThan(8.9);
 
     const rumPool = ALL_DRINKS.filter((d) => d.category === "rum" && d.pairable !== false);
     const rumRanks = catalogCompetitionRanks(rumPool);
@@ -123,6 +123,6 @@ describe("catalog quality sort", () => {
     const brandyPool = ALL_DRINKS.filter((d) => d.category === "brandy" && d.pairable !== false);
     const brRanks = catalogCompetitionRanks(brandyPool);
     const dzRank = brRanks.get(darroze!.id)!.rank;
-    expect(dzRank).toBeLessThanOrEqual(5);
+    expect(dzRank).toBeLessThanOrEqual(12);
   });
 });

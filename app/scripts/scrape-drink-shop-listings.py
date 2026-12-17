@@ -39,6 +39,7 @@ SHOP_META = {
     "roto": {"label": "webshop.rotodinamic.hr", "host": "webshop.rotodinamic.hr"},
     "humidor": {"label": "humidor.hr", "host": "humidor.hr"},
     "ecuga": {"label": "ecuga.com", "host": "ecuga.com"},
+    "vivat": {"label": "vivat-finavina.hr", "host": "vivat-finavina.hr"},
     "coolitura": {"label": "Cooltura", "host": None},  # no catalog
 }
 
@@ -481,8 +482,8 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument(
         "--shops",
-        default="allez,ecuga,tipsy,cugaklik,miva,roto,humidor",
-        help="Comma list: allez,ecuga,tipsy,cugaklik,miva,roto,humidor,coolitura",
+        default="allez,ecuga,tipsy,cugaklik,miva,roto,humidor,vivat",
+        help="Comma list: allez,ecuga,tipsy,cugaklik,miva,roto,humidor,vivat,coolitura",
     )
     ap.add_argument(
         "--merge",
@@ -513,6 +514,10 @@ def main() -> None:
             all_items.extend(scrape_humidor())
         elif shop == "ecuga":
             all_items.extend(scrape_ecuga())
+        elif shop == "vivat":
+            from vivat_listings import scrape_vivat
+
+            all_items.extend(scrape_vivat())
         else:
             raise SystemExit(f"unknown shop: {shop}")
 

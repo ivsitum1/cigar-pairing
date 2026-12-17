@@ -34,6 +34,7 @@ SNAPSHOT_JSON = OUT / "shop_gaps_snapshot.json"
 RAW_JSON = OUT / "drink_shop_listings_raw.json"
 LEGACY_RAW_JSON = OUT / "shop_gaps_listings_raw.json"
 STAGING_JSON = OUT / "shop_ingest_staging.json"
+DISCOVERY_JSON = OUT / "shop_discovery_queue.json"
 
 DRINK_FILES = (
     "rums.json",
@@ -55,7 +56,7 @@ SKIP_NAME_RE = re.compile(
     re.I,
 )
 
-ALL_SHOPS = ("allez", "ecuga", "tipsy", "cugaklik", "miva", "roto", "humidor")
+ALL_SHOPS = ("allez", "ecuga", "tipsy", "cugaklik", "miva", "roto", "humidor", "vivat")
 
 SHOP_LABEL = {
     "allez": "allez.hr",
@@ -65,6 +66,7 @@ SHOP_LABEL = {
     "roto": "webshop.rotodinamic.hr",
     "humidor": "humidor.hr",
     "ecuga": "ecuga.com",
+    "vivat": "vivat-finavina.hr",
 }
 
 ECS_WORDS = re.compile(
@@ -241,6 +243,9 @@ def _scrape_one(shop: str, category: str | None) -> list[dict]:
     if shop == "ecuga":
         ecuga = _load_module("ecuga_listings", HERE / "ecuga_listings.py")
         return ecuga.scrape_ecuga()
+    if shop == "vivat":
+        vivat = _load_module("vivat_listings", HERE / "vivat_listings.py")
+        return vivat.scrape_vivat()
     sdl = _load_module("scrape_drink_shop_listings", HERE / "scrape-drink-shop-listings.py")
     fn = {
         "tipsy": sdl.scrape_tipsy,
@@ -294,6 +299,67 @@ def diff_new_urls(current: list[dict], previous: dict | None) -> set[str]:
         for it in current
         if normalize_url(it.get("url")) and normalize_url(it.get("url")) not in prev_urls
     }
+
+
+def ecs_lineup_parent(best_drink: dict | None, listing_name: str) -> bool:
+    """True when the shop title names a child of a seriesOverview / lineup row."""
+    if not best_drink:
+        return False
+    if best_drink.get("seriesOverview"):
+        return True
+    low = (listing_name or "").lower()
+    for item in best_drink.get("lineup") or []:
+        if not isinstance(item, str):
+            continue
+        token = item.lower().strip()
+        if len(token) >= 4 and token in low:
+            return True
+    return False
+
+
+def write_discovery_queue(classified: list[dict], stamp: str) -> int:
+    """Premium new bottles (tier D or ambiguous ECS) for human / ingest review."""
+    rows: list[dict] = []
+    for r in classified:
+        tier = r.get("tier")
+        price = r.get("price_eur") or 0
+        if tier == "D" and (r.get("newSinceLastRun") or price >= 70):
+            rows.append(
+                {
+                    "name": r.get("name"),
+                    "url": r.get("url"),
+                    "shop": r.get("shop"),
+                    "tier": tier,
+                    "price_eur": price,
+                    "suggestedCategory": r.get("suggestedCategory"),
+                    "bestScore": r.get("bestScore"),
+                    "newSinceLastRun": r.get("newSinceLastRun"),
+                }
+            )
+        elif tier == "C" and r.get("ecsHint") and price >= 70:
+            rows.append(
+                {
+                    "name": r.get("name"),
+                    "url": r.get("url"),
+                    "shop": r.get("shop"),
+                    "tier": tier,
+                    "ecsHint": True,
+                    "matchName": r.get("matchName"),
+                    "price_eur": price,
+                    "suggestedCategory": r.get("suggestedCategory"),
+                }
+            )
+    if not rows:
+        DISCOVERY_JSON.write_text(
+            json.dumps({"updatedAt": stamp, "items": []}, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        return 0
+    DISCOVERY_JSON.write_text(
+        json.dumps({"updatedAt": stamp, "items": rows}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return len(rows)
 
 
 def classify_listing(
@@ -370,18 +436,23 @@ def classify_listing(
             ],
         }
 
-    # ECS-style names with a parent lineup → ask, do not stage as D
-    if ECS_WORDS.search(listing.get("name") or "") and matches:
-        return {
-            **base,
-            "tier": "C",
-            "bestScore": round(best_sc, 3),
-            "matchId": best[0]["id"] if best else None,
-            "matchFile": best[0]["file"] if best else None,
-            "matchName": best[0]["name"] if best else None,
-            "candidates": [{**m[0], "score": round(m[1], 3)} for m in matches],
-            "ecsHint": True,
-        }
+    # ECS child only when we matched a real series parent — otherwise stage as new bottle (D).
+    if ECS_WORDS.search(listing.get("name") or "") and matches and best_sc >= 0.5:
+        best_drink = next(
+            (d for f, d, _t, _y in indexed if d.get("id") == best[0]["id"]),
+            None,
+        )
+        if ecs_lineup_parent(best_drink, listing.get("name") or ""):
+            return {
+                **base,
+                "tier": "C",
+                "bestScore": round(best_sc, 3),
+                "matchId": best[0]["id"],
+                "matchFile": best[0]["file"],
+                "matchName": best[0]["name"],
+                "candidates": [{**m[0], "score": round(m[1], 3)} for m in matches],
+                "ecsHint": True,
+            }
 
     return {
         **base,
@@ -652,6 +723,7 @@ def main() -> None:
     staged_n = 0
     if not args.no_staging:
         staged_n = write_staging(tier_d, stamp)
+    discovery_n = write_discovery_queue(classified, stamp)
 
     report = {
         "generatedAt": stamp,
@@ -672,6 +744,7 @@ def main() -> None:
         "gapsNewSinceLastRun": sum(1 for g in gaps if g.get("newSinceLastRun")),
         "askQueueAdded": ask_added,
         "stagingWritten": staged_n,
+        "discoveryQueueWritten": discovery_n,
         "byShop": by_shop,
         "byShopNew": by_shop_new,
         "itemsA": tier_a,

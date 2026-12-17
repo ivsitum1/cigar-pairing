@@ -1,6 +1,11 @@
 {
   "_comment": "Ručne korekcije kataloga (URL, aliasi, serije) — zero fabrication. Pokreće calibrate-drink-catalog-quality.py.",
-  "qualityUpdatedAt": "2026-12-13",
+  "calibration": {
+    "brandy": "Damped style offset vs cognac-xo anchor; curated capped at editorial+0.2 and 9.35 ceiling.",
+    "rum": "Curated+RR blended with m=28 and floor editorial−1.15; heuristic cap 7.8 without RR; YouTube tier does not use style prior for RR blend.",
+    "whisky": "catalogQualityScore = qualityScoreEditorial (no RR layer yet)."
+  },
+  "qualityUpdatedAt": "2026-12-17",
   "seriesOverview": ["rum-foursquare-ecs-detente-2005"],
   "rumratingsAliases": {
     "rum-foursquare-mark-xxiv-12-ecs": "https://rumratings.com/rum/16902-foursquare-2011-single-blended-ecs-mark-xxiv-12-year"
@@ -16,7 +21,9 @@
   "urlFixes": {
     "rum-covenant": null,
     "rum-chairman-s-reserve-1931": "https://drinx.hr/shop/zestoka-pica-rum-1371/rum-1931-finest-st-lucia-chairmans-reserve-gb-07-l-7955",
-    "rum-havana-club-7-anos": "https://drinx.hr/shop/zestoka-pica-rum-1371/rum-havana-club-7-yo-07-l-8734"
+    "rum-havana-club-7-anos": "https://drinx.hr/shop/zestoka-pica-rum-1371/rum-havana-club-7-yo-07-l-8734",
+    "rum-foursquare-mark-xxiv-12-ecs": "https://allez.hr/shop/svi-proizvodi/foursquare-12-yo-selection-mark-xxiv-exceptional-cask-2011-60-vol-07l",
+    "br-darroze-grand-assemblage-40-ans": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-40-ans-bas-armagnac-43vol-alc/"
   },
   "youtubeChannelNote": {
     "hr": "YouTube korpus (Steve the Barman UK, Rum Verdict, The Rum Revival, Bottled Verdict, Liquid Info) — kurirane bilješke, ne doslovni transkript.",
