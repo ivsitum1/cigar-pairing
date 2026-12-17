@@ -40,6 +40,9 @@ SHOP_HOST = {
     "webshop.rotodinamic.hr": "rotodinamic.hr",
     "humidor.hr": "humidor.hr",
     "ecuga.com": "ecuga.com",
+    "vivat-finavina.hr": "vivat-finavina.hr",
+    "finestvari.hr": "finestvari.hr",
+    "drinx.hr": "drinx.hr",
 }
 
 

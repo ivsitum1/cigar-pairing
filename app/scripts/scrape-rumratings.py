@@ -194,15 +194,21 @@ def main() -> None:
             by_url[rec["url"]] = rec
         records = sorted(by_url.values(), key=lambda r: (-(r["rating"] or 0), -(r["votes"] or 0)))
         print(f"merged → {len(records)} total records")
-    RAW.write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    if args.merge and MISSES.exists():
-        old_miss = {m["url"]: m for m in json.loads(MISSES.read_text("utf-8"))}
-        for m in misses:
-            old_miss[m["url"]] = m
-        # Drop misses that we successfully parsed this run.
-        ok = {r["url"] for r in records}
-        misses = [m for u, m in old_miss.items() if u not in ok]
-    MISSES.write_text(json.dumps(misses, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    if not records and RAW.exists():
+        print("0 parsed records; keeping existing rumratings_raw.json")
+    else:
+        RAW.write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    if not records and MISSES.exists():
+        print("0 parsed records; keeping existing rumratings_misses.json")
+    else:
+        if args.merge and MISSES.exists():
+            old_miss = {m["url"]: m for m in json.loads(MISSES.read_text("utf-8"))}
+            for m in misses:
+                old_miss[m["url"]] = m
+            # Drop misses that we successfully parsed this run.
+            ok = {r["url"] for r in records}
+            misses = [m for u, m in old_miss.items() if u not in ok]
+        MISSES.write_text(json.dumps(misses, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
     with_reviews = sum(1 for r in records if r["reviews"])
     rel = RAW.relative_to(RAW.parent.parent.parent)

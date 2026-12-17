@@ -26,6 +26,26 @@ class ShopScanCoverageTests(unittest.TestCase):
     def test_vivat_in_shop_roster(self) -> None:
         self.assertIn("vivat", sg.ALL_SHOPS)
 
+    def test_finestvari_and_drinx_in_shop_roster(self) -> None:
+        self.assertIn("finestvari", sg.ALL_SHOPS)
+        self.assertIn("drinx", sg.ALL_SHOPS)
+        self.assertEqual(sg.SHOP_LABEL["finestvari"], "finestvari.hr")
+        self.assertEqual(sg.SHOP_LABEL["drinx"], "drinx.hr")
+
+    def test_shop_from_url_finestvari_and_vivat(self) -> None:
+        self.assertEqual(
+            sg.shop_from_url("https://finestvari.hr/proizvod/foo/"),
+            "finestvari",
+        )
+        self.assertEqual(
+            sg.shop_from_url("https://www.vivat-finavina.hr/proizvod/bar/"),
+            "vivat",
+        )
+        self.assertEqual(
+            sg.shop_from_url("https://drinx.hr/shop/rum-1/foo-123"),
+            "drinx",
+        )
+
     def test_mark_xxiv_not_trapped_in_weak_ecs_tier_c(self) -> None:
         """ECS keyword alone without a lineup parent must stay tier D (staging)."""
         fix = next(f for f in self.fixtures if f["id"] == "rum-foursquare-mark-xxiv")

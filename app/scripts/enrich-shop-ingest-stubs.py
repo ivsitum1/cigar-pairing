@@ -179,6 +179,7 @@ def enrich_whisky(drink: dict) -> dict[str, Any]:
     name = drink.get("name") or ""
     price = _price_min(drink)
     style, region, body, sweet, tags = ws.detect_style_region(name)
+    region = ws.normalize_scotch_region(style, region)
     expr = ws.detect_expression_type(name)
     abv = ws.extract_abv(name)
     quality = ws.estimate_quality(name, price, style, expr, abv)
@@ -190,6 +191,7 @@ def enrich_whisky(drink: dict) -> dict[str, Any]:
     patch: dict[str, Any] = {
         "style": style,
         "region": region,
+        "country": ws.whisky_origin_country(style, region),
         "body": body,
         "sweetness": sweet,
         "flavorTags": tags,
@@ -376,6 +378,8 @@ def enrich_drink(category: str, drink: dict, *, prefer_corpus: bool = True) -> b
     before = json.dumps(drink, sort_keys=True, ensure_ascii=False)
     patch = PROFILE_FN[category](drink)
     drink.update(patch)
+    if drink.get("shopIngest") and patch.get("qualityScore") is not None:
+        drink["qualityScoreEditorial"] = patch["qualityScore"]
 
     corpus_used = False
     if prefer_corpus:
@@ -395,6 +399,8 @@ def enrich_drink(category: str, drink: dict, *, prefer_corpus: bool = True) -> b
         drink["cigarHint"] = hint
 
     drink["shopIngestEnriched"] = True
+    if drink.get("shopIngest"):
+        drink["pairable"] = True
     after = json.dumps(drink, sort_keys=True, ensure_ascii=False)
     return before != after
 

@@ -930,8 +930,8 @@
     "additiveSource": "Excel MASTER",
     "qualityScore": 8.1,
     "priceEUR": {
-      "min": 169,
-      "max": 169
+      "min": 157.0,
+      "max": 157.0
     },
     "priceApprox": false,
     "shopHR": "ecuga.com",
@@ -1436,7 +1436,7 @@
       "max": 158
     },
     "priceApprox": false,
-    "shopHR": "Vivat",
+    "shopHR": "vivat-finavina.hr",
     "status": "META",
     "pairable": true,
     "serving": {
@@ -4794,11 +4794,11 @@
     "additiveSource": "Drinx ingest heuristika",
     "qualityScore": 6.0,
     "priceEUR": {
-      "min": 52.0,
-      "max": 52.0
+      "min": 51.99,
+      "max": 51.99
     },
     "priceApprox": false,
-    "shopHR": "Miva",
+    "shopHR": "drinx.hr",
     "status": null,
     "pairable": true,
     "serving": {
@@ -4813,7 +4813,7 @@
       "hr": "Uz Reserve Dartigalongue: konjak/armagnac traži sporije dimljenje i srednje tijelo; stil armagnac ide uz Habano ili blagi maduro.",
       "en": "With Reserve Dartigalongue: brandy wants a slower smoke and medium body; armagnac suits Habano or a mild maduro."
     },
-    "priceUrl": null,
+    "priceUrl": "https://drinx.hr/shop/zestoka-pica-armagnac-1374/armagnac-reserve-dartigalongue-07-l-12235",
     "notes": {
       "hr": "Orijentir iz Drinx kataloga — Reserve Dartigalongue. Profil je za sparivanje, ne lab mjerenje.",
       "en": "Drinx catalogue orientation — Reserve Dartigalongue. Pairing profile, not a lab reading."
@@ -7625,5 +7625,3978 @@
     "qualityUpdatedAt": "2026-12-17",
     "catalogQualityScore": 7.5,
     "qualityScoreEditorial": 7.5
+  },
+  {
+    "id": "brandy-alianca-xo-10-anos-brandy-40-vol",
+    "category": "brandy",
+    "name": "Alianca, XO 10 Anos Brandy",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 7.2,
+    "priceEUR": {
+      "min": 65.0,
+      "max": 65.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Alianca, XO 10 Anos Brandy sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair Alianca, XO 10 Anos Brandy with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/alianca-xo-10-anos-brandy-40vol/",
+    "notes": {
+      "hr": "Profil Alianca, XO 10 Anos Brandy: hrast i voće. To je srednje tijelo iz kruga World (40 %).",
+      "en": "Profile of Alianca, XO 10 Anos Brandy: hrast i voće. That is medium body from the World circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 7.2,
+    "catalogQualityScore": 7.2,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-pljoska-grappa-bianca-40-vol",
+    "category": "brandy",
+    "name": "Aura, Pljoska grappa bianca",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 22.0,
+      "max": 22.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Aura, Pljoska grappa bianca srednji Habano — grožđe i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair Aura, Pljoska grappa bianca with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-pljoska-grappa-bianca-40vol/",
+    "notes": {
+      "hr": "U Aura, Pljoska grappa bianca vodi grožđe i hrast. Stil Italija (40 %); tijelo srednje.",
+      "en": "In Aura, Pljoska grappa bianca, grozdje i hrast leads. Style Italija (40 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-bianca-40",
+    "category": "brandy",
+    "name": "Aura, Rakija Bianca 40%",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Aura, Rakija Bianca sa spiced rumom iste večeri.",
+      "en": "With Aura, Rakija Bianca a medium Habano — grozdje, med i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-bianca-40/",
+    "notes": {
+      "hr": "Profil Aura, Rakija Bianca: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (40 %).",
+      "en": "Profile of Aura, Rakija Bianca: grozdje, med i hrast. That is medium body from the Hrvatska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-biska-37-5-vol",
+    "category": "brandy",
+    "name": "Aura, Rakija Biska",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Aura, Rakija Biska sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "The body of Aura, Rakija Biska sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-biska-375-vol/",
+    "notes": {
+      "hr": "U Aura, Rakija Biska vodi grožđe, med i hrast. Stil Hrvatska (37.5 %); tijelo srednje.",
+      "en": "Profile of Aura, Rakija Biska: grozdje, med i hrast. That is medium body from the Hrvatska circle (37.5 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 37.5,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-dunja-40",
+    "category": "brandy",
+    "name": "Aura, Rakija Dunja 40%",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Aura, Rakija Dunja sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Aura, Rakija Dunja first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-dunja-40/",
+    "notes": {
+      "hr": "U Aura, Rakija Dunja vodi grožđe, med i hrast. Stil Hrvatska (40 %); tijelo srednje.",
+      "en": "In Aura, Rakija Dunja, grozdje, med i hrast leads. Style Hrvatska (40 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-extra-biska-0-7",
+    "category": "brandy",
+    "name": "Aura, Rakija Extra Biska 0,7",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 70.0,
+      "max": 70.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Aura, Rakija Extra Biska 0,7 sa spiced rumom iste večeri.",
+      "en": "With Aura, Rakija Extra Biska 0,7 a medium Habano — grozdje, med i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-extra-biska-07/",
+    "notes": {
+      "hr": "U Aura, Rakija Extra Biska 0,7 vodi grožđe, med i hrast. Stil Hrvatska; tijelo srednje.",
+      "en": "Aura, Rakija Extra Biska 0,7 — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-millefrutti-barrique-41-3-vol",
+    "category": "brandy",
+    "name": "Aura, Rakija Millefrutti barrique",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 80.0,
+      "max": 80.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Aura, Rakija Millefrutti barrique sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Aura, Rakija Millefrutti barrique a medium Habano — grozdje, med i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-millefrutti-barrique-413vol/",
+    "notes": {
+      "hr": "Aura, Rakija Millefrutti barrique (41.3 %) — Hrvatska: grožđe, med i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Aura, Rakija Millefrutti barrique (41.3 %) — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 41.3,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-moscato-40",
+    "category": "brandy",
+    "name": "Aura, Rakija Moscato 40%",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Aura, Rakija Moscato srednji Habano — grožđe, med i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair Aura, Rakija Moscato with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-moscato-40/",
+    "notes": {
+      "hr": "Profil Aura, Rakija Moscato: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (40 %).",
+      "en": "Aura, Rakija Moscato holds grozdje, med i hrast without peated noise — Hrvatska (40 %), medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-williams-40",
+    "category": "brandy",
+    "name": "Aura, Rakija Williams 40%",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Aura, Rakija Williams prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair Aura, Rakija Williams with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-williams-40/",
+    "notes": {
+      "hr": "Profil Aura, Rakija Williams: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (40 %).",
+      "en": "Aura, Rakija Williams holds grozdje, med i hrast without peated noise — Hrvatska (40 %), medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-travarica-33-8",
+    "category": "brandy",
+    "name": "Aura, Rakija travarica 33,8%",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Aura, Rakija travarica sa spiced rumom iste večeri.",
+      "en": "With Aura, Rakija travarica first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-travarica-338/",
+    "notes": {
+      "hr": "Profil Aura, Rakija travarica: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (33.8 %).",
+      "en": "In Aura, Rakija travarica, grozdje, med i hrast leads. Style Hrvatska (33.8 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 33.8,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-aura-rakija-sljiva-39-9-alc",
+    "category": "brandy",
+    "name": "Aura, Rakija Šljiva 39,9% alc",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Aura, Rakija Šljiva srednji Habano — grožđe, med i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair Aura, Rakija Šljiva with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/aura-rakija-sljiva-399-alc/",
+    "notes": {
+      "hr": "Profil Aura, Rakija Šljiva: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (39.9 %).",
+      "en": "Aura, Rakija Šljiva (39.9 %) — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 39.9,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-boulard-grand-solage",
+    "category": "brandy",
+    "name": "BOULARD GRAND SOLAGE",
+    "style": "calvados",
+    "region": "Normandija, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "jabuka",
+      "cimet",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.1,
+    "priceEUR": {
+      "min": 26.0,
+      "max": 26.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / lagano ohlađeno"
+    },
+    "cigarHint": {
+      "hr": "Uz BOULARD GRAND SOLAGE prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair BOULARD GRAND SOLAGE with spiced rum the same evening."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/boulard-grand-solage",
+    "notes": {
+      "hr": "U BOULARD GRAND SOLAGE vodi jabuka, cimet i hrast. Stil Normandija, Francuska; tijelo srednje.",
+      "en": "BOULARD GRAND SOLAGE holds jabuka, cimet i hrast without peated noise — Normandija, Francuska, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.1,
+    "catalogQualityScore": 6.22,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-bailoni-wachauer-gold-marillenschnaps-rakija-od-marelice-40",
+    "category": "brandy",
+    "name": "Bailoni Wachauer Gold Marillenschnaps Rakija od Marelice 40%",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.1,
+    "priceEUR": {
+      "min": 24.9,
+      "max": 24.9
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Bailoni Wachauer Gold Marillenschnaps Rakija od Marelice sa spiced rumom iste večeri.",
+      "en": "Do not pair Bailoni Wachauer Gold Marillenschnaps Rakija od Marelice with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/bailoni-wachauer-gold-marillenschnaps-rakija-od-marelice-40/",
+    "notes": {
+      "hr": "Bailoni Wachauer Gold Marillenschnaps Rakija od Marelice drži grožđe, med i hrast bez peated buke — Hrvatska (40 %), srednje tijelo.",
+      "en": "Profile of Bailoni Wachauer Gold Marillenschnaps Rakija od Marelice: grozdje, med i hrast. That is medium body from the Hrvatska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.1,
+    "catalogQualityScore": 5.22,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-briottet-kirsch-rakija-od-tresanja-45-vol",
+    "category": "brandy",
+    "name": "Briottet, Kirsch/RAKIJA OD TREŠANJA",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 28.6,
+      "max": 28.6
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Briottet, Kirsch/RAKIJA OD TREŠANJA sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Briottet, Kirsch/RAKIJA OD TREŠANJA first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/briottet-kirsch-rakija-od-tresanja-45vol/",
+    "notes": {
+      "hr": "Briottet, Kirsch/RAKIJA OD TREŠANJA (45 %) — Hrvatska: grožđe, med i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Profile of Briottet, Kirsch/RAKIJA OD TREŠANJA: grozdje, med i hrast. That is medium body from the Hrvatska circle (45 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 45.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-camus-ile-de-re",
+    "category": "brandy",
+    "name": "CAMUS ILE DE RE",
+    "style": "cognac-vsop",
+    "region": "Cognac, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "voce",
+      "vanilija"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.3,
+    "priceEUR": {
+      "min": 50.0,
+      "max": 50.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto ili velika kocka leda"
+    },
+    "cigarHint": {
+      "hr": "Uz CAMUS ILE DE RE srednji Habano — voće i vanilija traži topliji dim, ne hladniji pokrov.",
+      "en": "With CAMUS ILE DE RE first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/camus-ile-de-re",
+    "notes": {
+      "hr": "CAMUS ILE DE RE drži voće i vanilija bez peated buke — Cognac, Francuska, srednje tijelo.",
+      "en": "CAMUS ILE DE RE — Cognac, Francuska: voće i vanilija in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.3,
+    "catalogQualityScore": 6.42,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-carlos-i-amontillado",
+    "category": "brandy",
+    "name": "CARLOS I AMONTILLADO",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 36.0,
+      "max": 36.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Tijelo CARLOS I AMONTILLADO sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair CARLOS I AMONTILLADO with spiced rum the same evening."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/carlos-i-amontillado",
+    "notes": {
+      "hr": "CARLOS I AMONTILLADO drži orah, karamela i suho voće bez peated buke — Jerez, Španjolska, punije tijelo.",
+      "en": "In CARLOS I AMONTILLADO, orah, karamela i suho voće leads. Style Jerez, Španjolska; body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-carlos-i-pedro-ximenez",
+    "category": "brandy",
+    "name": "CARLOS I PEDRO XIMENEZ",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 39.0,
+      "max": 39.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Tijelo CARLOS I PEDRO XIMENEZ sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair CARLOS I PEDRO XIMENEZ with spiced rum the same evening."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/carlos-i-pedro-ximenez",
+    "notes": {
+      "hr": "Profil CARLOS I PEDRO XIMENEZ: orah, karamela i suho voće. To je punije tijelo iz kruga Jerez, Španjolska.",
+      "en": "CARLOS I PEDRO XIMENEZ — Jerez, Španjolska: orah, karamela i suho voće in fuller body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-christian-drouin-tres-pomme-pays-d-auge",
+    "category": "brandy",
+    "name": "CHRISTIAN DROUIN TRES POMME – PAYS D AUGE",
+    "style": "calvados",
+    "region": "Normandija, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "jabuka",
+      "cimet",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.7,
+    "priceEUR": {
+      "min": 46.64,
+      "max": 46.64
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / lagano ohlađeno"
+    },
+    "cigarHint": {
+      "hr": "Uz CHRISTIAN DROUIN TRES POMME – PAYS D AUGE prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair CHRISTIAN DROUIN TRES POMME – PAYS D AUGE with spiced rum the same evening."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/christian-drouin-tres-pomme-pays-d-auge/",
+    "notes": {
+      "hr": "Profil CHRISTIAN DROUIN TRES POMME – PAYS D AUGE: jabuka, cimet i hrast. To je srednje tijelo iz kruga Normandija, Francuska.",
+      "en": "CHRISTIAN DROUIN TRES POMME – PAYS D AUGE holds jabuka, cimet i hrast without peated noise — Normandija, Francuska, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.7,
+    "catalogQualityScore": 5.82,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-cles-des-ducs-vsop",
+    "category": "brandy",
+    "name": "CLÉS DES DUCS VSOP",
+    "style": "cognac-vsop",
+    "region": "Cognac, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "voce",
+      "vanilija",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.0,
+    "priceEUR": {
+      "min": 34.0,
+      "max": 34.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto ili velika kocka leda"
+    },
+    "cigarHint": {
+      "hr": "Uz CLÉS DES DUCS VSOP prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair CLÉS DES DUCS VSOP with spiced rum the same evening."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/cles-des-ducs-vsop",
+    "notes": {
+      "hr": "U CLÉS DES DUCS VSOP vodi voće, vanilija i začini. Stil Cognac, Francuska; tijelo srednje.",
+      "en": "CLÉS DES DUCS VSOP holds voće, vanilija i začini without peated noise — Cognac, Francuska, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.0,
+    "catalogQualityScore": 6.12,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-calvados-v-s-o-p-pale-dry-christian-drouin",
+    "category": "brandy",
+    "name": "Calvados V.S.O.P „Pale & Dry” Christian Drouin",
+    "style": "calvados",
+    "region": "Normandija, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "jabuka",
+      "cimet",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.2,
+    "priceEUR": {
+      "min": 49.11,
+      "max": 49.11
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / lagano ohlađeno"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Calvados V.S.O.P „Pale & Dry” Christian Drouin sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Calvados V.S.O.P „Pale & Dry” Christian Drouin a medium Habano — jabuka, cimet i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/calvados-v-s-o-p-pale-dry-christian-drouin-070l-40/",
+    "notes": {
+      "hr": "Profil Calvados V.S.O.P „Pale & Dry” Christian Drouin: jabuka, cimet i hrast. To je srednje tijelo iz kruga Normandija, Francuska.",
+      "en": "Calvados V.S.O.P „Pale & Dry” Christian Drouin — Normandija, Francuska: jabuka, cimet i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.2,
+    "catalogQualityScore": 6.32,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-claude-chatelier-vsop-fine-cognac-giftbox",
+    "category": "brandy",
+    "name": "Claude Chatelier VSOP Fine Cognac Giftbox",
+    "style": "cognac-vsop",
+    "region": "Cognac, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "voce",
+      "vanilija",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.2,
+    "priceEUR": {
+      "min": 48.9,
+      "max": 48.9
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto ili velika kocka leda"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Claude Chatelier VSOP Fine Cognac Giftbox sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Claude Chatelier VSOP Fine Cognac Giftbox a medium Habano — voće, vanilija i začini wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/claude-chatelier-vsop-fine-cognac-giftbox/",
+    "notes": {
+      "hr": "Claude Chatelier VSOP Fine Cognac Giftbox — Cognac, Francuska: voće, vanilija i začini u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Claude Chatelier VSOP Fine Cognac Giftbox holds voće, vanilija i začini without peated noise — Cognac, Francuska, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.2,
+    "catalogQualityScore": 6.32,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17",
+    "hasGiftBox": true
+  },
+  {
+    "id": "brandy-cognac-leyrat-x-o-hors-d-age-single-estate-cognac-40-giftbox",
+    "category": "brandy",
+    "name": "Cognac Leyrat X.O. Hors D’Âge Single Estate Cognac 40% Giftbox",
+    "style": "cognac-xo",
+    "region": "Cognac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "kakao",
+      "zacini",
+      "koza"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 8.1,
+    "priceEUR": {
+      "min": 120.0,
+      "max": 120.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Cognac Leyrat X.O. Hors D’Âge Single Estate Cognac srednji Habano — suho voće, kakao i začini traži topliji dim, ne hladniji pokrov.",
+      "en": "The body of Cognac Leyrat X.O. Hors D’Âge Single Estate Cognac sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/cognac-leyrat-x-o-hors-dage-single-estate-cognac-40-giftbox/",
+    "notes": {
+      "hr": "U Cognac Leyrat X.O. Hors D’Âge Single Estate Cognac vodi suho voće, kakao i začini. Stil Cognac, Francuska (40 %); tijelo punije.",
+      "en": "Profile of Cognac Leyrat X.O. Hors D’Âge Single Estate Cognac: suho voće, kakao i začini. That is fuller body from the Cognac, Francuska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 8.1,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17",
+    "hasGiftBox": true
+  },
+  {
+    "id": "brandy-darroze-unique-collection-chateau-de-gaube-1966-bas-armagnac",
+    "category": "brandy",
+    "name": "Darroze Unique Collection, Chateau de Gaube 1966 Bas-Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.9,
+    "priceEUR": {
+      "min": 444.0,
+      "max": 444.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Darroze Unique Collection, Chateau de Gaube 1966 Bas-Armagnac sa spiced rumom iste večeri.",
+      "en": "With Darroze Unique Collection, Chateau de Gaube 1966 Bas-Armagnac first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-unique-collection-chateau-de-gaube-1966-bas-armagnac/",
+    "notes": {
+      "hr": "Darroze Unique Collection, Chateau de Gaube 1966 Bas-Armagnac — Armagnac, Francuska: suho voće, prune i začini u punije tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Darroze Unique Collection, Chateau de Gaube 1966 Bas-Armagnac holds suho voće, prune i začini without peated noise — Armagnac, Francuska, fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.9,
+    "catalogQualityScore": 7.75,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-unique-collection-domaine-du-pin-1976-bas-armagnac-44",
+    "category": "brandy",
+    "name": "Darroze Unique Collection, Domaine du Pin 1976 Bas-Armagnac 44%",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.9,
+    "priceEUR": {
+      "min": 230.0,
+      "max": 230.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Darroze Unique Collection, Domaine du Pin 1976 Bas-Armagnac prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Darroze Unique Collection, Domaine du Pin 1976 Bas-Armagnac sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-unique-collection-domaine-du-pin-1976-bas-armagnac-44/",
+    "notes": {
+      "hr": "Profil Darroze Unique Collection, Domaine du Pin 1976 Bas-Armagnac: suho voće, prune i začini. To je punije tijelo iz kruga Armagnac, Francuska (44 %).",
+      "en": "In Darroze Unique Collection, Domaine du Pin 1976 Bas-Armagnac, suho voće, prune i začini leads. Style Armagnac, Francuska (44 %); body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 44.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.9,
+    "catalogQualityScore": 7.75,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-grand-assemblage-12-ans-bas-armagnac-43-vol-alc",
+    "category": "brandy",
+    "name": "Darroze, Grand Assemblage 12 ans Bas Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.7,
+    "priceEUR": {
+      "min": 64.5,
+      "max": 64.5
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Darroze, Grand Assemblage 12 ans Bas Armagnac sa spiced rumom iste večeri.",
+      "en": "With Darroze, Grand Assemblage 12 ans Bas Armagnac a medium Habano — suho voće, prune i začini wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-12-ans-bas-armagnac-43vol-alc/",
+    "notes": {
+      "hr": "Profil Darroze, Grand Assemblage 12 ans Bas Armagnac: suho voće, prune i začini. To je punije tijelo iz kruga Armagnac, Francuska (43 %).",
+      "en": "Darroze, Grand Assemblage 12 ans Bas Armagnac holds suho voće, prune i začini without peated noise — Armagnac, Francuska (43 %), fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.7,
+    "catalogQualityScore": 6.82,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-grand-assemblage-20-ans-bas-armagnac-43-vol-alc",
+    "category": "brandy",
+    "name": "Darroze, Grand Assemblage 20 ans Bas Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 7.5,
+    "priceEUR": {
+      "min": 85.5,
+      "max": 85.5
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Darroze, Grand Assemblage 20 ans Bas Armagnac prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair Darroze, Grand Assemblage 20 ans Bas Armagnac with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-20-ans-bas-armagnac-43vol-alc/",
+    "notes": {
+      "hr": "Darroze, Grand Assemblage 20 ans Bas Armagnac drži suho voće, prune i začini bez peated buke — Armagnac, Francuska (43 %), punije tijelo.",
+      "en": "Profile of Darroze, Grand Assemblage 20 ans Bas Armagnac: suho voće, prune i začini. That is fuller body from the Armagnac, Francuska circle (43 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 7.5,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-grand-assemblage-30-ans-bas-armagnac-43-vol-alc",
+    "category": "brandy",
+    "name": "Darroze, Grand Assemblage 30 ans Bas Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 7.8,
+    "priceEUR": {
+      "min": 117.0,
+      "max": 117.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Darroze, Grand Assemblage 30 ans Bas Armagnac prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair Darroze, Grand Assemblage 30 ans Bas Armagnac with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-30-ans-bas-armagnac-43vol-alc/",
+    "notes": {
+      "hr": "Darroze, Grand Assemblage 30 ans Bas Armagnac (43 %) — Armagnac, Francuska: suho voće, prune i začini u punije tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Darroze, Grand Assemblage 30 ans Bas Armagnac (43 %) — Armagnac, Francuska: suho voće, prune i začini in fuller body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 7.8,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-grand-assemblage-50-ans-bas-armagnac-42-vol-alc",
+    "category": "brandy",
+    "name": "Darroze, Grand Assemblage 50 ans Bas Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 8.4,
+    "priceEUR": {
+      "min": 335.0,
+      "max": 335.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Darroze, Grand Assemblage 50 ans Bas Armagnac srednji Habano — suho voće, prune i začini traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair Darroze, Grand Assemblage 50 ans Bas Armagnac with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-50-ans-bas-armagnac-43vol-alc/",
+    "notes": {
+      "hr": "Profil Darroze, Grand Assemblage 50 ans Bas Armagnac: suho voće, prune i začini. To je punije tijelo iz kruga Armagnac, Francuska (42 %).",
+      "en": "In Darroze, Grand Assemblage 50 ans Bas Armagnac, suho voće, prune i začini leads. Style Armagnac, Francuska (42 %); body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 42.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 8.4,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-grand-assemblage-60-ans-bas-armagnac",
+    "category": "brandy",
+    "name": "Darroze, Grand Assemblage 60 ans Bas Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 8.4,
+    "priceEUR": {
+      "min": 762.0,
+      "max": 762.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Darroze, Grand Assemblage 60 ans Bas Armagnac prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "With Darroze, Grand Assemblage 60 ans Bas Armagnac a medium Habano — suho voće, prune i začini wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-60-ans-bas-armagnac/",
+    "notes": {
+      "hr": "Darroze, Grand Assemblage 60 ans Bas Armagnac drži suho voće, prune i začini bez peated buke — Armagnac, Francuska, punije tijelo.",
+      "en": "In Darroze, Grand Assemblage 60 ans Bas Armagnac, suho voće, prune i začini leads. Style Armagnac, Francuska; body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 8.4,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-darroze-grand-assemblage-8-ans-bas-armagnac-43-vol-alc",
+    "category": "brandy",
+    "name": "Darroze, Grand Assemblage 8 ans Bas Armagnac",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.3,
+    "priceEUR": {
+      "min": 51.5,
+      "max": 51.5
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Darroze, Grand Assemblage 8 ans Bas Armagnac srednji Habano — suho voće, prune i začini traži topliji dim, ne hladniji pokrov.",
+      "en": "With Darroze, Grand Assemblage 8 ans Bas Armagnac first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/darroze-grand-assemblage-8-ans-bas-armagnac-43vol-alc/",
+    "notes": {
+      "hr": "Darroze, Grand Assemblage 8 ans Bas Armagnac (43 %) — Armagnac, Francuska: suho voće, prune i začini u punije tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "In Darroze, Grand Assemblage 8 ans Bas Armagnac, suho voće, prune i začini leads. Style Armagnac, Francuska (43 %); body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.3,
+    "catalogQualityScore": 6.42,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-frapin-1270",
+    "category": "brandy",
+    "name": "FRAPIN 1270",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.7,
+    "priceEUR": {
+      "min": 52.0,
+      "max": 52.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj FRAPIN 1270 sa spiced rumom iste večeri.",
+      "en": "With FRAPIN 1270 a medium Habano — hrast i voće wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/frapin-1270",
+    "notes": {
+      "hr": "U FRAPIN 1270 vodi hrast i voće. Stil World; tijelo srednje.",
+      "en": "In FRAPIN 1270, hrast i voće leads. Style World; body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.7,
+    "catalogQualityScore": 5.7,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-gautier-extra-1755",
+    "category": "brandy",
+    "name": "GAUTIER EXTRA 1755",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.2,
+    "priceEUR": {
+      "min": 149.0,
+      "max": 149.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Tijelo GAUTIER EXTRA 1755 sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair GAUTIER EXTRA 1755 with spiced rum the same evening."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/gautier-extra-1755",
+    "notes": {
+      "hr": "Profil GAUTIER EXTRA 1755: hrast i voće. To je srednje tijelo iz kruga World.",
+      "en": "GAUTIER EXTRA 1755 — World: hrast i voće in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.2,
+    "catalogQualityScore": 6.2,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-godet-cognac-xo-terre-giftbox",
+    "category": "brandy",
+    "name": "Godet Cognac XO TERRE Giftbox",
+    "style": "cognac-xo",
+    "region": "Cognac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "kakao",
+      "zacini",
+      "koza"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 7.8,
+    "priceEUR": {
+      "min": 116.0,
+      "max": 116.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Godet Cognac XO TERRE Giftbox srednji Habano — suho voće, kakao i začini traži topliji dim, ne hladniji pokrov.",
+      "en": "The body of Godet Cognac XO TERRE Giftbox sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/godet-cognac-xo-terre-giftbox/",
+    "notes": {
+      "hr": "Profil Godet Cognac XO TERRE Giftbox: suho voće, kakao i začini. To je punije tijelo iz kruga Cognac, Francuska.",
+      "en": "In Godet Cognac XO TERRE Giftbox, suho voće, kakao i začini leads. Style Cognac, Francuska; body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 7.8,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17",
+    "hasGiftBox": true
+  },
+  {
+    "id": "brandy-golles-marielle-rakija-od-marelice-43-vol",
+    "category": "brandy",
+    "name": "Golles, Marielle / Rakija od marelice",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 92.0,
+      "max": 92.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Golles, Marielle / Rakija od marelice sa spiced rumom iste večeri.",
+      "en": "The body of Golles, Marielle / Rakija od marelice sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/golles-marielle-rakija-od-marelice-43vol/",
+    "notes": {
+      "hr": "Golles, Marielle / Rakija od marelice (43 %) — Hrvatska: grožđe, med i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Golles, Marielle / Rakija od marelice (43 %) — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-golles-alter-apfel-rakija-od-jabuke-odlezana",
+    "category": "brandy",
+    "name": "Gölles, Alter Apfel / Rakija od jabuke, odležana",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.7,
+    "priceEUR": {
+      "min": 53.9,
+      "max": 53.9
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Gölles, Alter Apfel / Rakija od jabuke, odležana srednji Habano — grožđe, med i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "The body of Gölles, Alter Apfel / Rakija od jabuke, odležana sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/golles-alter-apfel-rakija-od-jabuke-odlezana/",
+    "notes": {
+      "hr": "Profil Gölles, Alter Apfel / Rakija od jabuke, odležana: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska.",
+      "en": "Gölles, Alter Apfel / Rakija od jabuke, odležana — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.7,
+    "catalogQualityScore": 5.82,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-golles-alter-zwetschke-rakija-od-sljive-odlezana",
+    "category": "brandy",
+    "name": "Gölles, Alter Zwetschke / Rakija od šljive, odležana",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 74.95,
+      "max": 74.95
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Gölles, Alter Zwetschke / Rakija od šljive, odležana prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "With Gölles, Alter Zwetschke / Rakija od šljive, odležana a medium Habano — grozdje, med i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/golles-alter-zwetschke-rakija-od-sljive-odlezana/",
+    "notes": {
+      "hr": "Gölles, Alter Zwetschke / Rakija od šljive, odležana — Hrvatska: grožđe, med i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "In Gölles, Alter Zwetschke / Rakija od šljive, odležana, grozdje, med i hrast leads. Style Hrvatska; body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-golles-williams-rakija-od-kruske-43-vol",
+    "category": "brandy",
+    "name": "Gölles, Williams / Rakija od kruške",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.7,
+    "priceEUR": {
+      "min": 45.0,
+      "max": 45.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Gölles, Williams / Rakija od kruške srednji Habano — grožđe, med i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "With Gölles, Williams / Rakija od kruške first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/golles-williams-rakija-od-kruske-43vol-2/",
+    "notes": {
+      "hr": "Gölles, Williams / Rakija od kruške drži grožđe, med i hrast bez peated buke — Hrvatska (43 %), srednje tijelo.",
+      "en": "In Gölles, Williams / Rakija od kruške, grozdje, med i hrast leads. Style Hrvatska (43 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.7,
+    "catalogQualityScore": 5.82,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-golles-williams-rakija-od-kruske-43-vol-2",
+    "category": "brandy",
+    "name": "Gölles, Williams / Rakija od kruške",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 79.9,
+      "max": 79.9
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Gölles, Williams / Rakija od kruške sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair Gölles, Williams / Rakija od kruške with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/golles-williams-rakija-od-kruske-43vol/",
+    "notes": {
+      "hr": "Profil Gölles, Williams / Rakija od kruške: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (43 %).",
+      "en": "In Gölles, Williams / Rakija od kruške, grozdje, med i hrast leads. Style Hrvatska (43 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 43.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-iskrena-rakija-od-kajsije",
+    "category": "brandy",
+    "name": "Iskrena – Rakija od Kajsije",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 37.75,
+      "max": 37.75
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Iskrena – Rakija od Kajsije sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Iskrena – Rakija od Kajsije first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/iskrena-rakija-od-kajsije/",
+    "notes": {
+      "hr": "Profil Iskrena – Rakija od Kajsije: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska.",
+      "en": "Iskrena – Rakija od Kajsije — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-iskrena-rakija-od-sljive",
+    "category": "brandy",
+    "name": "Iskrena – Rakija od Šljive",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 39.93,
+      "max": 39.93
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Iskrena – Rakija od Šljive srednji Habano — grožđe, med i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "With Iskrena – Rakija od Šljive a medium Habano — grozdje, med i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/iskrena-rakija-od-sljive/",
+    "notes": {
+      "hr": "U Iskrena – Rakija od Šljive vodi grožđe, med i hrast. Stil Hrvatska; tijelo srednje.",
+      "en": "Iskrena – Rakija od Šljive holds grozdje, med i hrast without peated noise — Hrvatska, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-janneau-vs-grand-armagnac",
+    "category": "brandy",
+    "name": "JANNEAU VS GRAND ARMAGNAC",
+    "style": "armagnac",
+    "region": "Armagnac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "prune",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 37.0,
+      "max": 37.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj JANNEAU VS GRAND ARMAGNAC sa spiced rumom iste večeri.",
+      "en": "The body of JANNEAU VS GRAND ARMAGNAC sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/janneau-vs-grand-armagnac",
+    "notes": {
+      "hr": "Profil JANNEAU VS GRAND ARMAGNAC: suho voće, prune i začini. To je punije tijelo iz kruga Armagnac, Francuska.",
+      "en": "JANNEAU VS GRAND ARMAGNAC holds suho voće, prune i začini without peated noise — Armagnac, Francuska, fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-arzente-vinjak",
+    "category": "brandy",
+    "name": "Jacopo Poli, Arzente vinjak",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.7,
+    "priceEUR": {
+      "min": 50.04,
+      "max": 50.04
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, Arzente vinjak sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "The body of Jacopo Poli, Arzente vinjak sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-arzente-vinjak/",
+    "notes": {
+      "hr": "Profil Jacopo Poli, Arzente vinjak: grožđe i hrast. To je srednje tijelo iz kruga Italija.",
+      "en": "Profile of Jacopo Poli, Arzente vinjak: grozdje i hrast. That is medium body from the Italija circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.7,
+    "catalogQualityScore": 5.82,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-bassano-24-carati-oro-grappa",
+    "category": "brandy",
+    "name": "Jacopo Poli, Bassano 24 Carati Oro Grappa",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 24.8,
+      "max": 24.8
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, Bassano 24 Carati Oro Grappa sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Jacopo Poli, Bassano 24 Carati Oro Grappa first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-bassano-24-carati-oro-grappa/",
+    "notes": {
+      "hr": "Profil Jacopo Poli, Bassano 24 Carati Oro Grappa: grožđe i hrast. To je srednje tijelo iz kruga Italija.",
+      "en": "Jacopo Poli, Bassano 24 Carati Oro Grappa — Italija: grozdje i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-bassano-classica-grappa",
+    "category": "brandy",
+    "name": "Jacopo Poli, Bassano Classica Grappa",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 23.2,
+      "max": 23.2
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Jacopo Poli, Bassano Classica Grappa sa spiced rumom iste večeri.",
+      "en": "With Jacopo Poli, Bassano Classica Grappa a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-bassano-classica-grappa/",
+    "notes": {
+      "hr": "Jacopo Poli, Bassano Classica Grappa — Italija: grožđe i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "In Jacopo Poli, Bassano Classica Grappa, grozdje i hrast leads. Style Italija; body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-cleopatra-moscato-oro-grappa",
+    "category": "brandy",
+    "name": "Jacopo Poli, Cleopatra Moscato Oro Grappa",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 41.0,
+      "max": 41.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Jacopo Poli, Cleopatra Moscato Oro Grappa srednji Habano — grožđe i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair Jacopo Poli, Cleopatra Moscato Oro Grappa with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-cleopatra-moscato-oro-grappa/",
+    "notes": {
+      "hr": "Jacopo Poli, Cleopatra Moscato Oro Grappa — Italija: grožđe i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Jacopo Poli, Cleopatra Moscato Oro Grappa holds grozdje i hrast without peated noise — Italija, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-due-barili-grappa",
+    "category": "brandy",
+    "name": "Jacopo Poli, Due Barili Grappa",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 43.4,
+      "max": 43.4
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Jacopo Poli, Due Barili Grappa sa spiced rumom iste večeri.",
+      "en": "With Jacopo Poli, Due Barili Grappa a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-due-barili-grappa/",
+    "notes": {
+      "hr": "Jacopo Poli, Due Barili Grappa — Italija: grožđe i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Jacopo Poli, Due Barili Grappa holds grozdje i hrast without peated noise — Italija, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-el-barili-di-sassicaia-grappa",
+    "category": "brandy",
+    "name": "Jacopo Poli, El Barili di Sassicaia Grappa",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 81.0,
+      "max": 81.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, El Barili di Sassicaia Grappa sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "The body of Jacopo Poli, El Barili di Sassicaia Grappa sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-el-barili-di-sassicaia-grappa/",
+    "notes": {
+      "hr": "U Jacopo Poli, El Barili di Sassicaia Grappa vodi grožđe i hrast. Stil Italija; tijelo srednje.",
+      "en": "In Jacopo Poli, El Barili di Sassicaia Grappa, grozdje i hrast leads. Style Italija; body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-grappa-amorosa-di-dicembre-magnum-1-5l",
+    "category": "brandy",
+    "name": "Jacopo Poli, Grappa Amorosa di Dicembre Magnum 1,5L",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 131.8,
+      "max": 131.8
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, Grappa Amorosa di Dicembre Magnum 1,5L sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Jacopo Poli, Grappa Amorosa di Dicembre Magnum 1,5L a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-grappa-amorosa-di-dicembre-magnum-15l/",
+    "notes": {
+      "hr": "Jacopo Poli, Grappa Amorosa di Dicembre Magnum 1,5L drži grožđe i hrast bez peated buke — Italija, srednje tijelo.",
+      "en": "Jacopo Poli, Grappa Amorosa di Dicembre Magnum 1,5L — Italija: grozdje i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-grappa-amorosa-di-settembre",
+    "category": "brandy",
+    "name": "Jacopo Poli, Grappa Amorosa di Settembre",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 54.4,
+      "max": 54.4
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Jacopo Poli, Grappa Amorosa di Settembre sa spiced rumom iste večeri.",
+      "en": "With Jacopo Poli, Grappa Amorosa di Settembre a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-grappa-amorosa-di-settembre/",
+    "notes": {
+      "hr": "Profil Jacopo Poli, Grappa Amorosa di Settembre: grožđe i hrast. To je srednje tijelo iz kruga Italija.",
+      "en": "Profile of Jacopo Poli, Grappa Amorosa di Settembre: grozdje i hrast. That is medium body from the Italija circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-grappa-amorosa-di-settembre-magnum-1-5l",
+    "category": "brandy",
+    "name": "Jacopo Poli, Grappa Amorosa di Settembre Magnum 1,5L",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 131.8,
+      "max": 131.8
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Jacopo Poli, Grappa Amorosa di Settembre Magnum 1,5L prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Jacopo Poli, Grappa Amorosa di Settembre Magnum 1,5L sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-grappa-amorosa-di-settembre-magnum-15l/",
+    "notes": {
+      "hr": "Jacopo Poli, Grappa Amorosa di Settembre Magnum 1,5L — Italija: grožđe i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "In Jacopo Poli, Grappa Amorosa di Settembre Magnum 1,5L, grozdje i hrast leads. Style Italija; body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-grappa-sarpa-oro-di-poli-barrique-big-mama-3l",
+    "category": "brandy",
+    "name": "Jacopo Poli, Grappa Sarpa Oro di Poli Barrique Big Mama 3l",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 121.0,
+      "max": 121.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Jacopo Poli, Grappa Sarpa Oro di Poli Barrique Big Mama 3l prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "With Jacopo Poli, Grappa Sarpa Oro di Poli Barrique Big Mama 3l first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-grappa-sarpa-oro-di-poli-barrique-big-mama-3l/",
+    "notes": {
+      "hr": "Jacopo Poli, Grappa Sarpa Oro di Poli Barrique Big Mama 3l drži grožđe i hrast bez peated buke — Italija, srednje tijelo.",
+      "en": "Jacopo Poli, Grappa Sarpa Oro di Poli Barrique Big Mama 3l holds grozdje i hrast without peated noise — Italija, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-grappa-sarpa-di-poli-big-mama-3l",
+    "category": "brandy",
+    "name": "Jacopo Poli, Grappa Sarpa di Poli Big Mama 3l",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 110.0,
+      "max": 110.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, Grappa Sarpa di Poli Big Mama 3l sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Jacopo Poli, Grappa Sarpa di Poli Big Mama 3l a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-sarpa-di-poli-big-mama-40vol-grappa/",
+    "notes": {
+      "hr": "U Jacopo Poli, Grappa Sarpa di Poli Big Mama 3l vodi grožđe i hrast. Stil Italija; tijelo srednje.",
+      "en": "Jacopo Poli, Grappa Sarpa di Poli Big Mama 3l — Italija: grozdje i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-po-di-poli-morbida-moscato-grappa-u-tubi",
+    "category": "brandy",
+    "name": "Jacopo Poli, PO di Poli’ Morbida Moscato Grappa u tubi",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 32.8,
+      "max": 32.8
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Jacopo Poli, PO di Poli’ Morbida Moscato Grappa u tubi sa spiced rumom iste večeri.",
+      "en": "With Jacopo Poli, PO di Poli’ Morbida Moscato Grappa u tubi a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-po-di-poli-morbida-moscato-grappa-u-tubi/",
+    "notes": {
+      "hr": "Profil Jacopo Poli, PO di Poli’ Morbida Moscato Grappa u tubi: grožđe i hrast. To je srednje tijelo iz kruga Italija.",
+      "en": "Profile of Jacopo Poli, PO di Poli’ Morbida Moscato Grappa u tubi: grozdje i hrast. That is medium body from the Italija circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-po-di-poli-aromatica-traminer-grappa-u-tubi",
+    "category": "brandy",
+    "name": "Jacopo Poli, Po’di Poli Aromatica Traminer Grappa u tubi",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 32.8,
+      "max": 32.8
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, Po’di Poli Aromatica Traminer Grappa u tubi sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair Jacopo Poli, Po’di Poli Aromatica Traminer Grappa u tubi with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-podi-poli-aromatica-traminer-grappa-u-tubi/",
+    "notes": {
+      "hr": "Jacopo Poli, Po’di Poli Aromatica Traminer Grappa u tubi drži grožđe i hrast bez peated buke — Italija, srednje tijelo.",
+      "en": "Jacopo Poli, Po’di Poli Aromatica Traminer Grappa u tubi holds grozdje i hrast without peated noise — Italija, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-ruta-grappa",
+    "category": "brandy",
+    "name": "Jacopo Poli, Ruta Grappa",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 21.2,
+      "max": 21.2
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Jacopo Poli, Ruta Grappa srednji Habano — grožđe i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "The body of Jacopo Poli, Ruta Grappa sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-ruta-grappa/",
+    "notes": {
+      "hr": "U Jacopo Poli, Ruta Grappa vodi grožđe i hrast. Stil Italija; tijelo srednje.",
+      "en": "Profile of Jacopo Poli, Ruta Grappa: grozdje i hrast. That is medium body from the Italija circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-sarpa-oro-di-poli-barrique-grappa-u-tubi",
+    "category": "brandy",
+    "name": "Jacopo Poli, Sarpa Oro di Poli Barrique Grappa u tubi",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 30.6,
+      "max": 30.6
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Jacopo Poli, Sarpa Oro di Poli Barrique Grappa u tubi srednji Habano — grožđe i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "With Jacopo Poli, Sarpa Oro di Poli Barrique Grappa u tubi a medium Habano — grozdje i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-sarpa-oro-di-poli-barrique-grappa-u-tubi/",
+    "notes": {
+      "hr": "Profil Jacopo Poli, Sarpa Oro di Poli Barrique Grappa u tubi: grožđe i hrast. To je srednje tijelo iz kruga Italija.",
+      "en": "Jacopo Poli, Sarpa Oro di Poli Barrique Grappa u tubi holds grozdje i hrast without peated noise — Italija, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-jacopo-poli-sarpa-di-poli-grappa-u-tubi",
+    "category": "brandy",
+    "name": "Jacopo Poli, Sarpa di Poli Grappa u tubi",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 28.4,
+      "max": 28.4
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Jacopo Poli, Sarpa di Poli Grappa u tubi sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "The body of Jacopo Poli, Sarpa di Poli Grappa u tubi sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/jacopo-poli-sarpa-di-poli-grappa-u-tubi/",
+    "notes": {
+      "hr": "Profil Jacopo Poli, Sarpa di Poli Grappa u tubi: grožđe i hrast. To je srednje tijelo iz kruga Italija.",
+      "en": "Profile of Jacopo Poli, Sarpa di Poli Grappa u tubi: grozdje i hrast. That is medium body from the Italija circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-korlat-travarica-barrique-37-5-vol-rakija",
+    "category": "brandy",
+    "name": "Korlat, Travarica Barrique",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 25.9,
+      "max": 25.9
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Uz Korlat, Travarica Barrique prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair Korlat, Travarica Barrique with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/korlat-travarica-barrique-375vol-rakija/",
+    "notes": {
+      "hr": "Profil Korlat, Travarica Barrique: hrast i voće. To je srednje tijelo iz kruga World (37.5 %).",
+      "en": "In Korlat, Travarica Barrique, hrast i voće leads. Style World (37.5 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 37.5,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.5,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-krauthaker-vinjak-9-yo-40-5-vol",
+    "category": "brandy",
+    "name": "Krauthaker, Vinjak 9 YO",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 63.49,
+      "max": 63.49
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Krauthaker, Vinjak 9 YO prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "With Krauthaker, Vinjak 9 YO a medium Habano — grozdje, med i hrast wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/krauthaker-vinjak-9-yo-405vol/",
+    "notes": {
+      "hr": "Krauthaker, Vinjak 9 YO (40.5 %) — Hrvatska: grožđe, med i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Krauthaker, Vinjak 9 YO (40.5 %) — Hrvatska: grozdje, med i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.5,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-lepanto-12",
+    "category": "brandy",
+    "name": "LEPANTO 12",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 35.0,
+      "max": 35.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz LEPANTO 12 srednji Habano — orah, karamela i suho voće traži topliji dim, ne hladniji pokrov.",
+      "en": "With LEPANTO 12 a medium Habano — orah, karamela i suho voće wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/lepanto-12",
+    "notes": {
+      "hr": "LEPANTO 12 drži orah, karamela i suho voće bez peated buke — Jerez, Španjolska, punije tijelo.",
+      "en": "In LEPANTO 12, orah, karamela i suho voće leads. Style Jerez, Španjolska; body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-lepanto-o-v",
+    "category": "brandy",
+    "name": "LEPANTO O.V.",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.9,
+    "priceEUR": {
+      "min": 37.0,
+      "max": 37.0
+    },
+    "priceApprox": false,
+    "shopHR": "ecuga.com",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz LEPANTO O.V. srednji Habano — orah, karamela i suho voće traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair LEPANTO O.V. with spiced rum the same evening."
+    },
+    "priceUrl": "https://ecuga.com/proizvod/lepanto-ov",
+    "notes": {
+      "hr": "LEPANTO O.V. — Jerez, Španjolska: orah, karamela i suho voće u punije tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Profile of LEPANTO O.V.: orah, karamela i suho voće. That is fuller body from the Jerez, Španjolska circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.9,
+    "catalogQualityScore": 6.02,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-lustau-brandy-de-jerez-solera-reserva-40-vol",
+    "category": "brandy",
+    "name": "Lustau, Brandy de Jerez Solera Reserva",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 22.5,
+      "max": 22.5
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Lustau, Brandy de Jerez Solera Reserva sa spiced rumom iste večeri.",
+      "en": "Do not pair Lustau, Brandy de Jerez Solera Reserva with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/lustau-brandy-de-jerez-solera-reserva-40-vol/",
+    "notes": {
+      "hr": "Profil Lustau, Brandy de Jerez Solera Reserva: orah, karamela i suho voće. To je punije tijelo iz kruga Jerez, Španjolska (40 %).",
+      "en": "Lustau, Brandy de Jerez Solera Reserva holds orah, karamela i suho voće without peated noise — Jerez, Španjolska (40 %), fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-meukow-v-s-o-p-superior-cognac-40-1l",
+    "category": "brandy",
+    "name": "Meukow V.S.O.P Superior Cognac 40% 1l",
+    "style": "cognac-vsop",
+    "region": "Cognac, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "voce",
+      "vanilija",
+      "zacini",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.2,
+    "priceEUR": {
+      "min": 57.5,
+      "max": 57.5
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto ili velika kocka leda"
+    },
+    "cigarHint": {
+      "hr": "Uz Meukow V.S.O.P Superior Cognac prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair Meukow V.S.O.P Superior Cognac with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/meukow-v-s-o-p-superior-cognac-40-1l/",
+    "notes": {
+      "hr": "Meukow V.S.O.P Superior Cognac drži voće, vanilija i začini bez peated buke — Cognac, Francuska (40 %), srednje tijelo.",
+      "en": "Profile of Meukow V.S.O.P Superior Cognac: voće, vanilija i začini. That is medium body from the Cognac, Francuska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.2,
+    "catalogQualityScore": 6.32,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-meukow-x-o-cognac-gold-40",
+    "category": "brandy",
+    "name": "Meukow X.O. Cognac Gold 40%",
+    "style": "cognac-xo",
+    "region": "Cognac, Francuska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "suho-voce",
+      "kakao",
+      "zacini",
+      "koza"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.3,
+    "priceEUR": {
+      "min": 115.0,
+      "max": 115.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Meukow X.O. Cognac Gold sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "The body of Meukow X.O. Cognac Gold sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/meukow-x-o-cognac-gold-40-07l-giftbox/",
+    "notes": {
+      "hr": "U Meukow X.O. Cognac Gold vodi suho voće, kakao i začini. Stil Cognac, Francuska (40 %); tijelo punije.",
+      "en": "Profile of Meukow X.O. Cognac Gold: suho voće, kakao i začini. That is fuller body from the Cognac, Francuska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.3,
+    "catalogQualityScore": 6.3,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-osborne-brandy-de-jerez-solera-gran-res-carlos-px-40-3-vol",
+    "category": "brandy",
+    "name": "Osborne, Brandy de Jerez Solera Gran Res Carlos PX",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 44.46,
+      "max": 44.46
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Osborne, Brandy de Jerez Solera Gran Res Carlos PX prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Osborne, Brandy de Jerez Solera Gran Res Carlos PX sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/osborne-brandy-de-jerez-solera-gran-res-carlos-px-403vol/",
+    "notes": {
+      "hr": "Profil Osborne, Brandy de Jerez Solera Gran Res Carlos PX: orah, karamela i suho voće. To je punije tijelo iz kruga Jerez, Španjolska (40.3 %).",
+      "en": "Osborne, Brandy de Jerez Solera Gran Res Carlos PX (40.3 %) — Jerez, Španjolska: orah, karamela i suho voće in fuller body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.3,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-osborne-brandy-de-jerez-solera-gran-reserva-carlos-1520-41-1-vol",
+    "category": "brandy",
+    "name": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos 1520",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 7.2,
+    "priceEUR": {
+      "min": 134.0,
+      "max": 134.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Osborne, Brandy de Jerez Solera Gran Reserva Carlos 1520 prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Osborne, Brandy de Jerez Solera Gran Reserva Carlos 1520 sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/osborne-brandy-de-jerez-solera-gran-reserva-carlos-1520-411vol/",
+    "notes": {
+      "hr": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos 1520 drži orah, karamela i suho voće bez peated buke — Jerez, Španjolska (41.1 %), punije tijelo.",
+      "en": "In Osborne, Brandy de Jerez Solera Gran Reserva Carlos 1520, orah, karamela i suho voće leads. Style Jerez, Španjolska (41.1 %); body fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 41.1,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 7.2,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-osborne-brandy-de-jerez-solera-gran-reserva-carlos-40-vol",
+    "category": "brandy",
+    "name": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 27.0,
+      "max": 27.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Osborne, Brandy de Jerez Solera Gran Reserva Carlos prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Osborne, Brandy de Jerez Solera Gran Reserva Carlos sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/osborne-brandy-de-jerez-solera-gran-reserva-carlos-40vol/",
+    "notes": {
+      "hr": "Profil Osborne, Brandy de Jerez Solera Gran Reserva Carlos: orah, karamela i suho voće. To je punije tijelo iz kruga Jerez, Španjolska (40 %).",
+      "en": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos (40 %) — Jerez, Španjolska: orah, karamela i suho voće in fuller body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-osborne-brandy-de-jerez-solera-gran-reserva-carlos-imperial-x-o-40-vol",
+    "category": "brandy",
+    "name": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos Imperial X.O.",
+    "style": "brandy-de-jerez",
+    "region": "Jerez, Španjolska",
+    "body": 4,
+    "sweetness": 3,
+    "flavorTags": [
+      "orah",
+      "karamela",
+      "suho-voce",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.7,
+    "priceEUR": {
+      "min": 52.5,
+      "max": 52.5
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 1,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto (snifter)"
+    },
+    "cigarHint": {
+      "hr": "Uz Osborne, Brandy de Jerez Solera Gran Reserva Carlos Imperial X.O. srednji Habano — orah, karamela i suho voće traži topliji dim, ne hladniji pokrov.",
+      "en": "With Osborne, Brandy de Jerez Solera Gran Reserva Carlos Imperial X.O. first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/osborne-brandy-de-jerez-solera-gran-reserva-carlos-imperial-x-o-40vol/",
+    "notes": {
+      "hr": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos Imperial X.O. (40 %) — Jerez, Španjolska: orah, karamela i suho voće u punije tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Osborne, Brandy de Jerez Solera Gran Reserva Carlos Imperial X.O. holds orah, karamela i suho voće without peated noise — Jerez, Španjolska (40 %), fuller body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.7,
+    "catalogQualityScore": 6.82,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-san-marzano-sessantanni-grappa-di-primitivo-40-vol",
+    "category": "brandy",
+    "name": "San Marzano, Sessantanni Grappa Di Primitivo",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 36.0,
+      "max": 36.0
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj San Marzano, Sessantanni Grappa Di Primitivo sa spiced rumom iste večeri.",
+      "en": "The body of San Marzano, Sessantanni Grappa Di Primitivo sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/san-marzano-sessantanni-grappa-di-primitivo-40vol/",
+    "notes": {
+      "hr": "San Marzano, Sessantanni Grappa Di Primitivo drži grožđe i hrast bez peated buke — Italija (40 %), srednje tijelo.",
+      "en": "San Marzano, Sessantanni Grappa Di Primitivo holds grozdje i hrast without peated noise — Italija (40 %), medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-tenuta-tignanello-grappa-di-tignanello-42-vol",
+    "category": "brandy",
+    "name": "Tenuta Tignanello, Grappa Di Tignanello",
+    "style": "brandy-italian",
+    "region": "Italija",
+    "body": 3,
+    "sweetness": 2,
+    "flavorTags": [
+      "grozdje",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 3.5,
+    "priceEUR": {
+      "min": 43.6,
+      "max": 43.6
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 1,
+      "water": 0,
+      "rocks": 1,
+      "highball": 2,
+      "cola": 0,
+      "best": "Koktel / digestif"
+    },
+    "cigarHint": {
+      "hr": "Uz Tenuta Tignanello, Grappa Di Tignanello srednji Habano — grožđe i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "Do not pair Tenuta Tignanello, Grappa Di Tignanello with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/tenuta-tignanello-grappa-di-tignanello-42vol/",
+    "notes": {
+      "hr": "Tenuta Tignanello, Grappa Di Tignanello (42 %) — Italija: grožđe i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Profile of Tenuta Tignanello, Grappa Di Tignanello: grozdje i hrast. That is medium body from the Italija circle (42 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 42.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 3.5,
+    "catalogQualityScore": 3.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-through-the-grapevine-cognac-vaudon-fins-bois-lot-no-75",
+    "category": "brandy",
+    "name": "Through the Grapevine – COGNAC VAUDON Fins Bois Lot No 75",
+    "style": "cognac-vsop",
+    "region": "Cognac, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "voce",
+      "vanilija"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 375.37,
+      "max": 375.37
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto ili velika kocka leda"
+    },
+    "cigarHint": {
+      "hr": "Tijelo Through the Grapevine – COGNAC VAUDON Fins Bois Lot No 75 sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "With Through the Grapevine – COGNAC VAUDON Fins Bois Lot No 75 a medium Habano — voće i vanilija wants warmer smoke, not shade."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/through-the-grapevine-cognac-vaudon-fins-bois-lot-no-75/",
+    "notes": {
+      "hr": "Through the Grapevine – COGNAC VAUDON Fins Bois Lot No 75 drži voće i vanilija bez peated buke — Cognac, Francuska, srednje tijelo.",
+      "en": "Profile of Through the Grapevine – COGNAC VAUDON Fins Bois Lot No 75: voće i vanilija. That is medium body from the Cognac, Francuska circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-through-the-grapevine-vallein-tercinier-petite-champagne-lot-no-38",
+    "category": "brandy",
+    "name": "Through the Grapevine – Vallein Tercinier Petite Champagne Lot No 38",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.5,
+    "priceEUR": {
+      "min": 1299.0,
+      "max": 1299.0
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Uz Through the Grapevine – Vallein Tercinier Petite Champagne Lot No 38 prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "Do not pair Through the Grapevine – Vallein Tercinier Petite Champagne Lot No 38 with spiced rum the same evening."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/through-the-grapevine-vallein-tercinier-petite-champagne-lot-no-38/",
+    "notes": {
+      "hr": "Through the Grapevine – Vallein Tercinier Petite Champagne Lot No 38 — World: hrast i voće u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Through the Grapevine – Vallein Tercinier Petite Champagne Lot No 38 holds hrast i voće without peated noise — World, medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.5,
+    "catalogQualityScore": 6.5,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-vertigo-viljamovka",
+    "category": "brandy",
+    "name": "vertigo viljamovka",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 27.98,
+      "max": 27.98
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj vertigo viljamovka sa spiced rumom iste večeri.",
+      "en": "Do not pair vertigo viljamovka with spiced rum the same evening."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/vertigo-viljamovka/",
+    "notes": {
+      "hr": "Profil vertigo viljamovka: hrast i voće. To je srednje tijelo iz kruga World.",
+      "en": "Profile of vertigo viljamovka: hrast i voće. That is medium body from the World circle."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.5,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-vertigo-sljivovica",
+    "category": "brandy",
+    "name": "vertigo šljivovica",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 26.98,
+      "max": 26.98
+    },
+    "priceApprox": false,
+    "shopHR": "finestvari.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Tijelo vertigo šljivovica sjeda uz robusto; maduro samo ako boca nije suha.",
+      "en": "Do not pair vertigo šljivovica with spiced rum the same evening."
+    },
+    "priceUrl": "https://finestvari.hr/proizvod/vertigo-sljivovica/",
+    "notes": {
+      "hr": "vertigo šljivovica — World: hrast i voće u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "In vertigo šljivovica, hrast i voće leads. Style World; body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.5,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-sokac-rakija-dunjevaca-40-vol",
+    "category": "brandy",
+    "name": "Šokac, Rakija Dunjevača",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 28.6,
+      "max": 28.6
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Šokac, Rakija Dunjevača srednji Habano — grožđe, med i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "With Šokac, Rakija Dunjevača first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/sokac-rakija-dunjevaca-40vol/",
+    "notes": {
+      "hr": "Profil Šokac, Rakija Dunjevača: grožđe, med i hrast. To je srednje tijelo iz kruga Hrvatska (40 %).",
+      "en": "Profile of Šokac, Rakija Dunjevača: grozdje, med i hrast. That is medium body from the Hrvatska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-sokac-rakija-jabukovaca-40-vol",
+    "category": "brandy",
+    "name": "Šokac, Rakija Jabukovača",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.1,
+    "priceEUR": {
+      "min": 20.2,
+      "max": 20.2
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Šokac, Rakija Jabukovača sa spiced rumom iste večeri.",
+      "en": "With Šokac, Rakija Jabukovača first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/sokac-rakija-jabukovaca-40vol/",
+    "notes": {
+      "hr": "U Šokac, Rakija Jabukovača vodi grožđe, med i hrast. Stil Hrvatska (40 %); tijelo srednje.",
+      "en": "Profile of Šokac, Rakija Jabukovača: grozdje, med i hrast. That is medium body from the Hrvatska circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.1,
+    "catalogQualityScore": 5.22,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-sokac-rakija-kajsijevaca-40-vol",
+    "category": "brandy",
+    "name": "Šokac, Rakija Kajsijevača",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 28.6,
+      "max": 28.6
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Šokac, Rakija Kajsijevača sa spiced rumom iste večeri.",
+      "en": "Do not pair Šokac, Rakija Kajsijevača with spiced rum the same evening."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/sokac-rakija-kajsijevaca-40vol/",
+    "notes": {
+      "hr": "Šokac, Rakija Kajsijevača drži grožđe, med i hrast bez peated buke — Hrvatska (40 %), srednje tijelo.",
+      "en": "In Šokac, Rakija Kajsijevača, grozdje, med i hrast leads. Style Hrvatska (40 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.62,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-sokac-rakija-viljamovka-40-vol",
+    "category": "brandy",
+    "name": "Šokac, Rakija Viljamovka",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.1,
+    "priceEUR": {
+      "min": 23.3,
+      "max": 23.3
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Uz Šokac, Rakija Viljamovka prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Šokac, Rakija Viljamovka sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/sokac-rakija-viljamovka-40vol/",
+    "notes": {
+      "hr": "U Šokac, Rakija Viljamovka vodi grožđe, med i hrast. Stil Hrvatska (40 %); tijelo srednje.",
+      "en": "In Šokac, Rakija Viljamovka, grozdje, med i hrast leads. Style Hrvatska (40 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.1,
+    "catalogQualityScore": 5.22,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-sokac-rakija-sljivovica-40-vol",
+    "category": "brandy",
+    "name": "Šokac, Rakija Šljivovica",
+    "style": "vinjak",
+    "region": "Hrvatska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "grozdje",
+      "med",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.1,
+    "priceEUR": {
+      "min": 20.8,
+      "max": 20.8
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 3,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / on the rocks"
+    },
+    "cigarHint": {
+      "hr": "Ne sparuj Šokac, Rakija Šljivovica sa spiced rumom iste večeri.",
+      "en": "The body of Šokac, Rakija Šljivovica sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/sokac-rakija-sljivovica-40vol/",
+    "notes": {
+      "hr": "Šokac, Rakija Šljivovica (40 %) — Hrvatska: grožđe, med i hrast u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Šokac, Rakija Šljivovica holds grozdje, med i hrast without peated noise — Hrvatska (40 %), medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.1,
+    "catalogQualityScore": 5.22,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-soskic-dvor-v-s-40-vol-vinjak",
+    "category": "brandy",
+    "name": "Šoškić, Dvor V.S.",
+    "style": "brandy-other",
+    "region": "World",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "hrast",
+      "voce"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 5.5,
+    "priceEUR": {
+      "min": 32.95,
+      "max": 32.95
+    },
+    "priceApprox": false,
+    "shopHR": "vivat-finavina.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto"
+    },
+    "cigarHint": {
+      "hr": "Uz Šoškić, Dvor V.S. prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "With Šoškić, Dvor V.S. first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://www.vivat-finavina.hr/proizvod/soskic-dvor-v-s-40vol-vinjak/",
+    "notes": {
+      "hr": "Šoškić, Dvor V.S. (40 %) — World: hrast i voće u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "Profile of Šoškić, Dvor V.S.: hrast i voće. That is medium body from the World circle (40 %)."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 40.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 5.5,
+    "catalogQualityScore": 5.5,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-calvados-chateau-du-breuil-reserve-des-seigneurs-xo-20yo-0-70-l",
+    "category": "brandy",
+    "name": "Calvados Château du Breuil Réserve des Seigneurs XO 20YO 0,70 L",
+    "style": "calvados",
+    "region": "Normandija, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "jabuka",
+      "cimet",
+      "hrast"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 7.4,
+    "priceEUR": {
+      "min": 99.0,
+      "max": 99.0
+    },
+    "priceApprox": false,
+    "shopHR": "humidor.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 1,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto / lagano ohlađeno"
+    },
+    "cigarHint": {
+      "hr": "Uz Calvados Château du Breuil Réserve des Seigneurs XO 20YO 0,70 L srednji Habano — jabuka, cimet i hrast traži topliji dim, ne hladniji pokrov.",
+      "en": "With Calvados Château du Breuil Réserve des Seigneurs XO 20YO 0,70 L first sip + the cigar’s first third reveal the bridge."
+    },
+    "priceUrl": "https://humidor.hr/hr/proizvod/calvados-chateau-du-breuil-reserve-des-seigneurs-xo-20yo-070-l/",
+    "notes": {
+      "hr": "Profil Calvados Château du Breuil Réserve des Seigneurs XO 20YO 0,70 L: jabuka, cimet i hrast. To je srednje tijelo iz kruga Normandija, Francuska.",
+      "en": "Calvados Château du Breuil Réserve des Seigneurs XO 20YO 0,70 L — Normandija, Francuska: jabuka, cimet i hrast in medium body. Neat or after dinner, without haste."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 7.4,
+    "catalogQualityScore": 7.8,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
+  },
+  {
+    "id": "brandy-remy-martin-tercet-cognac-fine-champagne-42-vol",
+    "category": "brandy",
+    "name": "Remy Martin Tercet Cognac Fine Champagne",
+    "style": "cognac-vsop",
+    "region": "Cognac, Francuska",
+    "body": 3,
+    "sweetness": 3,
+    "flavorTags": [
+      "voce",
+      "vanilija"
+    ],
+    "additiveStatus": "unknown",
+    "qualityScore": 6.8,
+    "priceEUR": {
+      "min": 128.0,
+      "max": 128.0
+    },
+    "priceApprox": false,
+    "shopHR": "allez.hr",
+    "status": null,
+    "pairable": true,
+    "serving": {
+      "neat": 3,
+      "water": 2,
+      "rocks": 2,
+      "highball": 0,
+      "cola": 0,
+      "best": "Cisto ili velika kocka leda"
+    },
+    "cigarHint": {
+      "hr": "Uz Remy Martin Tercet Cognac Fine Champagne prvi gutljaj + prva trećina cigare otkrivaju most.",
+      "en": "The body of Remy Martin Tercet Cognac Fine Champagne sits with a robusto; maduro only if the bottle is not dry."
+    },
+    "priceUrl": "https://allez.hr/shop/svi-proizvodi/remy-martin-tercet-cognac-fine-champagne-42-vol-07-l-u-poklon-kutiji",
+    "notes": {
+      "hr": "Remy Martin Tercet Cognac Fine Champagne (42 %) — Cognac, Francuska: voće i vanilija u srednje tijelo. Čisto ili nakon večere, bez žurbe.",
+      "en": "In Remy Martin Tercet Cognac Fine Champagne, voće i vanilija leads. Style Cognac, Francuska (42 %); body medium body."
+    },
+    "profileEstimated": true,
+    "shopIngest": true,
+    "abv": 42.0,
+    "shopIngestEnriched": true,
+    "qualityScoreEditorial": 6.8,
+    "catalogQualityScore": 7.35,
+    "qualitySource": "heuristic",
+    "qualityUpdatedAt": "2026-12-17"
   }
 ]

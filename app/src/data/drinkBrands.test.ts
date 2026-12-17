@@ -116,6 +116,9 @@ describe("marke pića", () => {
       "The Bush Rum",
       "Rum Exchange",
       "Rum Nation",
+      "Rum Fire",
+      "Rum Barrel",
+      "Transcontinental Rum Line",
       "818 Tequila", // registrirano ime lifestyle marke (Kendall Jenner)
       "1800 Tequila", // registrirani brand (José Cuervo)
       "Hrvatski lozovača / vinjak (craft)", // generički unos, nije marka
@@ -150,6 +153,12 @@ describe("marke pića", () => {
       "Kyrö", // gin + rye whisky
       "Mackmyra", // gin + whisky
       "Scapegrace", // gin + whisky
+      "Aura", // rakija/grappa + pelinkovac + gin (Aura, Pazin)
+      "Big", // Big Peat / Big Smoke (istinski brendovi, ne krnjatak)
+      "Cambridge", // Cambridge Distillery gin + whisky linije
+      "Krauthaker", // vinjak + vino (Kutjevo)
+      "Lustau", // sherry + brandy de Jerez
+      "Masahiro", // Okinawa gin + Japanese whisky
     ]);
     const suspects = ALL_DRINK_BRANDS.filter((b) => {
       if (b.split(/\s+/).length !== 1 || MULTI_CATEGORY_HOUSES.has(b)) return false;

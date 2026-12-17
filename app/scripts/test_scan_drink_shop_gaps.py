@@ -67,6 +67,16 @@ class GapHelpers(unittest.TestCase):
             "rum",
         )
 
+    def test_suggested_category_regional_brandy_keywords(self) -> None:
+        self.assertEqual(
+            sg.suggested_category({"name": "Krauthaker Vinjak 9 godina"}),
+            "brandy",
+        )
+        self.assertEqual(
+            sg.suggested_category({"name": "Darroze Bas Armagnac 20 ans"}),
+            "brandy",
+        )
+
     def test_canonical_raw_path(self) -> None:
         self.assertEqual(sg.RAW_JSON.name, "drink_shop_listings_raw.json")
 

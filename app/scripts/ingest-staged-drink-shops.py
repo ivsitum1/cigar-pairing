@@ -102,6 +102,12 @@ MINI_RE = re.compile(
     r"(?:0\s*[,.]\s*0[1-5]\s*l|\b50\s*ml\b|\b5\s*cl\b|miniature|sample)",
     re.I,
 )
+NON_SPIRIT_NAME_RE = re.compile(
+    r"(?:\bgin\b|\bvodka\b|\bvotka\b|\bvermut\b|\bbitter\b|\baperol\b|"
+    r"\bcampari\b|\bliker\b|\bliqueur\b|\bwine\b|\bvino\b|"
+    r"\bčaš|\bcase\s+only|samo\s+čaš|poklon\s*bon)",
+    re.I,
+)
 
 
 def slugify(name: str) -> str:
@@ -113,7 +119,9 @@ def slugify(name: str) -> str:
 
 
 def clean_display_name(name: str) -> str:
-    s = name or ""
+    import html
+
+    s = html.unescape(name or "")
     s = re.sub(r"\s*u poklon kutiji.*$", "", s, flags=re.I)
     s = re.sub(r"\s*\d+[.,]\d+\s*%\s*Vol\.?\s*[\d,.]+\s*l.*$", "", s, flags=re.I)
     s = re.sub(r"\s*0[,.]7\s*l.*$", "", s, flags=re.I)
@@ -192,7 +200,50 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--limit", type=int, default=0, help="Max new stubs (0 = all)")
+    ap.add_argument(
+        "--categories",
+        default="",
+        help="Comma list of suggestedCategory values to ingest (empty = all in CATEGORY_FILE)",
+    )
+    ap.add_argument(
+        "--only-new-since-snapshot",
+        action="store_true",
+        help="Only items flagged newSinceLastRun in the gap scan staging",
+    )
+    ap.add_argument(
+        "--include-shops",
+        default="",
+        help="Extra shop ids to ingest even when not new (comma list, e.g. finestvari,vivat)",
+    )
+    ap.add_argument(
+        "--max-best-score",
+        type=float,
+        default=None,
+        help="Skip staging rows whose catalog match score is at or above this (likely duplicates)",
+    )
+    ap.add_argument(
+        "--skip-catalog-name-score",
+        type=float,
+        default=0.88,
+        help="Skip when an existing catalog name scores at or above this (0 disables)",
+    )
+    ap.add_argument(
+        "--min-price",
+        type=float,
+        default=None,
+        help="Minimum price_eur on staged row (for premium-only ingest passes)",
+    )
+    ap.add_argument(
+        "--name-match",
+        default="",
+        help="Regex; ingest only when the listing name matches (case-insensitive)",
+    )
     args = ap.parse_args()
+    allowed_cats: set[str] | None = None
+    if args.categories.strip():
+        allowed_cats = {c.strip().lower() for c in args.categories.split(",") if c.strip()}
+    include_shops = {s.strip().lower() for s in args.include_shops.split(",") if s.strip()}
+    name_match_re = re.compile(args.name_match, re.I) if args.name_match.strip() else None
     if not args.apply:
         args.dry_run = True
 
@@ -223,6 +274,21 @@ def main() -> None:
     reg_ids = list(registry.get("ids") or [])
     existing_ids |= set(reg_ids)
 
+    catalog_index: list[tuple[str, set[str]]] = []
+    mdl = None
+    if args.skip_catalog_name_score and args.skip_catalog_name_score > 0:
+        import importlib.util
+
+        spec = importlib.util.spec_from_file_location(
+            "mdl_ingest", HERE / "match-drink-listings.py"
+        )
+        mdl = importlib.util.module_from_spec(spec)
+        assert spec.loader is not None
+        spec.loader.exec_module(mdl)
+        for _fname, rows in by_file.items():
+            for d in rows:
+                catalog_index.append((d.get("name") or "", mdl.tokens(d.get("name") or "")))
+
     planned: list[tuple[str, dict]] = []
     skipped = 0
     for item in items:
@@ -230,10 +296,47 @@ def main() -> None:
         if cat not in CATEGORY_FILE:
             skipped += 1
             continue
+        if allowed_cats is not None and (cat or "").lower() not in allowed_cats:
+            skipped += 1
+            continue
+        shop_id = (item.get("shop") or "").lower()
+        if args.only_new_since_snapshot or include_shops:
+            is_new = bool(item.get("newSinceLastRun"))
+            if not is_new and shop_id not in include_shops:
+                skipped += 1
+                continue
+        if args.max_best_score is not None:
+            sc = item.get("bestScore")
+            if sc is not None and sc >= args.max_best_score:
+                skipped += 1
+                continue
+        if args.min_price is not None:
+            price = item.get("price_eur")
+            if not isinstance(price, (int, float)) or price < args.min_price:
+                skipped += 1
+                continue
         name = item.get("name") or ""
+        if name_match_re is not None and not name_match_re.search(name):
+            skipped += 1
+            continue
         if MINI_RE.search(name):
             skipped += 1
             continue
+        if NON_SPIRIT_NAME_RE.search(name):
+            skipped += 1
+            continue
+        if catalog_index and mdl is not None:
+            it_toks = mdl.tokens(clean_display_name(name))
+            dup = 0.0
+            for _dn, dt in catalog_index:
+                if not mdl.listing_extras_ok(it_toks, dt):
+                    continue
+                dup = max(dup, mdl.score(it_toks, dt))
+                if dup >= args.skip_catalog_name_score:
+                    break
+            if dup >= args.skip_catalog_name_score:
+                skipped += 1
+                continue
         url = (item.get("url") or "").rstrip("/").lower()
         if url and url in url_seen:
             skipped += 1

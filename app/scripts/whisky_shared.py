@@ -24,23 +24,23 @@ ECUGA_CATEGORIES: list[tuple[str, str, str]] = [
 ]
 
 STYLE_RULES: list[tuple[str, str, str, int, int, list[str]]] = [
-    (r"islay|ardbeg|laphroaig|lagavulin|bowmore|caol ila|kilchoman|octomore|bruichladdich", "islay-peated", "Islay, Škotska", 4, 1, ["dim", "iodin", "medicinski"]),
-    (r"campbeltown|springbank|glengyle|kilkerran|longrow", "campbeltown", "Campbeltown, Škotska", 4, 2, ["dim", "sol", "slane"]),
-    (r"peated|peat|torf|peated malt", "islay-peated", "Peated, Škotska", 4, 1, ["dim", "slane"]),
-    (r"highland park|talisker|jura|highland(?! park)", "highland", "Highlands, Škotska", 3, 2, ["med", "hrast", "suho-voce"]),
-    (r"speyside|glenlivet|glenfiddich|macallan|balvenie|glenfarclas|aberlour|glenrothes|cardhu|cragganmore", "speyside-fruity", "Speyside, Škotska", 3, 2, ["suho-voce", "med", "cvjetno"]),
-    (r"sherry|pedro ximenez|oloroso|m PX|double cask|sherry cask|sherry finish", "speyside-sherry", "Sherry cask, Škotska", 4, 3, ["suho-voce", "kakao", "karamela"]),
-    (r"blended scotch|johnnie walker|chivas|dewar|famous grouse|ballantine|teacher", "blended-scotch", "Blended, Škotska", 3, 2, ["karamela", "med", "vanilija"]),
     (r"bourbon|jim beam|maker'?s mark|buffalo trace|wild turkey|four roses|woodford|knob creek|booker", "bourbon", "Kentucky, SAD", 4, 3, ["karamela", "vanilija", "kokos"]),
     (r"tennessee|jack daniel", "tennessee", "Tennessee, SAD", 4, 3, ["karamela", "vanilija", "maple"]),
     (r"\brye\b|rye whiskey|bulleit rye|rittenhouse|pikesville", "rye", "Rye, SAD", 4, 2, ["papar", "karamela", "hrast"]),
     (r"irish|jameson|redbreast|green spot|yellow spot|bushmills|teeling|powers|writer", "irish-pot-still", "Irska", 3, 3, ["med", "vanilija", "kremasto"]),
     (r"single pot still|pot still", "irish-pot-still", "Irska pot still", 4, 3, ["med", "zacini", "kremasto"]),
-    (r"japanese|japan|yamazaki|hakushu|nikka|yoichi|miyagikyo|chichibu|matsui|kavalan", "japanese", "Japan", 3, 2, ["cvjetno", "citrus", "hrast"]),
+    (r"taiwan|kavalan", "world", "Tajvan", 3, 2, ["tropsko-voce", "suho-voce"]),
+    (r"japanese|japan|yamazaki|hakushu|nikka|yoichi|miyagikyo|chichibu|matsui|akashi|masahiro", "japanese", "Japan", 3, 2, ["cvjetno", "citrus", "hrast"]),
     (r"canadian|crown royal|canadian club", "canadian", "Kanada", 3, 2, ["karamela", "vanilija"]),
     (r"indian|amrut|paul john|-rampur", "world", "Indija", 3, 2, ["tropsko-voce", "zacini"]),
-    (r"taiwan|kavalan", "world", "Tajvan", 3, 2, ["tropsko-voce", "suho-voce"]),
     (r"australian|starward", "world", "Australija", 3, 2, ["tropsko-voce", "karamela"]),
+    (r"islay|ardbeg|laphroaig|lagavulin|bowmore|caol ila|kilchoman|octomore|bruichladdich", "islay-peated", "Islay, Škotska", 4, 1, ["dim", "iodin", "medicinski"]),
+    (r"campbeltown|springbank|glengyle|kilkerran|longrow", "campbeltown", "Campbeltown, Škotska", 4, 2, ["dim", "sol", "slane"]),
+    (r"highland park|talisker|jura|highland(?! park)", "highland", "Highlands, Škotska", 3, 2, ["med", "hrast", "suho-voce"]),
+    (r"speyside|glenlivet|glenfiddich|macallan|balvenie|glenfarclas|aberlour|glenrothes|cardhu|cragganmore", "speyside-fruity", "Speyside, Škotska", 3, 2, ["suho-voce", "med", "cvjetno"]),
+    (r"blended scotch|johnnie walker|chivas|dewar|famous grouse|ballantine|teacher|william lawson", "blended-scotch", "Blended, Škotska", 3, 2, ["karamela", "med", "vanilija"]),
+    (r"peated|peat|torf|peated malt|big peat", "islay-peated", "Peated, Škotska", 4, 1, ["dim", "slane"]),
+    (r"sherry|pedro ximenez|oloroso|m PX|double cask|sherry cask|sherry finish", "speyside-sherry", "Sherry cask, Škotska", 4, 3, ["suho-voce", "kakao", "karamela"]),
 ]
 
 NON_PAIRABLE_EXPR = {"flavored", "rtd", "liqueur", "mixing"}
@@ -154,6 +154,68 @@ def normalize_region(region: str, style: str | None = None) -> str:
     if "," in right or any(m in right.lower() for m in geo_markers):
         return right
     return r
+
+
+def normalize_scotch_region(style: str, region: str) -> str:
+    """Map heuristic Scotch labels to strings ``scotchRegionOf`` understands."""
+    r = region or ""
+    if r in (
+        "Peated, Škotska",
+        "Sherry cask, Škotska",
+        "Blended, Škotska",
+        "Škotska (blended malt)",
+    ):
+        if style == "islay-peated" or r.startswith("Peated"):
+            return "Islay, Škotska"
+        if style == "speyside-sherry" or "Sherry" in r:
+            return "Speyside, Škotska"
+        if style.startswith("speyside"):
+            return "Speyside, Škotska"
+        if style == "highland":
+            return "Highland, Škotska"
+        if style == "campbeltown":
+            return "Campbeltown, Škotska"
+        if style == "lowland":
+            return "Lowland, Škotska"
+        if style == "island":
+            return "Orkney, Škotska"
+        return "Škotska (blend)"
+    return r
+
+
+def whisky_origin_country(style: str, region: str) -> str:
+    r = region or ""
+    s = style or ""
+    if "Irska" in r or s.startswith("irish"):
+        return "Irska"
+    if "SAD" in r or s in ("bourbon", "rye", "tennessee"):
+        return "SAD"
+    if "Japan" in r or s == "japanese":
+        return "Japan"
+    if s == "canadian" or "Kanada" in r or "Canada" in r:
+        return "Kanada"
+    if "Tajvan" in r or "Taiwan" in r:
+        return "Tajvan"
+    if "Indija" in r or "India" in r:
+        return "Indija"
+    if "Austral" in r:
+        return "Australija"
+    if (
+        "Škotska" in r
+        or "Skotska" in r
+        or s.startswith("speyside")
+        or s
+        in (
+            "highland",
+            "islay-peated",
+            "island",
+            "campbeltown",
+            "lowland",
+            "blended-scotch",
+        )
+    ):
+        return "Škotska"
+    return "World"
 
 
 def detect_style_region(name: str, ecuga_category: str = "") -> tuple[str, str, int, int, list[str]]:
