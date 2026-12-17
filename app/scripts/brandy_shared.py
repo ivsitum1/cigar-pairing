@@ -25,6 +25,7 @@ __all__ = [
     "detect_category_type",
     "detect_style_region",
     "detect_sweetening",
+    "extract_age",
     "estimate_quality",
     "extract_abv",
     "find_best_catalog_match",
@@ -109,8 +110,14 @@ AGE_TIER_RE = [
     (r"\bxxo\b|\bxo\b|extra old|hors d|paradis|louis xiii", "xo"),
     (r"vsop|v\.s\.o\.p|1738|reserve", "vsop"),
     (r"\bvs\b|v\.s\.|three star|3 star", "vs"),
-    (r"\b(\d{1,2})\s*(?:yo|years?|jears?|god|ans)\b", "age"),
+    (r"\b(\d{1,2})\s*(?:yo|years?|jears?|god|ans?)\b", "age"),
 ]
+
+_STATED_AGE_RE = re.compile(
+    r"\b(\d{1,2})\s*(?:yo|years?(?:\s*old)?|jears?|god|ans?)\b",
+    re.I,
+)
+_ASSEMBLAGE_AGE_RE = re.compile(r"\bassemblages?\s+(\d{1,2})\b", re.I)
 
 
 def match_tokens(name: str) -> set[str]:
@@ -169,9 +176,20 @@ def detect_age_tier(name: str) -> str:
             if tier == "age":
                 return "nas"
             return tier
-    if re.search(r"\b\d{1,2}\s*(?:yo|years?|jears?|ans)\b", low, re.I):
+    if re.search(r"\b\d{1,2}\s*(?:yo|years?|jears?|god|ans?)\b", low, re.I):
         return "nas"
     return "unknown"
+
+
+def extract_age(name: str) -> int | None:
+    """Numeric bottle age from YO / French ans / HR god / German jears, etc."""
+    m = _STATED_AGE_RE.search(name)
+    if m:
+        return int(m.group(1))
+    m = _ASSEMBLAGE_AGE_RE.search(name)
+    if m:
+        return int(m.group(1))
+    return None
 
 
 def detect_style_region(name: str, ecuga_category: str = "") -> tuple[str, str, int, int, list[str]]:
@@ -234,7 +252,27 @@ def estimate_quality(
         return 3.5
     score = 5.5
     tier_bonus = {"vs": 0.0, "vsop": 0.5, "xo": 1.5, "hors": 2.0, "nas": 0.3, "unknown": 0.0}
-    score += tier_bonus.get(age_tier, 0.0)
+    age = extract_age(name)
+    if age is not None:
+        if age >= 30:
+            age_bonus = 1.5
+        elif age >= 20:
+            age_bonus = 1.2
+        elif age >= 15:
+            age_bonus = 0.9
+        elif age >= 12:
+            age_bonus = 0.6
+        elif age >= 10:
+            age_bonus = 0.4
+        elif age >= 8:
+            age_bonus = 0.2
+        else:
+            age_bonus = 0.0
+        # Stated age replaces the flat NAS fallback, never a stronger explicit tier.
+        named_tier_bonus = 0.0 if age_tier in ("nas", "unknown") else tier_bonus.get(age_tier, 0.0)
+        score += max(age_bonus, named_tier_bonus)
+    else:
+        score += tier_bonus.get(age_tier, 0.0)
     low = name.lower()
     for brand in PREMIUM_BRANDS:
         if brand in low:

@@ -1,7 +1,7 @@
 {
   "_comment": "Ručne korekcije kataloga (URL, aliasi, serije) — zero fabrication. Pokreće calibrate-drink-catalog-quality.py.",
   "calibration": {
-    "brandy": "Damped style offset vs cognac-xo anchor; curated capped at editorial+0.2 and 9.35 ceiling.",
+    "brandy": "Damped style offset vs cognac-xo anchor; low editorial (<6.75) caps upward cross-style lift at +0.12; heuristic without RR capped at 7.8; curated capped at editorial+0.2 and 9.35 ceiling.",
     "rum": "Curated+RR blended with m=28 and floor editorial−1.15; heuristic cap 7.8 without RR; YouTube tier does not use style prior for RR blend.",
     "whisky": "Damped cross-style offset vs speyside-sherry anchor; low editorial (<6.75) caps upward boost at +0.12; curated/youtube capped editorial+0.25 and 9.25 ceiling; 7.8 cap applies only to qualitySource heuristic (profileEstimated auto-estimates, ~41), not Drinx-ingested rows with editorial scores; Drinx whisky → curated; youtube 274 ids; Whiskybase blend when whiskybase_raw.json exists; fetch blocked HTTP 403 Cloudflare on VM."
   },
