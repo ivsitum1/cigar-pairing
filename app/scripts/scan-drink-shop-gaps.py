@@ -305,8 +305,6 @@ def ecs_lineup_parent(best_drink: dict | None, listing_name: str) -> bool:
     """True when the shop title names a child of a seriesOverview / lineup row."""
     if not best_drink:
         return False
-    if best_drink.get("seriesOverview"):
-        return True
     low = (listing_name or "").lower()
     for item in best_drink.get("lineup") or []:
         if not isinstance(item, str):
