@@ -114,7 +114,7 @@ AGE_TIER_RE = [
 ]
 
 _STATED_AGE_RE = re.compile(
-    r"\b(\d{1,2})\s*(?:yo|years?\s*old|jears?|god|ans?)\b",
+    r"\b(\d{1,2})\s*(?:yo|years?(?:\s*old)?|jears?|god|ans?)\b",
     re.I,
 )
 _ASSEMBLAGE_AGE_RE = re.compile(r"\bassemblages?\s+(\d{1,2})\b", re.I)
@@ -251,22 +251,27 @@ def estimate_quality(
     if category in NON_PAIRABLE_CATEGORIES:
         return 3.5
     score = 5.5
+    tier_bonus = {"vs": 0.0, "vsop": 0.5, "xo": 1.5, "hors": 2.0, "nas": 0.3, "unknown": 0.0}
     age = extract_age(name)
     if age is not None:
         if age >= 30:
-            score += 1.5
+            age_bonus = 1.5
         elif age >= 20:
-            score += 1.2
+            age_bonus = 1.2
         elif age >= 15:
-            score += 0.9
+            age_bonus = 0.9
         elif age >= 12:
-            score += 0.6
+            age_bonus = 0.6
         elif age >= 10:
-            score += 0.4
+            age_bonus = 0.4
         elif age >= 8:
-            score += 0.2
+            age_bonus = 0.2
+        else:
+            age_bonus = 0.0
+        # Stated age replaces the flat NAS fallback, never a stronger explicit tier.
+        named_tier_bonus = 0.0 if age_tier in ("nas", "unknown") else tier_bonus.get(age_tier, 0.0)
+        score += max(age_bonus, named_tier_bonus)
     else:
-        tier_bonus = {"vs": 0.0, "vsop": 0.5, "xo": 1.5, "hors": 2.0, "nas": 0.3, "unknown": 0.0}
         score += tier_bonus.get(age_tier, 0.0)
     low = name.lower()
     for brand in PREMIUM_BRANDS:
