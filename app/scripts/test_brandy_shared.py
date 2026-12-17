@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 
-from brandy_shared import detect_style_region
+from brandy_shared import detect_age_tier, detect_style_region
 
 
 class DetectStyleRegionTests(unittest.TestCase):
@@ -59,6 +59,16 @@ class DetectStyleRegionTests(unittest.TestCase):
     def test_vs_not_confused_with_vsop(self) -> None:
         style, *_ = detect_style_region("Camus VERY SPECIAL Intensely Aromatic Cognac")
         self.assertEqual(style, "cognac-vs")
+
+
+class DetectAgeTierTests(unittest.TestCase):
+    def test_french_ans_age_statement(self) -> None:
+        for name in (
+            "Darroze Grand Assemblage 40 ans Bas-Armagnac",
+            "Delord 15 Ans Bas-Armagnac",
+            "Baron de Sigognac 20 ans",
+        ):
+            self.assertEqual(detect_age_tier(name), "nas", msg=name)
 
 
 if __name__ == "__main__":

@@ -11674,5 +11674,16 @@
    }
   ],
   "parseStrategy": "hero"
+ },
+ {
+  "sourceId": "16902",
+  "slug": "foursquare-2011-single-blended-ecs-mark-xxiv-12-year",
+  "url": "https://rumratings.com/rum/16902-foursquare-2011-single-blended-ecs-mark-xxiv-12-year",
+  "name": "Foursquare 2011 Single Blended ECS Mark XXIV 12 Year",
+  "brand": "Foursquare",
+  "rating": 9.0,
+  "votes": 31,
+  "reviews": [],
+  "parseStrategy": "catalog-alias-sync"
  }
 ]

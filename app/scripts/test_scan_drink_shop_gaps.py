@@ -91,6 +91,25 @@ class GapHelpers(unittest.TestCase):
             self.assertEqual(len(indexed), 1)
             self.assertIn("https://allez.hr/shop/svi-proizvodi/hampden-8", by_url)
 
+    def test_ecs_lineup_parent_detects_mark_token(self) -> None:
+        parent = {
+            "id": "rum-foursquare-ecs-detente-2005",
+            "seriesOverview": True,
+            "lineup": ["Mark XXIV", "Detente"],
+        }
+        self.assertTrue(
+            sg.ecs_lineup_parent(
+                parent,
+                "Foursquare 12 YO SELECTION MARK XXIV Exceptional Cask 2011 60%",
+            )
+        )
+        self.assertFalse(
+            sg.ecs_lineup_parent(
+                parent,
+                "Foursquare Spiced Rum 37,5%",
+            )
+        )
+
     def test_classify_tier_a(self) -> None:
         url = "https://allez.hr/shop/svi-proizvodi/hampden-hlcf-classic-60-43-vol-07l"
         known = {url}

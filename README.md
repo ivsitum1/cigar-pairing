@@ -40,7 +40,7 @@ indeksima rangiranim po kvaliteti za sipping uz cigaru.
     Kombinacija cigare i pića izlazi samo iznad 80 % slaganja; kad u traženoj
     kategoriji nema pogotka, prijedlog prelazi na najbližu susjednu (whisky →
     brandy → rum → vino) prije nego što dira budžet ili oblik poklona
-  - `src/data/*.json` — indeksi (544 rum, 861 whiskyja, 150 brandy/grappa, 298 gin,
+  - `src/data/*.json` — indeksi (545 rum, 861 whiskyja, 151 brandy/grappa, 298 gin,
     124 vina, 76 tequila, 50 kava, 13 digestiva, 3293 cigara);
     build ih dijeli u odvojene chunkove (`data-cigars`, `data-whiskies`, `data-rums`…) radi
     paralelnog downloada i boljeg cachea

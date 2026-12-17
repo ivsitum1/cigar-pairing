@@ -497,6 +497,49 @@ def best_match(name: str, candidates: list[dict], key: str = "name", floor: floa
     return best if best[1] >= floor else (None, best[1])
 
 
+def source_id_from_alias(value: str) -> str:
+    """Rules value may be a RumRatings URL or bare numeric sourceId."""
+    text = (value or "").strip()
+    m = re.search(r"/(?:brands|rum)/(\d+)", text, re.I)
+    if m:
+        return m.group(1)
+    return text
+
+
+def lookup_community_by_source_id(source_id: str, community: list[dict]) -> dict | None:
+    target = str(source_id).strip()
+    if not target:
+        return None
+    for cand in community:
+        if str(cand.get("sourceId") or "") == target:
+            return cand
+    return None
+
+
+def community_match_for_catalog(
+    drink: dict,
+    community: list[dict],
+    *,
+    aliases: dict[str, str] | None = None,
+    min_votes: int = 25,
+    fuzzy_floor: float = 0.72,
+) -> dict | None:
+    """Catalog drink → RumRatings row: manual alias first, then fuzzy name match."""
+    rid = drink.get("id") or ""
+    alias_map = aliases or {}
+    if rid in alias_map:
+        hit = lookup_community_by_source_id(source_id_from_alias(alias_map[rid]), community)
+        if hit and (hit.get("votes") or 0) >= min_votes:
+            return hit
+
+    hit, score = best_match(drink.get("name") or "", community, floor=0.7)
+    if not hit or (hit.get("votes") or 0) < min_votes:
+        return None
+    if score < fuzzy_floor:
+        return None
+    return hit
+
+
 # ------------------------------------------------------------- statistics
 
 

@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from rumratings_shared import (  # noqa: E402
+    community_match_for_catalog,
     USER_AGENT,
     best_match,
     catalog_target_urls,
@@ -213,6 +214,27 @@ class TestMatching(unittest.TestCase):
         self.assertEqual(hit["name"], "Doorly's XO")
         self.assertGreaterEqual(score, 0.55)
         self.assertIsNone(best_match("Zacapa 23", pool, floor=0.55)[0])
+
+    def test_catalog_alias_links_low_fuzzy_scores(self):
+        drink = {
+            "id": "rum-foursquare-mark-xxiv-12-ecs",
+            "name": "Foursquare Mark XXIV 12 YO Exceptional Cask Selection 2011 60%",
+        }
+        community = [
+            {
+                "sourceId": "16902",
+                "name": "Foursquare 2011 Single Blended ECS Mark XXIV 12 Year",
+                "rating": 9.0,
+                "votes": 31,
+            }
+        ]
+        aliases = {
+            "rum-foursquare-mark-xxiv-12-ecs": "https://rumratings.com/rum/16902-foursquare-2011-single-blended-ecs-mark-xxiv-12-year"
+        }
+        self.assertLess(match_score(drink["name"], community[0]["name"]), 0.72)
+        hit = community_match_for_catalog(drink, community, aliases=aliases)
+        self.assertIsNotNone(hit)
+        self.assertEqual(hit["sourceId"], "16902")
 
 
 class TestRobotsAndSitemap(unittest.TestCase):
