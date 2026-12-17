@@ -24,6 +24,13 @@ export function isHeuristicQualitySource(d: Drink): boolean {
     return false;
   }
   const src = (d.additiveSource ?? "").trim();
+  // Whisky Drinx ingest carries editorial scores — cap only profileEstimated rows.
+  if (d.category === "whisky") {
+    if (d.profileEstimated && !/excel master/i.test(src)) {
+      return true;
+    }
+    return d.qualitySource === "heuristic";
+  }
   if (HEURISTIC_SOURCE.test(src)) return true;
   if (d.profileEstimated && !/excel master|systembolaget|fat rum pirate|alko lab/i.test(src)) {
     return true;

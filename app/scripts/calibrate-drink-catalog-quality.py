@@ -55,13 +55,13 @@ def detect_base_tier(
     is_drinx = "Drinx ingest heuristika" in src or "Heuristika — nije lab" in detail_en
 
     if category == "whisky":
+        # Only auto-estimated profiles get heuristic tier + 7.8 cap; Drinx rows keep
+        # substantive editorial scores (shop ingest label ≠ rum-style price heuristic).
         if d.get("profileEstimated"):
             return "heuristic"
         if d["id"] in youtube_ids:
             return "youtube-curated"
-        if is_drinx:
-            return "heuristic"
-        if "Excel MASTER" in src or d["id"] in neutral_q:
+        if "Excel MASTER" in src or d["id"] in neutral_q or is_drinx:
             return "curated"
         return "curated"
 

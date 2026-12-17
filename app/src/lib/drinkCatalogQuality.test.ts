@@ -96,6 +96,21 @@ describe("catalog quality sort", () => {
     ).toBe(true);
   });
 
+  it("whisky Drinx with curated provenance is not heuristic-capped", () => {
+    const drinxWhisky = stub({
+      id: "wh-x",
+      name: "X",
+      category: "whisky",
+      qualitySource: "curated",
+      catalogQualityScore: 9.4,
+      qualityScore: 9.4,
+      additiveSource: "Drinx ingest heuristika",
+    });
+    expect(isHeuristicQualitySource(drinxWhisky)).toBe(false);
+    expect(catalogSortScore(drinxWhisky)).toBe(9.4);
+    expect(formatCatalogQualityScore(drinxWhisky, { catalog: true })).toBe("9.4");
+  });
+
   it("brandy_shared detect_age_tier recognises French ans", () => {
     const scriptsDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "../../scripts");
     const out = execSync(

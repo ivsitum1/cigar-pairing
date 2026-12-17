@@ -4,6 +4,9 @@ from __future__ import annotations
 
 import unittest
 
+import importlib.util
+import pathlib
+
 from drink_catalog_calibration_lib import (
     WHISKY_HEURISTIC_CAP,
     brandy_catalog_score,
@@ -12,6 +15,15 @@ from drink_catalog_calibration_lib import (
     rum_community_catalog_score,
     whisky_catalog_score,
 )
+
+_spec = importlib.util.spec_from_file_location(
+    "calibrate_drink_catalog_quality",
+    pathlib.Path(__file__).resolve().parent / "calibrate-drink-catalog-quality.py",
+)
+_cal = importlib.util.module_from_spec(_spec)
+assert _spec.loader is not None
+_spec.loader.exec_module(_cal)
+detect_base_tier = _cal.detect_base_tier
 
 
 class BrandyCalibrationTests(unittest.TestCase):
@@ -89,6 +101,37 @@ class WhiskyCalibrationTests(unittest.TestCase):
             ext_rating=None,
         )
         self.assertEqual(score, 8.5)
+
+    def test_curated_drinx_high_editorial_not_capped(self) -> None:
+        score = whisky_catalog_score(
+            9.4,
+            9.4,
+            0.0,
+            "curated",
+            anchor_median=7.5,
+            ext_rating=None,
+        )
+        self.assertGreater(score, 7.8)
+
+    def test_whisky_drinx_tier_curated_profile_estimated_heuristic(self) -> None:
+        drinx = {
+            "id": "wh-benriach-22-yo-single-malt",
+            "additiveSource": "Drinx ingest heuristika",
+            "profileEstimated": False,
+        }
+        est = {
+            "id": "wh-auchentoshan-12",
+            "additiveSource": "EU pravila: whisky smije samo E150a",
+            "profileEstimated": True,
+        }
+        self.assertEqual(
+            detect_base_tier(drinx, set(), set(), category="whisky"),
+            "curated",
+        )
+        self.assertEqual(
+            detect_base_tier(est, set(), set(), category="whisky"),
+            "heuristic",
+        )
 
 
 if __name__ == "__main__":
