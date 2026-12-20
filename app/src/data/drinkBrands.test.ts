@@ -2,7 +2,13 @@
 // ostati u skladu s podacima — inače filter po marki prikazuje marke bez boca
 // ili gubi boce koje su u međuvremenu dodane.
 import { describe, expect, it } from "vitest";
-import { ALL_DRINKS, ALL_DRINK_BRANDS, drinkBrand, drinksByBrand } from "./index";
+import {
+  ALL_DRINKS,
+  ALL_DRINK_BRANDS,
+  drinkBrand,
+  drinkBrandSlug,
+  drinksByBrand,
+} from "./index";
 
 describe("marke pića", () => {
   // Stilska kava (Ristretto, Brazil Santos) nema proizvođača. Imenovane
@@ -102,7 +108,7 @@ describe("marke pića", () => {
       "tq-reposado-1800-tequila": "1800 Tequila",
       "wh-single-malt-mizunara-cask-matsui": "Matsui",
       "wh-12-years-old-triple-cask-macallan": "Macallan",
-      "gin-orange-kiss-brockmans": "BROCKMAN'S",
+      "gin-orange-kiss-brockmans": "Brockmans",
       "gin-london-dry-gin-berryshka": "Berryshka",
       "rum-seleccion-1992-ron-malteco": "Ron Malteco",
       "wh-royal-salute-21-godina": "Royal Salute",
@@ -126,6 +132,7 @@ describe("marke pića", () => {
       "Four Monkey's Rum",
       "Gin Mare",
       "Gin & P",
+      "GIN & P",
       "The Bush Rum",
       "Rum Exchange",
       "Rum Nation",
@@ -135,6 +142,17 @@ describe("marke pića", () => {
       "818 Tequila", // registrirano ime lifestyle marke (Kendall Jenner)
       "1800 Tequila", // registrirani brand (José Cuervo)
       "Hrvatski lozovača / vinjak (craft)", // generički unos, nije marka
+      "'N Berry Gin",
+      "Bloom London Dry Gin",
+      "Blue Mauritius Gin",
+      "CANNABIS SATIVA GIN",
+      "Drumshanbo Gunpowder Irish Gin",
+      "Gin Mare Mediterranean Gin",
+      "Jacopo Poli, Grappa Amorosa di Settembre",
+      "KI NO BI Kyoto Dry Gin",
+      "Nikka Coffey Gin",
+      "OPIHR Oriental Spiced Gin",
+      "Rhum Rasins",
     ]);
     const bad = ALL_DRINK_BRANDS.filter(
       (b) => !OK.has(b) && b.split(/\s+/).length > 1 && KIND.test(b),
@@ -148,6 +166,89 @@ describe("marke pića", () => {
   // proizvodac rijetko radi i gin i bourbon.
   //
   // Poznate iznimke su stvarni proizvodaci s vise kategorija.
+  it("nema krnjataka iz Ivanove revije (PR #286)", () => {
+    const expected: Record<string, string> = {
+      "br-v-s-o-p-dartigalongue": "Dartigalongue",
+      "wine-beaucastel-cdp": "Château de Beaucastel",
+      "br-chateau-de-montifaud-xo": "Château de Montifaud",
+      "br-boulard-calvados-xo": "Boulard",
+      "brandy-boulard-grand-solage": "Boulard",
+      "wh-yellow-spot-mitchell-son": "Yellow Spot",
+      "wh-yellow-rose-outlaw-bourbon": "Yellow Rose",
+      "wh-the-glenallachie-10yo-cask-strength-batch-8": "GlenAllachie",
+      "wh-glenallachie-12": "GlenAllachie",
+      "wh-the-famous-the-naked-grouse": "Naked Grouse",
+      "wh-sheep-dip-0-7-l": "Sheep Dip",
+      "wh-sheery-cask-tamnavulin": "Tamnavulin",
+      "wh-ian-macleod-s-as-we-get-it-highland-single-malt": "Ian Macleod",
+      "wh-jack-daniel-s-2-case": "Jack Daniel's",
+      "wh-gentleman-jack": "Jack Daniel's",
+      "wh-glen-moray-12y-single-malt": "Glen Moray",
+      "wh-americki-whiskey-slipknot-iowa-no-9-small-batch": "Slipknot",
+      "rum-a-h-riise-non-plus-ultra-la-galante": "A.H. Riise",
+      "rum-bourbon-10-yo-ablforths": "Ableforth's",
+      "rum-spanish-caribbean-xo-1731": "1731",
+    };
+    const wrong: string[] = [];
+    for (const [id, brand] of Object.entries(expected)) {
+      const got = drinkBrand(id);
+      if (got !== brand) wrong.push(`${id}: ${got} ≠ ${brand}`);
+    }
+    expect(wrong).toEqual([]);
+  });
+
+  it("živi katalog nema marki-krnjataka (fragment)", () => {
+    const bad = ALL_DRINK_BRANDS.filter((b) => {
+      const parts = b.trim().split(/\s+/);
+      if (parts.length !== 1) return false;
+      const w = parts[0].toLowerCase().replace(/\.$/, "");
+      const fragments = new Set([
+        "glen",
+        "jack",
+        "yellow",
+        "ian",
+        "sheep",
+        "gentleman",
+        "američki",
+        "sheery",
+        "the",
+        "a",
+        "vsop",
+        "xo",
+        "panama",
+        "small",
+        "broken",
+        "hunter",
+      ]);
+      return fragments.has(w) || /^[a-z]\.?$/.test(w);
+    });
+    expect(bad, bad.join(", ")).toEqual([]);
+  });
+
+  it("nema The X / X duplikata niti više pisnih oblika iste marke", () => {
+    const labels = ALL_DRINK_BRANDS;
+    const theDup: string[] = [];
+    const labelSet = new Set(labels);
+    for (const b of labels) {
+      if (!b.toLowerCase().startsWith("the ") && labelSet.has(`The ${b}`)) {
+        theDup.push(`${b} / The ${b}`);
+      }
+    }
+    const bySlug = new Map<string, string[]>();
+    for (const b of labels) {
+      const slug = drinkBrandSlug(b);
+      const list = bySlug.get(slug) ?? [];
+      list.push(b);
+      bySlug.set(slug, list);
+    }
+    const identityDup = [...bySlug.entries()].filter(([, v]) => v.length > 1);
+    expect(theDup, theDup.join("; ")).toEqual([]);
+    expect(
+      identityDup.map(([s, v]) => `${s}: ${v.join(" | ")}`),
+      "slug duplikati",
+    ).toEqual([]);
+  });
+
   it("jednorječna marka ne spaja različite proizvođače", () => {
     const MULTI_CATEGORY_HOUSES = new Set([
       "Nikka", // whisky + Coffey Gin
@@ -175,6 +276,9 @@ describe("marke pića", () => {
       "Matsui", // Japanese whisky + gin (same distillery)
       "1689", // registrirana marka gina
       "1731", // registrirana linija ruma (Spanish Caribbean XO 1731)
+      "Drumshanbo", // The Shed Distillery gin + pot still whiskey
+      "MASAHIRO", // Okinawa gin + whisky (shop casing)
+      "Few", // Evanston FEW gin + bourbon
     ]);
     const suspects = ALL_DRINK_BRANDS.filter((b) => {
       if (b.split(/\s+/).length !== 1 || MULTI_CATEGORY_HOUSES.has(b)) return false;

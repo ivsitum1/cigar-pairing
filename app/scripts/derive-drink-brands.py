@@ -25,6 +25,7 @@ import json
 import re
 import sys
 import unicodedata
+from collections import Counter, defaultdict
 from pathlib import Path
 
 APP = Path(__file__).resolve().parent.parent
@@ -41,9 +42,51 @@ FILES = ["rums", "whiskies", "brandies", "gins", "wines", "tequilas", "digestifs
 GENERIC = {
     "the", "ron", "rhum", "rum", "gin", "gran", "don", "el", "la", "le", "les",
     "casa", "chateau", "château", "castello", "domaine", "tenuta", "vina",
-    "viña", "san", "santa", "dom", "ile", "isle",
+    "viña", "san", "santa", "dom", "ile", "isle", "bodega", "bodegas", "cantina",
+    "finca", "clos", "marquis", "maison",
     # LCP: "Royal Salute" vs "Royal Tokaji" inace padaju na "Royal".
     "royal",
+}
+
+# Samo ove rijeci kao cijela marka = krnjatak (LCP trazi dublje).
+FRAGMENT_BRANDS = GENERIC | {
+    "glen", "ben", "loch", "port", "old", "wild", "red", "black", "white", "blue",
+    "green", "gold", "golden", "silver", "big", "little", "king", "queen",
+    "captain", "admiral", "colonel", "copper", "iron", "stone", "three", "four",
+    "five", "two", "yellow", "gentleman", "sheep", "jack", "ian", "single",
+    "blended", "reserve", "cask", "sheery", "sheery", "američki", "škotski",
+    "irski", "japanski", "francuski", "kubanski", "jamajčanski", "karipski",
+    "domaći", "british", "central", "spanish", "cuban", "panama", "finest",
+    "authentic", "original", "v.s.o.p.", "vsop", "vs", "xo", "xxo", "small",
+    "broken", "hunter", "cannabis", "panama",
+}
+
+GEOGRAPHIC_LEADING = {
+    "panama", "cuba", "jamaica", "barbados", "british", "central", "spanish",
+    "nicaragua", "venezuela", "martinique", "guadeloupe", "trinidad", "guyana",
+}
+
+FIRST_NAME_FRAGMENTS = {
+    "jack", "jim", "john", "johnny", "johnnie", "george", "william", "robert",
+    "charles", "james", "thomas", "henry", "arthur", "edward", "daniel", "samuel",
+    "paul", "jean", "pierre", "michel", "henri", "louis", "francois", "don", "ian",
+    "santa", "san", "saint", "st", "st.",
+}
+
+GRADE_LEADING = {
+    "v.s.o.p.", "vsop", "v.s.o.p", "vs", "v.s.", "xo", "xxo", "napoleon",
+}
+
+# HR shop kategorijske riječi — nikad marka.
+HR_ORIGIN_LEADING = {
+    "američki", "americki", "škotski", "skotski", "irski", "japanski", "francuski",
+    "kubanski", "jamajčanski", "jamajcanski", "karipski", "domaći", "domaci",
+}
+
+TYPO_CASK_PREFIX = {"sheery", "shery"}
+
+KNOWN_EXPRESSION_BRANDS = {
+    "gentleman jack": "Jack Daniel's",
 }
 
 # Stilske / shop kategorijske rijeci na pocetku — ne ulaze u GENERIC (ne lome LCP za "The Kraken").
@@ -189,10 +232,336 @@ def _leading_brand_chunk(words: list[str], max_words: int = 3) -> str:
     return " ".join(chunk)
 
 
+def _is_fragment_brand(brand: str) -> bool:
+    """True kad marka ne može stajati sama (Glen, Jack, Chateau de, V.S.O.P.)."""
+    if not brand.strip():
+        return True
+    parts = brand.split()
+    if len(parts) == 1:
+        w = _norm(parts[0])
+        if w in FRAGMENT_BRANDS or w in FIRST_NAME_FRAGMENTS:
+            return True
+        if re.match(r"^[a-z]\.?$", w):
+            return True
+        if re.match(r"^\d+\s*yo$", w, re.I):
+            return True
+        return False
+    n = tuple(_norm(p) for p in parts)
+    if n == ("chateau", "de") or n == ("château", "de"):
+        return True
+    if n == ("the", "famous"):
+        return True
+    if len(parts) == 2 and re.match(r"^\d+$", parts[0]) and _norm(parts[1]) == "yo":
+        return True
+    return False
+
+
+def _second_words_diverge(splits: list[list[str]], depth: int) -> bool:
+    """Više različitih riječi na sljedećoj razini = LCP je preplitanje kuca."""
+    if depth < 1:
+        return False
+    seconds: set[str] = set()
+    for split in splits:
+        if len(split) > depth:
+            seconds.add(_norm(split[depth]))
+    return len(seconds) > 1
+
+
+def _strip_grade_prefix(words: list[str]) -> list[str]:
+    rest = list(words)
+    while rest and _norm(rest[0]) in GRADE_LEADING:
+        rest = rest[1:]
+    return rest
+
+
+def _strip_hr_origin_prefix(words: list[str]) -> list[str]:
+    if not words:
+        return words
+    if _norm(words[0]) in HR_ORIGIN_LEADING:
+        rest = words[1:]
+        while rest and _norm(rest[0]) in {"whiskey", "whisky", "rum", "rhum", "gin", "brandy"}:
+            rest = rest[1:]
+        return rest if rest else words
+    return words
+
+
+def _initials_leading_brand(words: list[str]) -> str | None:
+    """A. H. Riise / J.W. Walker — inicijali ne smiju biti marka 'A.'."""
+    if len(words) < 2:
+        return None
+    w0 = words[0].strip(".,'")
+    w1 = words[1].strip(".,'")
+    if re.match(r"^[A-Za-z]\.?$", w0) and (
+        re.match(r"^[A-Za-z]\.?$", w1) or w1.endswith(".")
+    ):
+        take = _span_connectors(words, min(3, len(words)))
+        return " ".join(words[:take])
+    return None
+
+
+def _line_1731_brand(words: list[str]) -> str | None:
+    if words and _norm(words[-1]) == "1731":
+        return "1731"
+    return None
+
+
+def _typo_producer_brand(words: list[str]) -> str | None:
+    """Shop typo 'Ablforths' → Ableforth's."""
+    hay = " ".join(_norm(w) for w in words)
+    if "ablforth" in hay:
+        return "Ableforth's"
+    return None
+
+
+def _two_word_house_prefix(words: list[str]) -> str | None:
+    """Poznata dvorječna kuća — Yellow Spot, Glen Moray, Sheep Dip…"""
+    if len(words) < 2:
+        return None
+    pair = (_norm(words[0]), _norm(words[1]))
+    two_word = {
+        ("yellow", "spot"), ("yellow", "rose"), ("sheep", "dip"), ("port", "charlotte"),
+        ("glen", "moray"), ("glen", "scotia"), ("glen", "breton"), ("glen", "fiddich"),
+        ("glen", "dronach"), ("jack", "daniel's"), ("jack", "daniels"), ("ian", "macleod's"),
+        ("broken", "bones"), ("hunter", "laing"),
+    }
+    if pair in two_word:
+        return " ".join(words[:2])
+    return None
+
+
+def _trim_brand_tail_words(parts: list[str]) -> list[str]:
+    """Skini opisne repove koji su upali u LCP (Glen Scotia Double, Yellow Rose OUTLAW)."""
+    tail = TAIL_NOISE | STYLE_LEADING | {
+        "outlaw", "bourbon", "rye", "mitchell", "son", "edition", "batch", "select",
+    }
+    trimmed = list(parts)
+    while len(trimmed) > 2 and _norm(trimmed[-1]) in tail:
+        trimmed.pop()
+    while len(trimmed) > 2 and _norm(trimmed[-1]) in {"&"}:
+        trimmed.pop()
+    return trimmed
+
+
+def _cap_fixed_house(words: list[str], brand: str) -> str:
+    """Neke kuće u shopu nose '… Gin' u naslovu, ali marka je jedna riječ."""
+    if words and _norm(words[0]) == "drumshanbo":
+        return _brand_casing_from_name(words[0], " ".join(words))
+    return brand
+
+
+def _polish_brand_label(brand: str) -> str:
+    if brand.lower().startswith("chateau de "):
+        return "Château de " + brand[11:]
+    if brand.lower().startswith("chateau du "):
+        return "Château du " + brand[11:]
+    brand = brand.strip().rstrip(",").strip()
+    # A. H. RIISE → uskladi s ostatkom kataloga (A.H. Riise).
+    toks = brand.split()
+    if (
+        len(toks) >= 3
+        and re.match(r"^[A-Za-z]\.?$", toks[0].strip(".,'"))
+        and re.match(r"^[A-Za-z]\.?$", toks[1].strip(".,'"))
+    ):
+        i0 = toks[0].strip(".,'")[0].upper()
+        i1 = toks[1].strip(".,'")[0].upper()
+        rest = " ".join(toks[2:])
+        rest = rest[:1].upper() + rest[1:].lower() if rest.isupper() else rest
+        return f"{i0}.{i1}. {rest}"
+    if brand.endswith("'s") and brand.lower().startswith("ian macleod"):
+        return "Ian Macleod"
+    return brand
+
+
+def _brand_casing_from_name(brand: str, name: str) -> str:
+    """Uskladi pisanje marke s početkom imena boce (BOULARD vs Boulard)."""
+    b_words = brand.split()
+    n_words = name.split()
+    if len(n_words) < len(b_words):
+        return brand
+    if tuple(_norm(w) for w in n_words[: len(b_words)]) != tuple(_norm(w) for w in b_words):
+        return brand
+    return " ".join(n_words[: len(b_words)]).rstrip(",").strip()
+
+
+def _pick_canonical_label(candidates: list[tuple[str, int]]) -> str:
+    """Odaberi jedno pisanje: bez The (osim obveznih), ne cijeli ALL CAPS."""
+    for label, _ in candidates:
+        if _requires_leading_the(label):
+            return label
+    for label, _ in candidates:
+        low = label.lower()
+        if low.startswith("the "):
+            continue
+        if not label.isupper():
+            return label
+    for label, _ in candidates:
+        if not label.lower().startswith("the "):
+            return _canonical_without_the(label)
+    return candidates[0][0]
+
+
+def _unify_brand_casing(brands: dict[str, str], names: dict[str, str]) -> dict[str, str]:
+    """Jedna identitet-slug = jedna marka; odluči pisanje po frekvenciji u imenima."""
+    tallies: dict[str, Counter[str]] = defaultdict(Counter)
+    for did, brand in brands.items():
+        nm = names.get(did, brand)
+        key = _identity_slug(brand)
+        tallies[key][_brand_casing_from_name(brand, nm)] += 1
+    canon = {
+        key: _pick_canonical_label(cnt.most_common())
+        for key, cnt in tallies.items()
+    }
+    return {did: canon[_identity_slug(b)] for did, b in brands.items()}
+
+
+# Registrirano ime nosi "The"; ne spajati s verzijom bez člana.
+THE_REQUIRED_LOWER = frozenset({
+    "the famous grouse",
+    "the real mccoy",
+    "the kraken",
+    "the demon's share",
+    "the demons share",
+    "the bush rum",
+    "the dead rabbit",
+})
+
+
+def _requires_leading_the(brand: str) -> bool:
+    low = brand.lower().strip()
+    if low in THE_REQUIRED_LOWER:
+        return True
+    return low.startswith("the famous grouse") or low.startswith("the real mccoy")
+
+
+def _canonical_without_the(brand: str) -> str:
+    """Kanon bez vodećeg The, osim registrirano-obveznih marki."""
+    if _requires_leading_the(brand):
+        return brand
+    low = brand.lower()
+    if low.startswith("the "):
+        return brand[4:].lstrip() if brand[4:5].isupper() else brand[4:]
+    return brand
+
+
+def _merge_the_canonical(
+    brands: dict[str, str], _names: dict[str, str]
+) -> tuple[dict[str, str], int]:
+    """Spoji The X i X u jednu marku (preferiraj X). Vrati broj spojenih parova."""
+    labels_before = set(brands.values())
+    pairs_before = sum(
+        1
+        for b in labels_before
+        if not b.lower().startswith("the ") and f"The {b}" in labels_before
+    )
+
+    out: dict[str, str] = {}
+    for did, b in brands.items():
+        canon = _canonical_without_the(b)
+        if not _requires_leading_the(canon) and not _requires_leading_the(b):
+            bare = _canonical_without_the(canon)
+            the_alt = f"The {bare}"
+            if the_alt in labels_before and bare in labels_before:
+                canon = bare
+            elif b.lower().startswith("the "):
+                canon = bare
+        out[did] = canon
+
+    labels_after = set(out.values())
+    pairs_after = sum(
+        1
+        for b in labels_after
+        if not b.lower().startswith("the ") and f"The {b}" in labels_after
+    )
+    merged_pairs = pairs_before - pairs_after
+    return out, merged_pairs
+
+
+def _identity_slug(brand: str) -> str:
+    """Slug bez vodećeg The — za detekciju duplikata (Château ≈ Chateau)."""
+    s = _canonical_without_the(brand)
+    return slugify(s)
+
+
 def _singleton_brand(words: list[str]) -> str:
     """Jedna boca bez LCP grupe — izbjegni prvu rijec kad je kategorija/stil."""
     if not words:
         return ""
+
+    full = " ".join(words)
+    expr = KNOWN_EXPRESSION_BRANDS.get(full.lower())
+    if expr:
+        return expr
+
+    line = _line_1731_brand(words)
+    if line:
+        return line
+
+    typo = _typo_producer_brand(words)
+    if typo:
+        return typo
+
+    initials = _initials_leading_brand(words)
+    if initials:
+        return initials
+
+    words = _strip_hr_origin_prefix(words)
+    words = _strip_grade_prefix(words)
+
+    if words and _norm(words[0]) in {"bourbon", "whiskey", "whisky", "rum"}:
+        words = words[1:]
+    while len(words) >= 2 and re.match(r"^\d+$", words[0]) and _norm(words[1]) == "yo":
+        words = words[2:]
+
+    pref = _two_word_house_prefix(words)
+    if pref:
+        return _polish_brand_label(pref)
+
+    if words and _norm(words[0]) in GEOGRAPHIC_LEADING:
+        trail = _trailing_producer(words)
+        if trail:
+            return _polish_brand_label(trail)
+
+    if words and _norm(words[0]) in TYPO_CASK_PREFIX:
+        trail = _trailing_producer(words)
+        if trail:
+            return trail
+
+    if (
+        len(words) >= 2
+        and _norm(words[0]) in FIRST_NAME_FRAGMENTS
+        and re.search(r"['’]s$", words[1].strip("(),.'’\""), re.I)
+    ):
+        return " ".join(words[:2])
+
+    if len(words) >= 2 and _norm(words[0]) == "sheep" and _norm(words[1]) == "dip":
+        return "Sheep Dip"
+
+    if (
+        len(words) >= 3
+        and _norm(words[0]) == "the"
+        and _norm(words[1]) == "famous"
+        and _norm(words[2]) == "the"
+    ):
+        # The Famous The Naked Grouse → Naked Grouse (sestra The Famous Grouse).
+        return "Naked Grouse"
+
+    if (
+        len(words) >= 3
+        and _norm(words[0]) == "the"
+        and _norm(words[1]) == "famous"
+        and _norm(words[2]) != "the"
+    ):
+        return " ".join(words[:3])
+
+    if len(words) >= 2 and _norm(words[0]) == "the" and _norm(words[1]) == "original":
+        trail = _trailing_producer(words)
+        if trail:
+            return _polish_brand_label(trail)
+        if len(words) > 2:
+            return _leading_brand_chunk(words[2:], 2)
+
+    if len(words) >= 3 and _norm(words[0]) in {"chateau", "château"} and _norm(words[1]) == "de":
+        return " ".join(words[: _span_connectors(words, 3)])
 
     # "Ron Quorhum" / "Ron Malteco" bilo gdje u naslovu.
     for j, w in enumerate(words):
@@ -249,7 +618,10 @@ def _singleton_brand(words: list[str]) -> str:
         return _leading_brand_chunk(words, 2)
 
     take = 2 if _norm(words[0]) in GENERIC and len(words) > 1 else 1
-    return " ".join(words[: _span_connectors(words, take)])
+    brand = " ".join(words[: _span_connectors(words, take)])
+    if _is_fragment_brand(brand):
+        return _leading_brand_chunk(words, min(3, len(words)))
+    return brand
 
 
 def _span_connectors(words: list[str], take: int) -> int:
@@ -315,15 +687,26 @@ def derive_all(names: dict[str, str]) -> dict[str, str]:
             lcp.pop()
         if not lcp:
             return _singleton_brand(words)
+        if _is_fragment_brand(" ".join(lcp)) or _second_words_diverge(split, len(lcp)):
+            return brand_for(name, len(lcp) + 1)
+        pref = _two_word_house_prefix(words)
+        if pref:
+            return _polish_brand_label(pref)
+        lcp = _trim_brand_tail_words(lcp)
         brand = " ".join(lcp)
+        if _is_fragment_brand(brand):
+            return brand_for(name, len(lcp) + 1)
         if _norm(lcp[0]) in {"solera", "seleccion", "selección"}:
             for j, w in enumerate(words):
                 if _norm(w) in ("ron", "rhum") and j + 1 < len(words):
                     end = _span_connectors(words, j + 2)
-                    return " ".join(words[j:end])
-        return brand
+                    return _polish_brand_label(" ".join(words[j:end]))
+        return _polish_brand_label(_cap_fixed_house(words, brand))
 
-    return {i: brand_for(n) for i, n in names.items()}
+    return {
+        i: _polish_brand_label(_cap_fixed_house(n.split(), brand_for(n)))
+        for i, n in names.items()
+    }
 
 
 def slugify(label: str) -> str:
@@ -372,6 +755,8 @@ def main() -> int:
         for d in json.loads((DATA / "coffees.json").read_text(encoding="utf-8"))
     }
     brands = derive_all(names)
+    brands, _the_pairs_merged = _merge_the_canonical(brands, names)
+    brands = _unify_brand_casing(brands, names)
     for cid, brand in overrides.items():
         if cid in brands:
             brands[cid] = brand
@@ -380,6 +765,18 @@ def main() -> int:
                 print(f"override za nepostojeću kavu: {cid}", file=sys.stderr)
                 return 1
             brands[cid] = brand
+
+    brands = _unify_brand_casing(brands, names)
+    brands, the_pairs_merged_2 = _merge_the_canonical(brands, names)
+    brands = {
+        did: _polish_brand_label(
+            b if _requires_leading_the(b) else _canonical_without_the(b)
+        )
+        for did, b in brands.items()
+    }
+    brands = _unify_brand_casing(brands, names)
+    brands = {did: b.rstrip(",").strip() for did, b in brands.items()}
+    total_the_pairs_merged = _the_pairs_merged + the_pairs_merged_2
 
     collisions = slug_collisions(brands)
     if collisions:
@@ -410,7 +807,13 @@ def main() -> int:
 
     OUT.write_text(text, encoding="utf-8")
     uniq = sorted(set(brands.values()))
-    print(f"{len(brands)} pica -> {len(uniq)} marki ({len(overrides)} rucnih ispravki)")
+    the_dup = sum(
+        1 for b in uniq if not b.lower().startswith("the ") and f"The {b}" in uniq
+    )
+    print(
+        f"{len(brands)} pica -> {len(uniq)} marki ({len(overrides)} rucnih ispravki); "
+        f"the-merge: {total_the_pairs_merged} parova, preostalo The-duplikata: {the_dup}",
+    )
     return 0
 
 

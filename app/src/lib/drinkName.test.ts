@@ -96,6 +96,19 @@ describe("bottleLabel — naziv boce unutar marke", () => {
     expect(bottleLabel("Foursquare Détente", "Foursquare")).toBe("Détente");
   });
 
+  it("skida ime marke bez obzira na veličinu slova (shop ALL CAPS)", () => {
+    expect(
+      bottleLabel("BOULARD GRAND SOLAGE", "Boulard"),
+    ).toBe("GRAND SOLAGE");
+    expect(bottleLabel("Jack Daniel's No. 7", "JACK DANIEL'S")).toBe("No. 7");
+  });
+
+  it("skida The <Brand> kad je marka u katalogu bez The", () => {
+    expect(bottleLabel("The Macallan 12", "Macallan")).toBe("12");
+    expect(bottleLabel("The GlenAllachie 15y", "GlenAllachie")).toBe("15y");
+    expect(bottleLabel("THE BALVENIE 14", "Balvenie")).toBe("14");
+  });
+
   it("ime jednako marki ostaje cijelo", () => {
     expect(bottleLabel("Zacapa", "Zacapa")).toBe("Zacapa");
   });
