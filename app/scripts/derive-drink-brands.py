@@ -151,7 +151,16 @@ def _trailing_producer(words: list[str]) -> str | None:
             chunk = words[i - 2 : i + 1]
             if len(chunk) <= MAX_BRAND_WORDS:
                 return " ".join(chunk)
-        return w.strip("(),.'’\"")
+        # Posvojni oblik + "Reserve" ("Chairman's Reserve" u "... Chairman's Reserve 1931")
+        cleaned = w.strip("(),.'’\"")
+        if (
+            re.search(r"['’]s$", cleaned, re.I)
+            and i + 1 < len(words)
+            and _norm(words[i + 1]) == "reserve"
+        ):
+            nxt = words[i + 1].strip("(),.'’\"")
+            return f"{cleaned} {nxt}"
+        return cleaned
     return None
 
 
@@ -165,7 +174,19 @@ def _strip_leading_descriptors(words: list[str]) -> list[str]:
 
 def _leading_brand_chunk(words: list[str], max_words: int = 3) -> str:
     take = _span_connectors(words, min(max_words, len(words)))
-    return " ".join(words[:take])
+    chunk = list(words[:take])
+    trimmed_noise = False
+    while len(chunk) > 1:
+        last = _norm(chunk[-1])
+        next_is_noise = len(chunk) < len(words) and _norm(words[len(chunk)]) in TAIL_NOISE
+        if last in TAIL_NOISE or re.match(r"^\d+(?:y|yo)$", last):
+            chunk.pop()
+            trimmed_noise = True
+        elif re.match(r"^\d+$", last) and (trimmed_noise or next_is_noise):
+            chunk.pop()
+        else:
+            break
+    return " ".join(chunk)
 
 
 def _singleton_brand(words: list[str]) -> str:

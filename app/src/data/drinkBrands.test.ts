@@ -106,6 +106,8 @@ describe("marke pića", () => {
       "gin-london-dry-gin-berryshka": "Berryshka",
       "rum-seleccion-1992-ron-malteco": "Ron Malteco",
       "wh-royal-salute-21-godina": "Royal Salute",
+      "rum-1931-finest-st-lucia-chairman-s-reserve": "Chairman's Reserve",
+      "rum-23-anos-solera-ophyum": "Ophyum",
     };
     const wrong: string[] = [];
     for (const [id, brand] of Object.entries(expected)) {

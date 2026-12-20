@@ -99,6 +99,20 @@ class DeriveDrinkBrandsTest(unittest.TestCase):
         self.assertEqual(brands["b"], "The Real McCoy")
         self.assertEqual(brands["c"], "The Demon's Share")
 
+    def test_finest_trailing_possessive_reserve(self) -> None:
+        names = {
+            "a": "Finest St. Lucia Chairman's Reserve 1931",
+        }
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "Chairman's Reserve")
+
+    def test_solera_leading_chunk_drops_age_words(self) -> None:
+        names = {
+            "a": "Solera Ophyum 23 Anos",
+        }
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "Ophyum")
+
 
 if __name__ == "__main__":
     unittest.main()
