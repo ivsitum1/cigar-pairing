@@ -204,6 +204,75 @@ class DeriveDrinkBrandsTest(unittest.TestCase):
         frags = sorted({b for b in brands.values() if ddb._is_fragment_brand(b)})
         self.assertEqual(frags, [], msg=f"fragment brands: {frags[:20]}")
 
+    def test_multi_expression_house_not_split(self) -> None:
+        names = {
+            "a": "Rémy Martin VSOP",
+            "b": "Rémy Martin XO",
+            "c": "Johnnie Walker Black Label",
+            "d": "Johnnie Walker Blue Label",
+            "e": "Mount Gay Eclipse",
+            "f": "Mount Gay XO",
+        }
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "Rémy Martin")
+        self.assertEqual(brands["b"], "Rémy Martin")
+        self.assertEqual(brands["c"], "Johnnie Walker")
+        self.assertEqual(brands["d"], "Johnnie Walker")
+        self.assertEqual(brands["e"], "Mount Gay")
+        self.assertEqual(brands["f"], "Mount Gay")
+
+    def test_demons_share_curly_apostrophe_keeps_required_the(self) -> None:
+        names = {"a": "The Demon\u2019s Share 12y"}
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "The Demon\u2019s Share")
+        self.assertTrue(ddb._requires_leading_the(brands["a"]))
+        merged, _ = ddb._merge_the_canonical(brands, names)
+        self.assertEqual(merged["a"], "The Demon\u2019s Share")
+
+    def test_compact_initials_ah_riise(self) -> None:
+        names = {
+            "a": "A.H. Riise XO",
+            "b": "A. H. RIISE NON PLUS ULTRA LA GALANTE",
+        }
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "A.H. Riise")
+        self.assertEqual(brands["b"], "A.H. Riise")
+        self.assertTrue(ddb._is_fragment_brand("A.H."))
+
+    def test_merge_the_keeps_standalone_the_brands(self) -> None:
+        brands = {
+            "a": "The London",
+            "b": "The Peat",
+            "c": "The Macallan",
+            "d": "Macallan",
+        }
+        merged, pairs = ddb._merge_the_canonical(brands, {})
+        self.assertEqual(merged["a"], "The London")
+        self.assertEqual(merged["b"], "The Peat")
+        self.assertEqual(merged["c"], "Macallan")
+        self.assertEqual(merged["d"], "Macallan")
+        self.assertEqual(pairs, 1)
+
+    def test_hr_origin_viski_stripped(self) -> None:
+        names = {
+            "a": "Indijski viski Amrut Cask Strenght",
+            "b": "Indijski viski Amrut Peated Single Malt",
+            "c": "Indijski viski Paul John Classic Select Cask",
+            "c2": "Indijski viski Paul John Peated SELECT Cask",
+            "d": "Indijski viski Single Malt Edited Paul John",
+            "e": "Tajvanski viski Kavalan Single malt",
+            "f": "Tajvanski viski Bourbon Oak Matured Kavalan",
+            "g": "Njemački viski Aureum Classic 8 yo",
+        }
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "Amrut")
+        self.assertEqual(brands["b"], "Amrut")
+        self.assertEqual(brands["c"], "Paul John")
+        self.assertEqual(brands["d"], "Paul John")
+        self.assertEqual(brands["e"], "Kavalan")
+        self.assertEqual(brands["f"], "Kavalan")
+        self.assertEqual(brands["g"], "Aureum")
+
 
 if __name__ == "__main__":
     unittest.main()

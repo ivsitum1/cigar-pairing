@@ -279,6 +279,7 @@ describe("marke pića", () => {
       "Drumshanbo", // The Shed Distillery gin + pot still whiskey
       "MASAHIRO", // Okinawa gin + whisky (shop casing)
       "Few", // Evanston FEW gin + bourbon
+      "Berryshka", // slovenska destilerija (gin + single malt whisky)
     ]);
     const suspects = ALL_DRINK_BRANDS.filter((b) => {
       if (b.split(/\s+/).length !== 1 || MULTI_CATEGORY_HOUSES.has(b)) return false;

@@ -481,16 +481,18 @@ export interface DrinkBrandStats {
 export function drinkBrandStats(brand: string): DrinkBrandStats {
   const bottles = drinksByBrand(brand);
   const categories: DrinkCategory[] = [];
-  const countrySet = new Set<string>();
+  const countries: string[] = [];
+  const seenOrigins = new Set<string>();
   let minPrice: number | null = null;
   let best: number | null = null;
   for (const d of bottles) {
     if (!categories.includes(d.category)) categories.push(d.category);
-    if (d.country?.trim()) countrySet.add(d.country.trim());
-    if (d.region?.trim()) {
-      for (const part of d.region.split(/,\s*/)) {
-        const p = part.trim();
-        if (p) countrySet.add(p);
+    const origin = d.country?.trim() || d.region?.trim();
+    if (origin) {
+      const key = origin.toLocaleLowerCase();
+      if (!seenOrigins.has(key)) {
+        seenOrigins.add(key);
+        countries.push(origin);
       }
     }
     if (d.priceEUR && (minPrice == null || d.priceEUR.min < minPrice)) {
@@ -505,7 +507,7 @@ export function drinkBrandStats(brand: string): DrinkBrandStats {
     slug: slugifyLabel(brand),
     count: bottles.length,
     categories,
-    countries: [...countrySet],
+    countries,
     minPriceEUR: minPrice,
     bestQuality: best,
   };

@@ -54,11 +54,12 @@ FRAGMENT_BRANDS = GENERIC | {
     "green", "gold", "golden", "silver", "big", "little", "king", "queen",
     "captain", "admiral", "colonel", "copper", "iron", "stone", "three", "four",
     "five", "two", "yellow", "gentleman", "sheep", "jack", "ian", "single",
-    "blended", "reserve", "cask", "sheery", "sheery", "američki", "škotski",
+    "blended", "reserve", "cask", "bourbon", "sheery", "američki", "škotski",
     "irski", "japanski", "francuski", "kubanski", "jamajčanski", "karipski",
-    "domaći", "british", "central", "spanish", "cuban", "panama", "finest",
+    "domaći", "indijski", "tajvanski", "tajvai", "njemački", "njemacki",
+    "slovenski", "british", "central", "spanish", "cuban", "panama", "finest",
     "authentic", "original", "v.s.o.p.", "vsop", "vs", "xo", "xxo", "small",
-    "broken", "hunter", "cannabis", "panama",
+    "broken", "hunter", "cannabis",
 }
 
 GEOGRAPHIC_LEADING = {
@@ -81,6 +82,7 @@ GRADE_LEADING = {
 HR_ORIGIN_LEADING = {
     "američki", "americki", "škotski", "skotski", "irski", "japanski", "francuski",
     "kubanski", "jamajčanski", "jamajcanski", "karipski", "domaći", "domaci",
+    "indijski", "tajvanski", "tajvai", "njemački", "njemacki", "slovenski",
 }
 
 TYPO_CASK_PREFIX = {"sheery", "shery"}
@@ -157,6 +159,10 @@ def _norm(w: str) -> str:
     return w.strip("(),.'’\"").lower()
 
 
+def _norm_apos(s: str) -> str:
+    return s.replace("’", "'").replace("‘", "'")
+
+
 def _namelike(w: str) -> bool:
     """Rijec koja moze biti dio imena: pocinje slovom, nije broj ni zagrada."""
     s = w.strip("(),.'’\"")
@@ -187,8 +193,10 @@ def _trailing_producer(words: list[str]) -> str | None:
         if _norm(w) in TAIL_NOISE or _norm(w) in GENERIC:
             i -= 1
             continue
-        # Dvije rijeci s veznikom na kraju (npr. Ron Malteco, Sailor Jerry)
+        # Dvije rijeci s veznikom na kraju (npr. Ron Malteco, Sailor Jerry, Paul John)
         if i >= 1 and _norm(words[i - 1]) in {"ron", "rhum"}:
+            return " ".join(words[i - 1 : i + 1])
+        if i >= 1 and _norm(words[i - 1]) in FIRST_NAME_FRAGMENTS and _namelike(words[i - 1]):
             return " ".join(words[i - 1 : i + 1])
         if i >= 2 and _norm(words[i - 1]) in CONNECTORS and _namelike(words[i - 2]):
             chunk = words[i - 2 : i + 1]
@@ -241,7 +249,7 @@ def _is_fragment_brand(brand: str) -> bool:
         w = _norm(parts[0])
         if w in FRAGMENT_BRANDS or w in FIRST_NAME_FRAGMENTS:
             return True
-        if re.match(r"^[a-z]\.?$", w):
+        if re.match(r"^[a-z]\.?$", w) or re.match(r"^(?:[a-z]\.){2,}$", parts[0].lower()):
             return True
         if re.match(r"^\d+\s*yo$", w, re.I):
             return True
@@ -256,17 +264,6 @@ def _is_fragment_brand(brand: str) -> bool:
     return False
 
 
-def _second_words_diverge(splits: list[list[str]], depth: int) -> bool:
-    """Više različitih riječi na sljedećoj razini = LCP je preplitanje kuca."""
-    if depth < 1:
-        return False
-    seconds: set[str] = set()
-    for split in splits:
-        if len(split) > depth:
-            seconds.add(_norm(split[depth]))
-    return len(seconds) > 1
-
-
 def _strip_grade_prefix(words: list[str]) -> list[str]:
     rest = list(words)
     while rest and _norm(rest[0]) in GRADE_LEADING:
@@ -279,16 +276,25 @@ def _strip_hr_origin_prefix(words: list[str]) -> list[str]:
         return words
     if _norm(words[0]) in HR_ORIGIN_LEADING:
         rest = words[1:]
-        while rest and _norm(rest[0]) in {"whiskey", "whisky", "rum", "rhum", "gin", "brandy"}:
+        while rest and _norm(rest[0]) in {
+            "viski", "whiskey", "whisky", "rum", "rhum", "gin", "brandy",
+        }:
             rest = rest[1:]
         return rest if rest else words
     return words
 
 
 def _initials_leading_brand(words: list[str]) -> str | None:
-    """A. H. Riise / J.W. Walker — inicijali ne smiju biti marka 'A.'."""
+    """A. H. Riise / A.H. Riise / J.W. Walker — inicijali ne smiju biti marka 'A.'."""
     if len(words) < 2:
         return None
+    if (
+        _norm(words[0]) not in GRADE_LEADING
+        and re.match(r"^(?:[A-Za-z]\.){2,3}$", words[0])
+        and _namelike(words[1])
+    ):
+        take = _span_connectors(words, 2)
+        return " ".join(words[:take])
     w0 = words[0].strip(".,'")
     w1 = words[1].strip(".,'")
     if re.match(r"^[A-Za-z]\.?$", w0) and (
@@ -427,7 +433,7 @@ THE_REQUIRED_LOWER = frozenset({
 
 
 def _requires_leading_the(brand: str) -> bool:
-    low = brand.lower().strip()
+    low = _norm_apos(brand).lower().strip()
     if low in THE_REQUIRED_LOWER:
         return True
     return low.startswith("the famous grouse") or low.startswith("the real mccoy")
@@ -448,29 +454,32 @@ def _merge_the_canonical(
 ) -> tuple[dict[str, str], int]:
     """Spoji The X i X u jednu marku (preferiraj X). Vrati broj spojenih parova."""
     labels_before = set(brands.values())
+    bare_by_slug: dict[str, str] = {}
+    for b in sorted(labels_before):
+        if not b.lower().startswith("the "):
+            bare_by_slug.setdefault(slugify(b), b)
+
     pairs_before = sum(
         1
         for b in labels_before
-        if not b.lower().startswith("the ") and f"The {b}" in labels_before
+        if b.lower().startswith("the ") and slugify(b[4:]) in bare_by_slug
     )
 
     out: dict[str, str] = {}
     for did, b in brands.items():
-        canon = _canonical_without_the(b)
-        if not _requires_leading_the(canon) and not _requires_leading_the(b):
-            bare = _canonical_without_the(canon)
-            the_alt = f"The {bare}"
-            if the_alt in labels_before and bare in labels_before:
-                canon = bare
-            elif b.lower().startswith("the "):
-                canon = bare
-        out[did] = canon
+        if b.lower().startswith("the ") and not _requires_leading_the(b):
+            bare_match = bare_by_slug.get(slugify(b[4:]))
+            if bare_match:
+                out[did] = bare_match
+                continue
+        out[did] = b
 
     labels_after = set(out.values())
+    bare_after = {slugify(b) for b in labels_after if not b.lower().startswith("the ")}
     pairs_after = sum(
         1
         for b in labels_after
-        if not b.lower().startswith("the ") and f"The {b}" in labels_after
+        if b.lower().startswith("the ") and slugify(b[4:]) in bare_after
     )
     merged_pairs = pairs_before - pairs_after
     return out, merged_pairs
@@ -592,7 +601,7 @@ def _singleton_brand(words: list[str]) -> str:
         take = _span_connectors(words, 2)
         if take < len(words) and take == 2:
             nxt = _norm(words[take])
-            mid = _norm(words[1])
+            mid = _norm_apos(_norm(words[1]))
             if (
                 mid in {"real", "demon's", "demons"}
                 and _namelike(words[take])
@@ -654,12 +663,36 @@ def derive_all(names: dict[str, str]) -> dict[str, str]:
     dijele samo "Ardbeg", pa je to marka; "Johnnie Walker Black/Blue Label"
     dijele obje rijeci. Kad ispadne genericna rijec ("Ron"), trazi se dublje.
     """
-    values = list(names.values())
+    stripped_names: dict[str, str] = {}
+    had_origin: set[str] = set()
+    plain_first_words: set[str] = set()
+    for i, n in names.items():
+        w = n.split()
+        s = _strip_hr_origin_prefix(w)
+        stripped_names[i] = " ".join(s)
+        if s != w:
+            had_origin.add(i)
+        elif w:
+            plain_first_words.add(_norm(w[0]))
 
-    def brand_for(name: str, level: int = 1) -> str:
+    values = list(stripped_names.values())
+    all_first_words = {_norm(v.split()[0]) for v in values if v.split()}
+
+    def brand_for(name: str, level: int = 1, from_origin: bool = False) -> str:
         words = name.split()
         if not words:
             return name
+        if from_origin and (
+            _norm(words[0]) not in plain_first_words or _norm(words[0]) in FRAGMENT_BRANDS
+        ):
+            trail = _trailing_producer(words)
+            if (
+                trail
+                and not _is_fragment_brand(trail)
+                and _norm(trail.split()[0]) in all_first_words
+                and _norm(trail) != _norm(words[0])
+            ):
+                return trail
         key = tuple(_norm(w) for w in words[:level])
         group = [n for n in values if tuple(_norm(w) for w in n.split()[:level]) == key]
         if len(group) < 2:
@@ -687,7 +720,7 @@ def derive_all(names: dict[str, str]) -> dict[str, str]:
             lcp.pop()
         if not lcp:
             return _singleton_brand(words)
-        if _is_fragment_brand(" ".join(lcp)) or _second_words_diverge(split, len(lcp)):
+        if _is_fragment_brand(" ".join(lcp)):
             return brand_for(name, len(lcp) + 1)
         pref = _two_word_house_prefix(words)
         if pref:
@@ -704,8 +737,13 @@ def derive_all(names: dict[str, str]) -> dict[str, str]:
         return _polish_brand_label(_cap_fixed_house(words, brand))
 
     return {
-        i: _polish_brand_label(_cap_fixed_house(n.split(), brand_for(n)))
-        for i, n in names.items()
+        i: _polish_brand_label(
+            _cap_fixed_house(
+                stripped_names[i].split(),
+                brand_for(stripped_names[i], from_origin=(i in had_origin)),
+            )
+        )
+        for i in names
     }
 
 
@@ -768,12 +806,7 @@ def main() -> int:
 
     brands = _unify_brand_casing(brands, names)
     brands, the_pairs_merged_2 = _merge_the_canonical(brands, names)
-    brands = {
-        did: _polish_brand_label(
-            b if _requires_leading_the(b) else _canonical_without_the(b)
-        )
-        for did, b in brands.items()
-    }
+    brands = {did: _polish_brand_label(b) for did, b in brands.items()}
     brands = _unify_brand_casing(brands, names)
     brands = {did: b.rstrip(",").strip() for did, b in brands.items()}
     total_the_pairs_merged = _the_pairs_merged + the_pairs_merged_2

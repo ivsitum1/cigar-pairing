@@ -83,4 +83,10 @@ describe("indeks marki pića", () => {
     expect(drinksByBrand("Nepostojeća")).toEqual([]);
     expect(drinkBrandStats("Nepostojeća").count).toBe(0);
   });
+
+  it("countries ne miješa podregije kad boca već ima country", () => {
+    const remy = drinkBrandStats("Rémy Martin");
+    expect(remy.countries).toContain("Francuska");
+    expect(remy.countries).not.toContain("Cognac");
+  });
 });

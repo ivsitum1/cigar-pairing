@@ -34,6 +34,7 @@ MULTI_CATEGORY_HOUSES = {
     "Kavalan", "Poli", "Tobermory", "Copeland", "Dingle", "FEW", "Kyrö", "Mackmyra",
     "Scapegrace", "Aura", "Big", "Cambridge", "Krauthaker", "Lustau", "Masahiro",
     "Matsui", "1689", "1731", "Drumshanbo", "MASAHIRO", "Masahiro", "Few", "FEW",
+    "Berryshka",
 }
 
 
