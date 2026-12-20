@@ -82,10 +82,30 @@ GRADE_LEADING = {
 HR_ORIGIN_LEADING = {
     "američki", "americki", "škotski", "skotski", "irski", "japanski", "francuski",
     "kubanski", "jamajčanski", "jamajcanski", "karipski", "domaći", "domaci",
-    "indijski", "tajvanski", "tajvai", "njemački", "njemacki", "slovenski",
+    "indijski", "tajvanski", "tajvai", "kanadski", "velški", "velski", "engleski",
+    "švedski", "svedski", "njemački", "njemacki", "australijski", "novozelandski",
+    "meksički", "meksicki", "kolumbijski", "venezuelanski", "peruanski", "brazilski",
+    "dominikanski", "portorikanski", "talijanski", "španjolski", "spanjolski",
+    "portugalski", "hrvatski", "srpski", "slovenski", "grčki", "grcki", "turski",
+    "ruski", "ukrajinski", "belgijski", "švicarski", "svicarski", "austrijski",
+    "nizozemski", "danski", "norveški", "norveski", "finski", "islandski", "waleski",
+    "škotska", "skotska", "irska", "japanska", "američka", "americka",
+}
+
+# Nakon HR_ORIGIN često slijedi vrsta pića — ne ulazi u marku.
+HR_ORIGIN_SPIRIT_TAIL = {
+    "whiskey", "whisky", "viski", "rum", "rhum", "gin", "brandy", "konjak", "rakija",
+    "vino", "wine", "cognac", "armagnac", "calvados", "grappa", "vinjak", "tequila",
+    "bourbon", "scotch", "liker", "liqueur",
+}
+
+FRAGMENT_BRANDS |= HR_ORIGIN_LEADING | {
+    "london", "peat", "six", "broody", "temple", "singapore", "irish", "velvet",
 }
 
 TYPO_CASK_PREFIX = {"sheery", "shery"}
+
+_COMPACT_INITIALS_RE = re.compile(r"^(?:[A-Za-z]\.){2,}$")
 
 KNOWN_EXPRESSION_BRANDS = {
     "gentleman jack": "Jack Daniel's",
@@ -155,12 +175,16 @@ def clean(name: str) -> str:
     return re.sub(r"\s+", " ", n).strip(" -–—,")
 
 
-def _norm(w: str) -> str:
-    return w.strip("(),.'’\"").lower()
-
-
 def _norm_apos(s: str) -> str:
-    return s.replace("’", "'").replace("‘", "'")
+    return s.replace("’", "'").replace("‘", "'").replace("`", "'")
+
+
+def _norm(w: str) -> str:
+    return _norm_apos(w.strip("(),.'’\"")).lower()
+
+
+def _norm_phrase(text: str) -> str:
+    return _norm_apos(text).lower().strip()
 
 
 def _namelike(w: str) -> bool:
@@ -249,7 +273,10 @@ def _is_fragment_brand(brand: str) -> bool:
         w = _norm(parts[0])
         if w in FRAGMENT_BRANDS or w in FIRST_NAME_FRAGMENTS:
             return True
-        if re.match(r"^[a-z]\.?$", w) or re.match(r"^(?:[a-z]\.){2,}$", parts[0].lower()):
+        if re.match(r"^[a-z]\.?$", w):
+            return True
+        raw = parts[0].strip("(),'’\"")
+        if _COMPACT_INITIALS_RE.match(_norm_apos(raw)):
             return True
         if re.match(r"^\d+\s*yo$", w, re.I):
             return True
@@ -260,6 +287,12 @@ def _is_fragment_brand(brand: str) -> bool:
     if n == ("the", "famous"):
         return True
     if len(parts) == 2 and re.match(r"^\d+$", parts[0]) and _norm(parts[1]) == "yo":
+        return True
+    if (
+        len(parts) >= 2
+        and _norm(parts[0]) in HR_ORIGIN_LEADING
+        and _norm(parts[1]) in HR_ORIGIN_SPIRIT_TAIL
+    ):
         return True
     return False
 
@@ -276,9 +309,7 @@ def _strip_hr_origin_prefix(words: list[str]) -> list[str]:
         return words
     if _norm(words[0]) in HR_ORIGIN_LEADING:
         rest = words[1:]
-        while rest and _norm(rest[0]) in {
-            "viski", "whiskey", "whisky", "rum", "rhum", "gin", "brandy",
-        }:
+        while rest and _norm(rest[0]) in HR_ORIGIN_SPIRIT_TAIL:
             rest = rest[1:]
         return rest if rest else words
     return words
@@ -286,17 +317,20 @@ def _strip_hr_origin_prefix(words: list[str]) -> list[str]:
 
 def _initials_leading_brand(words: list[str]) -> str | None:
     """A. H. Riise / A.H. Riise / J.W. Walker — inicijali ne smiju biti marka 'A.'."""
-    if len(words) < 2:
+    if not words:
         return None
+    w0_compact = _norm_apos(words[0].strip("(),'\""))
     if (
-        _norm(words[0]) not in GRADE_LEADING
-        and re.match(r"^(?:[A-Za-z]\.){2,3}$", words[0])
-        and _namelike(words[1])
+        _COMPACT_INITIALS_RE.match(w0_compact)
+        and _norm(words[0]) not in GRADE_LEADING
+        and len(words) >= 2
     ):
         take = _span_connectors(words, 2)
         return " ".join(words[:take])
-    w0 = words[0].strip(".,'")
-    w1 = words[1].strip(".,'")
+    if len(words) < 2:
+        return None
+    w0 = _norm_apos(words[0].strip(".,'"))
+    w1 = _norm_apos(words[1].strip(".,'"))
     if re.match(r"^[A-Za-z]\.?$", w0) and (
         re.match(r"^[A-Za-z]\.?$", w1) or w1.endswith(".")
     ):
@@ -328,7 +362,7 @@ def _two_word_house_prefix(words: list[str]) -> str | None:
         ("yellow", "spot"), ("yellow", "rose"), ("sheep", "dip"), ("port", "charlotte"),
         ("glen", "moray"), ("glen", "scotia"), ("glen", "breton"), ("glen", "fiddich"),
         ("glen", "dronach"), ("jack", "daniel's"), ("jack", "daniels"), ("ian", "macleod's"),
-        ("broken", "bones"), ("hunter", "laing"),
+        ("broken", "bones"), ("hunter", "laing"), ("paul", "john"),
     }
     if pair in two_word:
         return " ".join(words[:2])
@@ -361,8 +395,14 @@ def _polish_brand_label(brand: str) -> str:
     if brand.lower().startswith("chateau du "):
         return "Château du " + brand[11:]
     brand = brand.strip().rstrip(",").strip()
-    # A. H. RIISE → uskladi s ostatkom kataloga (A.H. Riise).
+    # A.H. Riise / A. H. RIISE → uskladi s ostatkom kataloga (A.H. Riise).
     toks = brand.split()
+    if len(toks) >= 2 and _COMPACT_INITIALS_RE.match(_norm_apos(toks[0].strip("(),'\""))):
+        init = toks[0].strip("(),'\"").replace(" ", "")
+        rest = " ".join(toks[1:])
+        if rest.isupper():
+            rest = rest[:1].upper() + rest[1:].lower()
+        return f"{init} {rest}"
     if (
         len(toks) >= 3
         and re.match(r"^[A-Za-z]\.?$", toks[0].strip(".,'"))
@@ -431,22 +471,69 @@ THE_REQUIRED_LOWER = frozenset({
     "the dead rabbit",
 })
 
+# Registrirano ime nosi "The" i ostaje cijelo (ne skraćuj na prvu riječ iza člana).
+THE_REQUIRED_PREFIXES = (
+    "the famous grouse",
+    "the real mccoy",
+    "the demon",
+    "the bush rum",
+    "the dead rabbit",
+    "the london",
+    "the peat",
+    "the six isles",
+    "the broody",
+    "the temple",
+    "the kraken",
+    "the singapore",
+    "the velvet",
+)
+
 
 def _requires_leading_the(brand: str) -> bool:
-    low = _norm_apos(brand).lower().strip()
+    low = _norm_phrase(brand)
     if low in THE_REQUIRED_LOWER:
         return True
-    return low.startswith("the famous grouse") or low.startswith("the real mccoy")
+    return any(low.startswith(p) for p in THE_REQUIRED_PREFIXES)
+
+
+def _bare_after_the(brand: str) -> str:
+    if not brand.lower().startswith("the "):
+        return brand
+    return brand[4:].strip()
+
+
+def _extend_the_brand_take(words: list[str], take: int) -> int:
+    """Proširi 'The …' dok god bi skidanje člana ostavilo krnjatak."""
+    while take < len(words) and take < MAX_BRAND_WORDS:
+        candidate = " ".join(words[:take])
+        bare = _bare_after_the(candidate)
+        if _requires_leading_the(candidate) and not _is_fragment_brand(bare):
+            break
+        bare_parts = bare.split()
+        if len(bare_parts) == 1 and not _is_fragment_brand(bare):
+            break
+        if len(bare_parts) >= 2 and not _is_fragment_brand(bare):
+            break
+        nxt = _span_connectors(words, min(take + 1, len(words)))
+        if nxt <= take:
+            break
+        take = nxt
+    return take
 
 
 def _canonical_without_the(brand: str) -> str:
-    """Kanon bez vodećeg The, osim registrirano-obveznih marki."""
+    """Kanon bez vodećeg The, osim registrirano-obveznih marki / krnjataka."""
     if _requires_leading_the(brand):
         return brand
-    low = brand.lower()
-    if low.startswith("the "):
-        return brand[4:].lstrip() if brand[4:5].isupper() else brand[4:]
-    return brand
+    low = _norm_phrase(brand)
+    if not low.startswith("the "):
+        return brand
+    bare = _bare_after_the(brand)
+    if not bare:
+        return brand
+    if _is_fragment_brand(bare):
+        return brand
+    return bare
 
 
 def _merge_the_canonical(
@@ -608,6 +695,7 @@ def _singleton_brand(words: list[str]) -> str:
                 and nxt not in TAIL_NOISE
             ):
                 take = _span_connectors(words, min(3, len(words)))
+        take = _extend_the_brand_take(words, take)
         return " ".join(words[:take])
 
     if _norm(words[0]) in INVERTED_LEADING:
@@ -726,6 +814,9 @@ def derive_all(names: dict[str, str]) -> dict[str, str]:
         if pref:
             return _polish_brand_label(pref)
         lcp = _trim_brand_tail_words(lcp)
+        if lcp and _norm(lcp[0]) == "the":
+            end = _extend_the_brand_take(words, len(lcp))
+            lcp = words[:end]
         brand = " ".join(lcp)
         if _is_fragment_brand(brand):
             return brand_for(name, len(lcp) + 1)

@@ -241,17 +241,28 @@ class DeriveDrinkBrandsTest(unittest.TestCase):
 
     def test_merge_the_keeps_standalone_the_brands(self) -> None:
         brands = {
-            "a": "The London",
-            "b": "The Peat",
+            "a": "The London No1",
+            "b": "The Peat Monster",
             "c": "The Macallan",
             "d": "Macallan",
         }
         merged, pairs = ddb._merge_the_canonical(brands, {})
-        self.assertEqual(merged["a"], "The London")
-        self.assertEqual(merged["b"], "The Peat")
+        self.assertEqual(merged["a"], "The London No1")
+        self.assertEqual(merged["b"], "The Peat Monster")
         self.assertEqual(merged["c"], "Macallan")
         self.assertEqual(merged["d"], "Macallan")
         self.assertEqual(pairs, 1)
+
+    def test_the_registered_multiword_names_not_truncated(self) -> None:
+        names = {
+            "a": "The London No1 Sherry cask",
+            "b": "The Peat Monster Blended Compass Box",
+            "c": "The Six Isles Voyager",
+        }
+        brands = ddb.derive_all(names)
+        self.assertEqual(brands["a"], "The London No1")
+        self.assertEqual(brands["b"], "The Peat Monster")
+        self.assertEqual(brands["c"], "The Six Isles")
 
     def test_hr_origin_viski_stripped(self) -> None:
         names = {
