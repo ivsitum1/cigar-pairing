@@ -54,7 +54,11 @@ describe("marke pića", () => {
   });
 
   it("marka nije prazna ni sam broj", () => {
-    const bad = ALL_DRINK_BRANDS.filter((b) => !b.trim() || /^[\d\s.,%]+$/.test(b));
+    const NUMERIC_HOUSE = new Set(["1689", "1731", "818 Tequila", "1800 Tequila"]);
+    const bad = ALL_DRINK_BRANDS.filter(
+      (b) =>
+        !NUMERIC_HOUSE.has(b) && (!b.trim() || /^[\d\s.,%]+$/.test(b)),
+    );
     expect(bad).toEqual([]);
   });
 
@@ -95,6 +99,13 @@ describe("marke pića", () => {
       "wine-don-melchor": "Concha y Toro",
       "wine-moet-brut-imperial": "Moet & Chandon",
       "wine-veuve-clicquot-yellow": "Veuve Clicquot",
+      "tq-reposado-1800-tequila": "1800 Tequila",
+      "wh-single-malt-mizunara-cask-matsui": "Matsui",
+      "wh-12-years-old-triple-cask-macallan": "Macallan",
+      "gin-orange-kiss-brockmans": "BROCKMAN'S",
+      "gin-london-dry-gin-berryshka": "Berryshka",
+      "rum-seleccion-1992-ron-malteco": "Ron Malteco",
+      "wh-royal-salute-21-godina": "Royal Salute",
     };
     const wrong: string[] = [];
     for (const [id, brand] of Object.entries(expected)) {
@@ -159,6 +170,9 @@ describe("marke pića", () => {
       "Krauthaker", // vinjak + vino (Kutjevo)
       "Lustau", // sherry + brandy de Jerez
       "Masahiro", // Okinawa gin + Japanese whisky
+      "Matsui", // Japanese whisky + gin (same distillery)
+      "1689", // registrirana marka gina
+      "1731", // registrirana linija ruma (Spanish Caribbean XO 1731)
     ]);
     const suspects = ALL_DRINK_BRANDS.filter((b) => {
       if (b.split(/\s+/).length !== 1 || MULTI_CATEGORY_HOUSES.has(b)) return false;
