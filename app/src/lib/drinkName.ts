@@ -18,15 +18,45 @@ export function drinkNameLoc(d: Drink): LocalizedText {
   return { hr: d.name, en: d.name };
 }
 
+function stripBrandPrefix(name: string, brand: string): string | null {
+  if (!brand.trim()) return null;
+  const escaped = brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+");
+  const m = name.match(new RegExp(`^${escaped}\\s*`, "i"));
+  if (!m) return null;
+  return name.slice(m[0].length).trim();
+}
+
+function brandPrefixVariants(brand: string): string[] {
+  const out = new Set<string>([brand]);
+  if (/^the\s+/i.test(brand)) {
+    out.add(brand.replace(/^the\s+/i, ""));
+  } else {
+    out.add(`The ${brand}`);
+  }
+  return [...out];
+}
+
 /**
  * Naziv boce bez imena marke — u tablici marke prefiks je šum na svakom retku
- * („GlenDronach 12" → „12"). Kad je ime jednako marki (jednobočne kuće) ili
- * ne počinje njome, ostaje cijelo: bolje ponoviti marku nego prikazati prazno.
+ * („GlenDronach 12" → „12"). Skida The &lt;Brand&gt; i &lt;Brand&gt; bez obzira
+ * na pisanje marke u katalogu.
  */
 export function bottleLabel(name: string, brand: string): string {
-  if (!name.startsWith(brand) || name === brand) return name;
-  const rest = name.slice(brand.length).trim();
-  return rest || name;
+  for (const prefix of brandPrefixVariants(brand)) {
+    const rest = stripBrandPrefix(name, prefix);
+    if (rest === null) continue;
+    if (name.localeCompare(prefix, undefined, { sensitivity: "accent" }) === 0) {
+      return name;
+    }
+    if (!rest) continue;
+    let out = rest;
+    if (!/^the\s+/i.test(brand) && /^the\s+/i.test(out)) {
+      const withoutThe = out.replace(/^the\s+/i, "").trim();
+      if (withoutThe) out = withoutThe;
+    }
+    return out;
+  }
+  return name;
 }
 
 /** Sve varijante imena (za pretragu neosjetljivu na jezik). */
