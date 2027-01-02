@@ -12,7 +12,7 @@ If you want to use the software or content in a **commercial** product or
 service (including paid apps, SaaS, white-label deployments, or commercial
 redistribution), you need a **paid commercial licence** from the author.
 
-**Contact:** Ivan Šitum — `<CONTACT_EMAIL>`
+**Contact:** Ivan Šitum — ivsitum@gmail.com
 
 Describe your intended use, distribution model, and timeline. Licences are
 granted individually; terms and fees depend on scope.
