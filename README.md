@@ -377,3 +377,23 @@ Obrađena slika prikazuje se bez plohe iza sebe (podloge više nema), a
 neobrađena zadržava tamnu zaobljenu plohu koja tuđu pozadinu drži unutar
 jednog oblika. Okvir je u oba slučaja jednake veličine, pa visina kartice ne
 ovisi o tome je li obrada pokrenuta.
+
+## License
+
+**Copyright (c) 2026-2027 Ivan Šitum**
+
+| Material | Licence |
+|----------|---------|
+| Software (app, scripts, backend) | [PolyForm Noncommercial 1.0.0](LICENSE) — noncommercial use only |
+| Documentation and author’s editorial content | [CC BY-NC 4.0](LICENSE-CONTENT.md) |
+| Commercial use of either | Paid licence — [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) |
+
+**Third-party exclusion:** Product photographs, scraped or compiled product
+catalogue data (prices, SKUs, availability, and similar fields), brand names,
+and trademarks belong to their respective owners and are **not** licensed under
+the terms above. This repository may contain those materials for reference and
+pairing convenience; clearing rights for redistribution or commercial use is
+your responsibility.
+
+Background music in the app is credited separately (CC BY 4.0, Kevin MacLeod);
+see `app/public/music/CREDITS.md`.
